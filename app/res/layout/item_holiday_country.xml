@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/base_layout" android:tag="layout/item_holiday_country_0" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="horizontal" android:id="@id/rl_country" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_48" android:paddingStart="@dimen/support_preference_category_layout_title_margin_start" android:paddingEnd="@dimen/support_preference_category_layout_title_margin_end">
+        <CheckedTextView android:textSize="@dimen/sp_16" android:textColor="@color/coui_preference_title_color" android:gravity="center_vertical" android:id="@id/check_box" android:layout_width="match_parent" android:layout_height="wrap_content" android:checkMark="?android:listChoiceIndicatorSingle" android:minHeight="@dimen/dp_48" android:layout_toEndOf="@id/cv_color" android:forceDarkAllowed="false" />
+        <View android:id="@id/line_divider" android:background="?couiColorDivider" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_3" android:layout_alignParentBottom="true" android:layout_toEndOf="@id/cv_color" />
+    </RelativeLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

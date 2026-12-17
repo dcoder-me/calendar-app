@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/app_label"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/personal_info_collection_content_collection_count" android:key="personal_detail_pref_time_filter" android:widgetLayout="@layout/coui_preference_category_widget_layout_textwithicon" app:icon_in_right="@drawable/arrow_down" app:text_in_right="@string/personal_info_collection_content_time_day7" app:top_margin_type="small">
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/personal_info_collection_content_purpose" android:key="key_pref_collection_content_purpose" android:summary="@string/personal_info_collection_content_purpose_subtitle" />
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/personal_info_collection_content_usage_scenarios" android:key="key_pref_collection_content_usage_scenarios" android:summary="@string/personal_info_collection_content_music_usage_subscribe" />
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/personal_info_collection_content_collection_count" android:key="key_pref_collection_content_collection_count" android:summary="@string/personal_info_collection_content_collection_count_subtitle" />
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/personal_info_collection_content_info" android:key="key_pref_collection_content_content_info" android:summary="@string/personal_info_collection_content_info_subtitle" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPagerHeaderPreference android:selectable="false" android:summary="@string/personal_info_not_contain_today" />
+</androidx.preference.PreferenceScreen>

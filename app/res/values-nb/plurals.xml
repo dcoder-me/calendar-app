@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">Om %s dag</item>
+        <item quantity="other">Om %s dager</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">for %s dag siden</item>
+        <item quantity="other">%s dager siden</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">Avslutt etter %d forekomst</item>
+        <item quantity="other">Avslutt etter %d forekomster</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">Etter %s forekomst</item>
+        <item quantity="other">Etter %s forekomster</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Maksimalt %1$s element kan velges om gangen</item>
+        <item quantity="other">Maksimalt %1$s elementer kan velges om gangen</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">%1$s valgt</item>
+        <item quantity="other">%1$s valgt</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">Slette %d melding</item>
+        <item quantity="other">Slett %d meldinger</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">%s kontakt valgt</item>
+        <item quantity="other">%d kontakter valgt</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d måned</item>
+        <item quantity="other">%1$s ‧ %2$d måneder</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d år</item>
+        <item quantity="other">%1$s ‧ %2$d år</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s-års jubileum</item>
+        <item quantity="other">%s-års jubileum</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d år gammel</item>
+        <item quantity="other">%1$s ‧ %2$d år gammel</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d-årsdag</item>
+        <item quantity="other">%1$s ‧ %2$d-årsdag</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d-års jubileum</item>
+        <item quantity="other">%1$s ‧ %2$d-års jubileum</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">for dag siden</item>
+        <item quantity="other">dager siden</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s dag</item>
+        <item quantity="other">%s dager</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Side %1$d av %2$d</item>
+        <item quantity="other">Sidene %1$d av %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ om %2$d dag</item>
+        <item quantity="other">%1$s ‧ om %2$d dager</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">dag</item>
+        <item quantity="other">dager</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d dag</item>
+        <item quantity="other">%d dager</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d hendelse vil bli slettet permanent.</item>
+        <item quantity="other">%d hendelser vil bli slettet permanent.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">Slette %1$s gjøremål?</item>
+        <item quantity="other">Slette %1$s gjøremål?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s gjøremål vil bli slettet permanent.</item>
+        <item quantity="other">%1$s gjøremål vil bli slettet permanent.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">Etter %d forekomst</item>
+        <item quantity="other">Etter %d forekomster</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d gang</item>
+        <item quantity="other">%d ganger</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d invitert</item>
+        <item quantity="other">%d inviterte</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d time</item>
+        <item quantity="other">%d timer</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d valgt</item>
+        <item quantity="other">%d valgt</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d valgt</item>
+        <item quantity="other">%d valgt</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d person</item>
+        <item quantity="other">%d personer</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d minutt</item>
+        <item quantity="other">%d minutter</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nytt varsel</item>
+        <item quantity="other">%d nye varsler</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d gjøremål</item>
+        <item quantity="other">%1$d gjøremål</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">Ingen aktiviteter på %d dag</item>
+        <item quantity="other">Ingen aktiviteter på %d dager</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d forekomst</item>
+        <item quantity="other">%d forekomster</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s-årsdag</item>
+        <item quantity="other">%s-årsdag</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">Viser %d dag</item>
+        <item quantity="other">Viser %d dager</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d d før kl.</item>
+        <item quantity="other">%d d før kl.</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d nytt varsel</item>
+        <item quantity="other">%d nye varsler</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Hver dag</item>
+        <item quantity="other">Hver %d. dag</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Hver måned</item>
+        <item quantity="other">Hver %d. måned</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Hver uke</item>
+        <item quantity="other">Hver %d. uke</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Hvert år</item>
+        <item quantity="other">Hvert %d. år</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Hver dag</item>
+        <item quantity="other">Hver %d. dag</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Gjenta hver dag</item>
+        <item quantity="other">Gjenta hver %d. dag</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">Hver %s dag</item>
+        <item quantity="other">Hver %s. dag</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">Hver %2$s måned den %1$s.</item>
+        <item quantity="other">Hver %2$s. måned den %1$s.</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">Hver %2$s uke på %1$s.</item>
+        <item quantity="other">Hver %2$s. uke på %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Hver måned</item>
+        <item quantity="other">Hver %d. måned</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Gjenta hver måned den %1$s</item>
+        <item quantity="other">Gjenta hver %2$d. måned den %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">Hver %2$s måned den %1$s.</item>
+        <item quantity="other">Hver %2$s. måned den %1$s.</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Hver uke</item>
+        <item quantity="other">Hver %d. uke</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Gjenta hver %1$s</item>
+        <item quantity="other">Gjenta hver %2$d. uke på %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">Hver %2$s uke på %1$s</item>
+        <item quantity="other">Hver %2$s. uke på %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Hvert år</item>
+        <item quantity="other">Hvert %d. år</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Gjenta hvert år</item>
+        <item quantity="other">Gjenta hvert %d. år</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">Hvert %s år</item>
+        <item quantity="other">Hvert %s. år</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">Du har %3$d annen aktivitet mellom %1$s og %2$s.</item>
+        <item quantity="other">Du har %3$d andre aktiviteter mellom %1$s og %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">Du har %5$d annen aktivitet mellom %1$s %2$s og %3$s %4$s.</item>
+        <item quantity="other">Du har %5$d andre aktiviteter mellom %1$s %2$s og %3$s %4$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">%1$d annen aktivitet i løpet av denne perioden</item>
+        <item quantity="other">%1$d andre aktiviteter i løpet av denne perioden</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • Om %2$d dag</item>
+        <item quantity="other">%1$s • Om %2$d dager</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • For %2$d dag siden</item>
+        <item quantity="other">%1$s • For %2$d dager siden</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">Du fullførte %d gjøremål forrige uke.</item>
+        <item quantity="other">Du fullførte %d gjøremål forrige uke.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">Du har fullført %d gjøremål så langt.</item>
+        <item quantity="other">Du har fullført %d gjøremål så langt.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 dag før</item>
+        <item quantity="other">%d dager før</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 time før</item>
+        <item quantity="other">%d timer før</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 minutt før</item>
+        <item quantity="other">%d minutter før</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d foreslått aktivitet</item>
+        <item quantity="other">%1$d foreslåtte aktiviteter</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d foreslått arrangement i dag</item>
+        <item quantity="other">%1$d foreslåtte arrangementer i dag</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d foreslått gjøremål</item>
+        <item quantity="other">%1$d foreslåtte gjøremål</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d foreslått gjøremål i dag</item>
+        <item quantity="other">%1$d foreslåtte gjøremål i dag</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">Slette %d hendelse?</item>
+        <item quantity="other">Slette %d hendelser?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">%d påminnelse er konfigurert.</item>
+        <item quantity="other">%d påminnelser er konfigurert.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d jubileum</item>
+        <item quantity="other">%1$s • %2$d jubileum</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">Frem til %2$d jubileum %1$s</item>
+        <item quantity="other">Frem til %2$d jubileum %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d-årsjubileum</item>
+        <item quantity="other">%1$s • %2$d-årsjubileum</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d-årsjubileum
+Dager fra nå"</item>
+        <item quantity="other">"%1$s • %2$d-årsjubileum
+Dager fra nå"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">%1$s sin bursdag • Om %2$d dag</item>
+        <item quantity="other">%1$s sin bursdag • Om %2$d dager</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s fyller %2$d</item>
+        <item quantity="other">%1$s fyller %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s fyller %2$d</item>
+        <item quantity="other">%1$s fyller %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s fyller %2$d
+Dager fra nå"</item>
+        <item quantity="other">"%1$s fyller %2$d
+Dager fra nå"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s fyller %2$d</item>
+        <item quantity="other">%1$s fyller %2$d</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s gjøremål blir slettet permanent fra denne enheten, skyen og andre synkroniserte enheter.</item>
+        <item quantity="other">%1$s gjøremål blir slettet permanent fra denne enheten, skyen og andre synkroniserte enheter.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">Slette %1$s gjøremål?</item>
+        <item quantity="other">Slette %1$s gjøremål?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

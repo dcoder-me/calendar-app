@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="end_repeat_number">
+        <item quantity="one">Efter %d forekomst</item>
+        <item quantity="other">Efter %d forekomster</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">Efter %d forekomst</item>
+        <item quantity="other">Efter %d forekomster</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ny notifikation</item>
+        <item quantity="other">%d nye notifikationer</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d forekomst</item>
+        <item quantity="other">%d forekomster</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Hver dag</item>
+        <item quantity="other">Alle %d dage</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Hver måned</item>
+        <item quantity="other">Alle %d måneder</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Hver uge</item>
+        <item quantity="other">Alle %d uger</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Hvert år</item>
+        <item quantity="other">Alle %d år</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Hver dag</item>
+        <item quantity="other">Alle %d dage</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Hver måned</item>
+        <item quantity="other">Alle %d måneder</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Hver uge</item>
+        <item quantity="other">Alle %d uger</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Hvert år</item>
+        <item quantity="other">Alle %d år</item>
+    </plurals>
+</resources>

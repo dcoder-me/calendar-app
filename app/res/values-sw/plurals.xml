@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">Baada ya siku %s</item>
+        <item quantity="other">Baada ya siku %s</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">Siku %s iliyopita</item>
+        <item quantity="other">Siku %s zilizopita</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">Tamatisha baada ya tukio %d</item>
+        <item quantity="other">Tamatisha baada ya matukio %d</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">Baada ya tukio %s</item>
+        <item quantity="other">Baada ya %s matukio</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Kipengee kisichozidi %1$s hakiwezi kuchaguliwa</item>
+        <item quantity="other">Vipengee visivyozidi %1$s ndivyo vinaweza kuchaguliwa kwa wakati mmoja</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">%1$s imechaguliwa</item>
+        <item quantity="other">%1$s imechaguliwa</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">Ungependa kufuta ujumbe %d</item>
+        <item quantity="other">Futa ujumbe %d</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">Mwasiliani %s ameongezwa</item>
+        <item quantity="other">Anwani %d zimechaguliwa</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ mwezi %2$d</item>
+        <item quantity="other">%1$s ‧ miezi %2$d</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ mwaka %2$d</item>
+        <item quantity="other">%1$s ‧ miaka %2$d</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">Adhimisho la %s</item>
+        <item quantity="other">Maadhimisho %s</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ umri wa mwaka %2$d</item>
+        <item quantity="other">%1$s ‧ umri wa miaka %2$d</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ Siku ya kuzaliwa ya %2$d</item>
+        <item quantity="other">%1$s ‧ Siku ya kuzaliwa ya %2$d</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">Adhimisho la %1$s ‧ %2$d</item>
+        <item quantity="other">%1$s ‧ maadhimisho %2$d</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">Siku zilizopita</item>
+        <item quantity="other">Siku zilizopita</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">Siku %s</item>
+        <item quantity="other">Siku %s</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Ukurasa wa %1$d kati ya %2$d</item>
+        <item quantity="other">Ukurasa wa %1$d kati ya %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ Baada ya siku %2$d</item>
+        <item quantity="other">%1$s ‧ Ndani ya siku %2$d</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">Siku</item>
+        <item quantity="other">Siku</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d siku</item>
+        <item quantity="other">%d siku</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">Tukio %d litafutwa kabisa.</item>
+        <item quantity="other">Matukio %d yatafutwa kabisa.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">Ungependa kufuta jambo %1$s la kufanya?</item>
+        <item quantity="other">Ungependa kufuta mambo %1$s ya kufanya?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">Jambo la kufanya %1$s litafutwa kabisa.</item>
+        <item quantity="other">Mambo ya kufanya %1$s yatafutwa kabisa.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">Baada ya tukio %d</item>
+        <item quantity="other">Baada ya matukio %d</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">mara %d</item>
+        <item quantity="other">mara %d</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d amealikwa</item>
+        <item quantity="other">%d wamealikwa</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d saa</item>
+        <item quantity="other">%d masaa</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d imechaguliwa</item>
+        <item quantity="other">%d imechaguliwa</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d imechaguliwa</item>
+        <item quantity="other">%d imechaguliwa</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">Mtu %d</item>
+        <item quantity="other">Watu %d</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d dakika</item>
+        <item quantity="other">%d dakika</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">Arifa %d mpya</item>
+        <item quantity="other">Arifa %d mpya</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d mambo ya kufanya</item>
+        <item quantity="other">Mambo %1$d ya Kufanya</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">Hakuna matukio kwa siku %d</item>
+        <item quantity="other">Hakuna matukio kwa siku %d</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">Tukio %d</item>
+        <item quantity="other">Matukio %d</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">Siku ya kuzaliwa ya %s</item>
+        <item quantity="other">Siku ya kuzaliwa ya %s</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">Inaonyesha siku %d</item>
+        <item quantity="other">Inaonyesha siku %d</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d siku kabla ya saa</item>
+        <item quantity="other">%d siku kabla ya saa</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">Arifu %d mpya</item>
+        <item quantity="other">%d arifa mpya</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Kila siku</item>
+        <item quantity="other">Kila siku %d</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Kila mwezi</item>
+        <item quantity="other">Kila miezi %d</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Kila wiki</item>
+        <item quantity="other">Kila wiki %d</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Kila mwaka</item>
+        <item quantity="other">Kila miaka %d</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Kila siku</item>
+        <item quantity="other">Kila siku %d</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Rudia kila siku</item>
+        <item quantity="other">Rudia kila siku %d</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">Kila %s siku</item>
+        <item quantity="other">Kila %s siku</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">Kila %2$s mwezi %1$s</item>
+        <item quantity="other">Kila %2$s miezi %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">Kila %2$s wiki %1$s</item>
+        <item quantity="other">Kila %2$s wiki %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Kila mwezi</item>
+        <item quantity="other">Kila miezi %d</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Rudia kila mwezi tarehe %1$s</item>
+        <item quantity="other">Rudia kila miezi %2$d siku ya %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">Kila %2$s mwezi %1$s</item>
+        <item quantity="other">Kila %2$s miezi %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Kila wiki</item>
+        <item quantity="other">Kila wiki %d</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Rudia kila %1$s</item>
+        <item quantity="other">Rudia kila wiki %2$d tarehe %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">Kila %2$s wiki %1$s</item>
+        <item quantity="other">Kila %2$s wiki %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Kila mwaka</item>
+        <item quantity="other">Kila miaka %d</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Rudia kila mwaka</item>
+        <item quantity="other">Rudia kila miaka %d</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">Kila %s mwaka</item>
+        <item quantity="other">Kila %s miaka</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">Una tukio lingine %3$d kati ya %1$s na %2$s.</item>
+        <item quantity="other">Una matukio mengine %3$d kati ya %1$s na %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">Una tukio lingine %5$d kati ya %1$s %2$s na %3$s %4$s.</item>
+        <item quantity="other">Una matukio mengine %5$d kati ya %1$s %2$s na %3$s %4$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">Tukio lingine %1$d katika kipindi hiki</item>
+        <item quantity="other">Matukio mengine %1$d katika kipindi hiki</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • Baada ya siku %2$d</item>
+        <item quantity="other">%1$s • Baada ya siku %2$d</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • Siku %2$d iliyopita</item>
+        <item quantity="other">%1$s • Siku %2$d zilizopita</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">Ulikamilisha mambo %d ya kufanya wiki iliyopita.</item>
+        <item quantity="other">Ulikamilisha mambo %d ya kufanya wiki iliyopita.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">Umekamilisha jambo %d la kufanya kufikia sasa.</item>
+        <item quantity="other">Umekamilisha mambo %d ya kufanya kufikia sasa.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">Siku 1 kabla</item>
+        <item quantity="other">Siku %d kabla</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">Saa 1 kabla</item>
+        <item quantity="other">Saa %d kabla</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">Dakika 1 kabla</item>
+        <item quantity="other">Dakika %d kabla</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">Tukio %1$d lililopendekezwa</item>
+        <item quantity="other">Matukio %1$d yaliyopendekezwa</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d tukio lililopendekezwa leo</item>
+        <item quantity="other">%1$d matukio yaliyopendekezwa leo</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">jambo %1$d la kufanya liliyopendekezwa</item>
+        <item quantity="other">mambo%1$d ya kufanya yaliyopendekezwa</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d imependekeza jambo la kufanya leo</item>
+        <item quantity="other">%1$d imependekeza mambo ya kufanya leo</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">Ungependa kufuta tukio %d?</item>
+        <item quantity="other">Ungependa kufuta matukio %d?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">%d ukumbusho umesanidiwa.</item>
+        <item quantity="other">%d kumbusho zimesanidiwa.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">Maadhimisho ya %1$s • %2$d</item>
+        <item quantity="other">Maadhimisho ya %1$s • %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">Hadi maadhimisho ya %2$d ya %1$s</item>
+        <item quantity="other">Hadi maadhimisho ya %2$d ya %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d-maadhimisho ya mwaka</item>
+        <item quantity="other">%1$s • %2$d-maadhimisho ya mwaka</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d-maadhimisho ya mwaka
+Siku kuanzia sasa"</item>
+        <item quantity="other">"%1$s • %2$d-maadhimisho ya mwaka
+Siku kuanzia sasa"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">%1$s siku ya kuzaliwa • Ndani %2$d siku</item>
+        <item quantity="other">%1$s siku ya kuzaliwa • Ndani %2$d siku</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s anafika %2$d</item>
+        <item quantity="other">%1$s anafika %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s anafika %2$d</item>
+        <item quantity="other">%1$s anafika %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s anafikia %2$d
+Siku kuanzia sasa"</item>
+        <item quantity="other">"%1$s anafikia %2$d
+Siku kuanzia sasa"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s anafika %2$d</item>
+        <item quantity="other">%1$s anafika %2$d</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s jambo la kufanya litafutwa kabisa kutoka kwenye kifaa hiki, wingu na vifaa vingine vilivyolandanishwa.</item>
+        <item quantity="other">%1$s mambo ya kufanya yatafutwa kabisa kutoka kwenye kifaa hiki, wingu, na vifaa vingine vilivyolandanishwa.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">Ungependa kufuta jambo %1$s la kufanya?</item>
+        <item quantity="other">Ungependa kufuta mambo %1$s ya kufanya?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="other">%s 日後</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="other">%s 日前</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="other">%d 回繰り返した後に終了する</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="other">%s 回発生後</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="other">一度に選択できる項目は %1$s 個までです</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="other">%1$s 個が選択されました</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="other">%d 件のメッセージを削除</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="other">%d 件の連絡先を選択</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="other">%1$s ‧ %2$d か月</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="other">%1$s ‧ %2$d 年</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="other">%sの記念日</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="other">%1$s ‧ %2$d 年経過</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="other">%1$s ‧ %2$dの誕生日</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="other">%1$s ‧ %2$dの記念日</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="other">日前</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="other">%s 日</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="other">%1$d / %2$d ページ</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="other">%1$s ‧ %2$d 日</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="other">日</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="other">%d 日</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="other">%d 個のイベントが完全に削除されます。</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="other">%1$s 個のタスクを削除しますか？</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="other">%1$s 個のタスクが完全に削除されます。</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="other">%d 回発生後</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="other">%d 回</item>
+    </plurals>
+    <plurals name="events_widget_unit_events">
+        <item quantity="other">%s 件のイベント</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="other">%dが招待されました</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="other">%d 時間</item>
+    </plurals>
+    <plurals name="image_size_not_supported_over_n_mb">
+        <item quantity="other">%d MB を超える画像はサポートされていません</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="other">%d 個を選択済み</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="other">%d 人を選択済み</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="other">%d 人</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="other">%d 分</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d 件の新しい通知</item>
+        <item quantity="other">%d 件の新しい通知</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="other">%1$d タスク</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="other">%d 日以内に予定はありません</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="other">%d 回発生</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="other">%sの誕生日</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="other">%d 日間の表示</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="other">%d 日前</item>
+    </plurals>
+    <plurals name="recognized_event_count">
+        <item quantity="other">イベントが %d 件見つかりました</item>
+    </plurals>
+    <plurals name="recognized_todo_count">
+        <item quantity="other">タスクが %d 件見つかりました</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="other">%d 件の新しい通知</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="other">%d 日ごと</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="other">%d カ月ごと</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="other">%d 週ごと</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="other">%d 年ごと</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="other">%d 日ごと</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="other">%d 日毎に繰り返す</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="other">%s 日ごと</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="other">%2$s か月ごとの %1$s 日</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="other">%2$s 週ごとの %1$s 日</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="other">%d カ月ごと</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="other">%2$d か月ごとに、%1$sに繰り返す</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="other">%2$s か月ごとの %1$s 日</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="other">%d 週ごと</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="other">%2$d 週毎に%1$sに繰り返す</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="other">%2$s 週ごとの %1$s 日</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="other">%d 年ごと</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="other">%d 年毎に繰り返す</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="other">%s 年ごと</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="other">%1$s から %2$s の間に、他に %3$d 件のイベントがあります。</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="other">%1$s %2$s から %3$s %4$s の間に、他に %5$d 件のイベントがあります。</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="other">この期間に、他に %1$d 件のイベントがあります</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="other">%1$s • %2$d 日間</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="other">%1$s • %2$d 日前</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="other">先週は %d 個のタスクを完了しました。</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="other">これまでに %d のタスクを完了しました。</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="other">%d 日前</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="other">%d 時間前</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="other">%d 分前</item>
+    </plurals>
+    <plurals name="similar_agenda_num_tips">
+        <item quantity="other">%d 件の重複イベント</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="other">%1$d 件のお勧めイベント</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="other">本日の%1$d件のおすすめイベント</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="other">%1$d が推奨するの ToDo リスト</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="other">%1$dが推奨する今日の ToDo リスト</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="other">%d 個のイベントを削除しますか？</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="other">%d 件のリマインダーが設定されました。</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="other">%1$s • %2$d 年目の記念日</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="other">%1$s %2$d 年目の記念日まで</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="other">%1$s • %2$d 周年</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="other">"%1$s • %2$d 周年
+今日から"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="other">%1$sの誕生日 • あと %2$d 日</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="other">%1$sの %2$d 歳の誕生日まで</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="other">今日は%1$sの %2$d 歳の誕生日です</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="other">"%1$sの %2$d 歳の誕生日です
+今日から"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="other">今日は%1$sの %2$d 歳の誕生日です</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="other">このデバイス、クラウド、同期されている他のデバイスから、%1$s個のToDoが完全に削除されます。</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="other">%1$s個のタスクを削除しますか？</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="total_week">
+        <item quantity="other">%1$d 週間</item>
+    </plurals>
+</resources>

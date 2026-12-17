@@ -1,0 +1,526 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">בעוד יום %s</item>
+        <item quantity="two">בעוד %s ימים</item>
+        <item quantity="many">בעוד %s ימים</item>
+        <item quantity="other">בעוד %s ימים</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">לפני יום %s</item>
+        <item quantity="two">לפני %s ימים</item>
+        <item quantity="many">לפני %s ימים</item>
+        <item quantity="other">לפני %s ימים</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">מסתיים לאחר התרחשות %d</item>
+        <item quantity="two">מסתיים לאחר %d התרחשויות</item>
+        <item quantity="many">מסתיים לאחר %d התרחשויות</item>
+        <item quantity="other">מסתיים לאחר %d התרחשויות</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">לאחר מופע %s</item>
+        <item quantity="two">לאחר %s מופעים</item>
+        <item quantity="many">לאחר %s מופעים</item>
+        <item quantity="other">לאחר %s מופעים</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">לא ניתן לבחור יותר מפריט %1$s בו-זמנית</item>
+        <item quantity="two">לא ניתן לבחור יותר מ-%1$s פריטים בו-זמנית</item>
+        <item quantity="many">לא ניתן לבחור יותר מ-%1$s פריטים בו-זמנית</item>
+        <item quantity="other">לא ניתן לבחור יותר מ-%1$s פריטים בו-זמנית</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">%1$s נבחר</item>
+        <item quantity="two">%1$s נבחרו</item>
+        <item quantity="many">%1$s נבחרו</item>
+        <item quantity="other">%1$s נבחרו</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">מחק הודעה %d</item>
+        <item quantity="two">מחק %d הודעות</item>
+        <item quantity="many">מחק %d הודעות</item>
+        <item quantity="other">מחק %d הודעות</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">נוסף אורח %s</item>
+        <item quantity="two">נוספו %d אנשי קשר</item>
+        <item quantity="many">נוספו %d אנשי קשר</item>
+        <item quantity="other">נבחרו %d אנשי קשר</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">חודש %1$s ‧ %2$d</item>
+        <item quantity="two">%1$s ‧ %2$d חודשים</item>
+        <item quantity="many">%1$s ‧ %2$d חודשים</item>
+        <item quantity="other">%1$s ‧ %2$d חודשים</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">שנה%1$s%2$d</item>
+        <item quantity="two">%1$s ‧ %2$d שנים</item>
+        <item quantity="many">%1$s ‧ %2$d שנים</item>
+        <item quantity="other">%1$s ‧ %2$d שנים</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">יום השנה ה-%s</item>
+        <item quantity="two">יום השנה ה-%s</item>
+        <item quantity="many">יום השנה ה-%s</item>
+        <item quantity="other">יום השנה ה-%s</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">גיל %1$s ‧ %2$d</item>
+        <item quantity="two">גיל %1$s ‧ %2$d</item>
+        <item quantity="many">גיל %1$s ‧ %2$d</item>
+        <item quantity="other">גיל %1$s ‧ %2$d</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">יום הולדת %1$s ‧ %2$d</item>
+        <item quantity="two">יום הולדת %1$s ‧ %2$d</item>
+        <item quantity="many">יום הולדת %1$s ‧ %2$d</item>
+        <item quantity="other">יום הולדת %1$s ‧ %2$d</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">יום השנה ה-%1$s ‧ %2$d</item>
+        <item quantity="two">יום השנה ה-%1$s ‧ %2$d</item>
+        <item quantity="many">יום השנה ה-%1$s ‧ %2$d</item>
+        <item quantity="other">יום השנה ה-%1$s ‧ %2$d</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">יום</item>
+        <item quantity="two">ימים</item>
+        <item quantity="many">ימים</item>
+        <item quantity="other">ימים</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">יום %s</item>
+        <item quantity="two">%s ימים</item>
+        <item quantity="many">%s ימים</item>
+        <item quantity="other">%s ימים</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">דף %1$d מתוך %2$d</item>
+        <item quantity="two">דף %1$d מתוך %2$d</item>
+        <item quantity="many">דף %1$d מתוך %2$d</item>
+        <item quantity="other">דף %1$d מתוך %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ בעוד יום %2$d</item>
+        <item quantity="two">%1$s ‧ בעוד %2$d ימים</item>
+        <item quantity="many">%1$s ‧ בעוד %2$d ימים</item>
+        <item quantity="other">%1$s ‧ תוך %2$d ימים</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">יום</item>
+        <item quantity="two">ימים</item>
+        <item quantity="many">ימים</item>
+        <item quantity="other">ימים</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">יום %d</item>
+        <item quantity="two">%d ימים</item>
+        <item quantity="many">%d ימים</item>
+        <item quantity="other">%d ימים</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">אירוע %d יימחק לצמיתות.</item>
+        <item quantity="two">%d אירועים יימחקו לצמיתות.</item>
+        <item quantity="many">%d אירועים יימחקו לצמיתות.</item>
+        <item quantity="other">%d אירועים יימחקו לצמיתות.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">למחוק מטלה %1$s?</item>
+        <item quantity="two">למחוק %1$s מטלות?</item>
+        <item quantity="many">למחוק %1$s מטלות?</item>
+        <item quantity="other">למחוק %1$s מטלות?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">מטלה %1$s תימחק לצמיתות.</item>
+        <item quantity="two">%1$s מטלות יימחקו לצמיתות.</item>
+        <item quantity="many">%1$s מטלות יימחקו לצמיתות.</item>
+        <item quantity="other">%1$s מטלות יימחקו לצמיתות.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">לאחר התרחשות %d</item>
+        <item quantity="two">לאחר %d התרחשויות</item>
+        <item quantity="many">לאחר %d התרחשויות</item>
+        <item quantity="other">לאחר %d התרחשויות</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">פעם %d</item>
+        <item quantity="two">%d פעמים</item>
+        <item quantity="many">%d פעמים</item>
+        <item quantity="other">%d פעמים</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">הוזמן %d</item>
+        <item quantity="two">%d הוזמנו</item>
+        <item quantity="many">%d הוזמנו</item>
+        <item quantity="other">%d הוזמנו</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">שעה %d</item>
+        <item quantity="two">%d שעות</item>
+        <item quantity="many">%d שעות</item>
+        <item quantity="other">%d שעות</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d נבחרו</item>
+        <item quantity="two">%d נבחרו</item>
+        <item quantity="many">%d נבחרו</item>
+        <item quantity="other">%d נבחרו</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d נבחר</item>
+        <item quantity="two">%d נבחרו</item>
+        <item quantity="other">%d נבחרו</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">בן אדם %d</item>
+        <item quantity="two">%d אנשים</item>
+        <item quantity="many">%d אנשים</item>
+        <item quantity="other">%d בני אדם</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">דקה %d</item>
+        <item quantity="two">%d דקות</item>
+        <item quantity="many">%d דקות</item>
+        <item quantity="other">%d דקות</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">מטלה %1$d</item>
+        <item quantity="two">%1$d מטלות</item>
+        <item quantity="many">%1$d מטלות</item>
+        <item quantity="other">%1$d מטלות</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">אין אירועים בעוד יום %d</item>
+        <item quantity="two">אין אירועים בעוד %d ימים</item>
+        <item quantity="many">אין אירועים בעוד %d ימים</item>
+        <item quantity="other">אין אירועים בעוד %d ימים</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="two">%d</item>
+        <item quantity="many">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d התרחשות</item>
+        <item quantity="two">%d התרחשויות</item>
+        <item quantity="many">%d התרחשויות</item>
+        <item quantity="other">%d התרחשויות</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">יום הולדת %s</item>
+        <item quantity="two">יום הולדת %s</item>
+        <item quantity="many">יום הולדת %s</item>
+        <item quantity="other">יום הולדת %s</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">מציג יום %d</item>
+        <item quantity="two">מציג %d ימים</item>
+        <item quantity="many">מציג %d ימים</item>
+        <item quantity="other">מציג %d ימים</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">יום %d לפני ב-</item>
+        <item quantity="two">%d ימים לפני ב-</item>
+        <item quantity="many">%d ימים לפני ב-</item>
+        <item quantity="other">%d ימים לפני ב-</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d הודעות חדשות</item>
+        <item quantity="two">%d הודעות חדשות</item>
+        <item quantity="many">%d הודעות חדשות</item>
+        <item quantity="other">%d הודעות חדשות</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">כל יום</item>
+        <item quantity="two">כל %d ימים</item>
+        <item quantity="many">כל %d ימים</item>
+        <item quantity="other">כל %d ימים</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">כל חודש</item>
+        <item quantity="two">כל %d חודשים</item>
+        <item quantity="many">כל %d חודשים</item>
+        <item quantity="other">כל %d חודשים</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">כל שבוע</item>
+        <item quantity="two">כל %d שבועות</item>
+        <item quantity="many">כל %d שבועות</item>
+        <item quantity="other">כל %d שבועות</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">כל שנה</item>
+        <item quantity="two">כל %d שנים</item>
+        <item quantity="many">כל %d שנים</item>
+        <item quantity="other">כל %d שנים</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">כל יום</item>
+        <item quantity="two">כל %d ימים</item>
+        <item quantity="many">כל %d ימים</item>
+        <item quantity="other">כל %d ימים</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">חוזר כל יום</item>
+        <item quantity="two">חוזר כל %d ימים</item>
+        <item quantity="many">חוזר כל %d ימים</item>
+        <item quantity="other">חוזר כל %d ימים</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">כל יום %s</item>
+        <item quantity="two">כל %s ימים</item>
+        <item quantity="many">כל %s ימים</item>
+        <item quantity="other">כל %s ימים</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">כל חודש %2$s ב-%1$s</item>
+        <item quantity="two">כל %2$s חודשים ב-%1$s</item>
+        <item quantity="many">כל %2$s חודשים ב-%1$s</item>
+        <item quantity="other">כל %2$s חודשים ב-%1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">כל שבוע %2$s שבועות ב-%1$s</item>
+        <item quantity="two">כל %2$s שבועות ב-%1$s</item>
+        <item quantity="many">כל %2$s שבועות ב-%1$s</item>
+        <item quantity="other">כל %2$s שבועות ב-%1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">כל חודש</item>
+        <item quantity="two">כל %d חודשים</item>
+        <item quantity="many">כל %d חודשים</item>
+        <item quantity="other">כל %d חודשים</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">חוזר בכל חודש ב-%1$s</item>
+        <item quantity="two">חוזר בכל %2$d חודשים ב-%1$s</item>
+        <item quantity="many">חוזר בכל %2$d חודשים ב-%1$s</item>
+        <item quantity="other">חוזר בכל %2$d חודשים ב-%1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">כל חודש %2$s ב-%1$s</item>
+        <item quantity="two">כל %2$s חודשים ב-%1$s</item>
+        <item quantity="many">כל %2$s חודשים ב-%1$s</item>
+        <item quantity="other">כל %2$s חודשים ב-%1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">כל שבוע</item>
+        <item quantity="two">כל %d שבועות</item>
+        <item quantity="many">כל %d שבועות</item>
+        <item quantity="other">כל %d שבועות</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">חזור בכל %1$s</item>
+        <item quantity="two">חוזר בכל %2$d שבועות ב-%1$s</item>
+        <item quantity="many">חוזר בכל %2$d שבועות ב-%1$s</item>
+        <item quantity="other">חוזר בכל %2$d שבועות ב-%1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">כל שבוע %2$s שבועות ב-%1$s</item>
+        <item quantity="two">כל %2$s שבועות ב-%1$s</item>
+        <item quantity="many">כל %2$s שבועות ב-%1$s</item>
+        <item quantity="other">כל %2$s שבועות ב-%1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">כל שנה</item>
+        <item quantity="two">כל %d שנים</item>
+        <item quantity="many">כל %d שנים</item>
+        <item quantity="other">כל %d שנים</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">חזור כל שנה</item>
+        <item quantity="two">חוזר בכל %d שנים</item>
+        <item quantity="many">חוזר בכל %d שנים</item>
+        <item quantity="other">חוזר בכל %d שנים</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">כל שנה %s</item>
+        <item quantity="two">כל %s שנים</item>
+        <item quantity="many">כל %s שנים</item>
+        <item quantity="other">כל %s שנים</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">יש לך אירוע %3$d נוסף בין %1$s לבין %2$s.</item>
+        <item quantity="two">יש לך %3$d אירועים נוספים בין %1$s לבין %2$s.</item>
+        <item quantity="many">יש לך %3$d אירועים נוספים בין %1$s לבין %2$s.</item>
+        <item quantity="other">יש לך %3$d אירועים נוספים בין %1$s לבין %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">יש לך אירוע %5$d נוסף בין %1$s %2$s לבין %3$s %4$s.</item>
+        <item quantity="two">יש לך %5$d אירועים נוספים בין %1$s %2$s לבין %3$s %4$s.</item>
+        <item quantity="many">יש לך %5$d אירועים נוספים בין %1$s %2$s לבין %3$s %4$s.</item>
+        <item quantity="other">יש לך %5$d אירועים נוספים בין %1$s %2$s לבין %3$s %4$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">אירוע %1$d נוסף במהלך תקופה זו</item>
+        <item quantity="two">%1$d אירועים נוספים במהלך תקופה זו</item>
+        <item quantity="many">%1$d אירועים נוספים במהלך תקופה זו</item>
+        <item quantity="other">%1$d אירועים נוספים במהלך תקופה זו</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • בעוד יום %2$d</item>
+        <item quantity="two">%1$s • בעוד %2$d ימים</item>
+        <item quantity="many">%1$s • בעוד %2$d ימים</item>
+        <item quantity="other">%1$s • בעוד %2$d ימים</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • לפי יום %2$d</item>
+        <item quantity="two">%1$s • לפני %2$d ימים</item>
+        <item quantity="many">%1$s • לפני %2$d ימים</item>
+        <item quantity="other">%1$s • לפני %2$d ימים</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">השלמת %d מטלות בשבוע שעבר.</item>
+        <item quantity="two">השלמת %d מטלות בשבוע שעבר.</item>
+        <item quantity="many">השלמת %d מטלות בשבוע שעבר.</item>
+        <item quantity="other">השלמת %d מטלות בשבוע שעבר.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">השלמת %d מטלה עד כה.</item>
+        <item quantity="two">השלמת %d מטלות עד כה.</item>
+        <item quantity="many">השלמת %d מטלות עד כה.</item>
+        <item quantity="other">השלמת %d מטלות עד כה.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">יום אחד לפני כן</item>
+        <item quantity="two">%d ימים לפני כן</item>
+        <item quantity="many">%d ימים לפני כן</item>
+        <item quantity="other">%d ימים לפני כן</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">שעה אחת לפני כן</item>
+        <item quantity="two">%d שעות לפני כן</item>
+        <item quantity="many">%d שעות לפני כן</item>
+        <item quantity="other">%d שעות לפני כן</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">דקה אחת לפני כן</item>
+        <item quantity="two">%d דקות לפני כן</item>
+        <item quantity="many">%d דקות לפני כן</item>
+        <item quantity="other">%d דקות לפני כן</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">אירוע מוצע %1$d</item>
+        <item quantity="two">%1$d אירועים מוצעים</item>
+        <item quantity="many">%1$d אירועים מוצעים</item>
+        <item quantity="other">%1$d אירועים מוצעים</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">אירוע מוצע %1$d היום</item>
+        <item quantity="two">%1$d אירועים מוצעים היום</item>
+        <item quantity="many">%1$d אירועים מוצעים היום</item>
+        <item quantity="other">%1$d אירועים מוצעים היום</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">מטלה מוצעת %1$d</item>
+        <item quantity="two">%1$d מטלות מוצעות</item>
+        <item quantity="many">%1$d מטלות מוצעות</item>
+        <item quantity="other">%1$d מטלות מוצעות</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">מטלה מוצעת %1$d להיום</item>
+        <item quantity="two">%1$d מטלות מוצעות להיום</item>
+        <item quantity="many">%1$d מטלות מוצעות להיום</item>
+        <item quantity="other">%1$d מטלות מוצעות להיום</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">האם למחוק אירוע %d?</item>
+        <item quantity="two">האם למחוק %d אירועים?</item>
+        <item quantity="many">האם למחוק %d אירועים?</item>
+        <item quantity="other">האם למחוק %d אירועים?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">תזכורת %d הוגדרה.</item>
+        <item quantity="two">%d תזכורות הוגדרו.</item>
+        <item quantity="many">%d תזכורות הוגדרו.</item>
+        <item quantity="other">%d תזכורות הוגדרו.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">יום השנה %1$s • %2$d</item>
+        <item quantity="two">יום השנה %1$s • %2$d</item>
+        <item quantity="many">יום השנה %1$s • %2$d</item>
+        <item quantity="other">יום השנה %1$s • %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">עד יום השנה %2$d של %1$s</item>
+        <item quantity="two">עד יום השנה %2$d של %1$s</item>
+        <item quantity="many">עד יום השנה %2$d של %1$s</item>
+        <item quantity="other">עד יום השנה %2$d של %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • יום הנישואין ה-%2$d</item>
+        <item quantity="two">%1$s • יום הנישואין ה-%2$d</item>
+        <item quantity="many">%1$s • יום הנישואין ה-%2$d</item>
+        <item quantity="other">%1$s • יום הנישואין ה-%2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • יום הנישואין ה-%2$d
+ימים מהיום"</item>
+        <item quantity="two">"%1$s • יום הנישואין ה-%2$d
+ימים מהיום"</item>
+        <item quantity="many">"%1$s • יום הנישואין ה-%2$d
+ימים מהיום"</item>
+        <item quantity="other">"%1$s • יום הנישואין ה-%2$d
+ימים מהיום"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">יום ההולדת של %1$s • בעוד יום %2$d</item>
+        <item quantity="two">יום ההולדת של %1$s • בעוד %2$d ימים</item>
+        <item quantity="many">יום ההולדת של %1$s • בעוד %2$d ימים</item>
+        <item quantity="other">יום ההולדת של %1$s • בעוד %2$d ימים</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s הופך ל-%2$d</item>
+        <item quantity="two">%1$s הופך ל-%2$d</item>
+        <item quantity="many">%1$s הופך ל-%2$d</item>
+        <item quantity="other">%1$s הופך ל-%2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s חוגג %2$d</item>
+        <item quantity="two">%1$s חוגג %2$d</item>
+        <item quantity="many">%1$s חוגג %2$d</item>
+        <item quantity="other">%1$s חוגג %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s יחגוג %2$d
+ימים מהיום"</item>
+        <item quantity="two">"%1$s יחגוג %2$d
+ימים מהיום"</item>
+        <item quantity="many">"%1$s יחגוג %2$d
+ימים מהיום"</item>
+        <item quantity="other">"%1$s יחגוג %2$d
+ימים מהיום"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s הופך ל-%2$d</item>
+        <item quantity="two">%1$s הופך ל-%2$d</item>
+        <item quantity="many">%1$s הופך ל-%2$d</item>
+        <item quantity="other">%1$s הופך ל-%2$d</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">מטלה %1$s תימחק לצמיתות מהמכשיר, מהענן וממכשירים מסונכרנים אחרים.</item>
+        <item quantity="two">%1$s מטלות יימחקו לצמיתות מהמכשיר, מהענן וממכשירים מסונכרנים אחרים.</item>
+        <item quantity="many">%1$s מטלות יימחקו לצמיתות מהמכשיר, מהענן וממכשירים מסונכרנים אחרים.</item>
+        <item quantity="other">%1$s מטלות יימחקו לצמיתות מהמכשיר, מהענן וממכשירים מסונכרנים אחרים.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">למחוק מטלה %1$s?</item>
+        <item quantity="two">למחוק %1$s מטלות?</item>
+        <item quantity="many">למחוק %1$s מטלות?</item>
+        <item quantity="other">למחוק %1$s מטלות?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="two">%1$s</item>
+        <item quantity="many">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="two">%1$s</item>
+        <item quantity="many">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

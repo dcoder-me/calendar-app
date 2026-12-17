@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root_view" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.calendar.customviews.CustomSwitch android:id="@id/lunarSwitch" android:background="@drawable/calendar_group_list_selector_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:forceDarkAllowed="false" app:switchTitle="@string/lunar" app:titleFontFamily="sans-serif-medium" app:titleTextColor="@color/black_85" style="@style/edit_agenda_items" />
+    <View android:id="@id/line" android:background="@color/create_event_time_dialog_line" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_3" android:layout_marginHorizontal="@dimen/dp_16" />
+    <LinearLayout android:orientation="vertical" android:id="@id/content_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.coui.appcompat.calendar.COUICalendarPicker android:layout_gravity="center" android:id="@id/calendar_picker" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:contentDescription="@null" android:firstDayOfWeek="1" />
+        <ViewStub android:layout_gravity="center" android:id="@id/lunar_date_picker_importer" android:layout="@layout/lunar_date_picker2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16" android:layout_marginBottom="@dimen/dp_16" />
+        <ViewStub android:layout_gravity="center" android:id="@id/time_picker_importer" android:layout="@layout/oplus_time_picker" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16" android:layout_marginBottom="@dimen/dp_16" />
+    </LinearLayout>
+</LinearLayout>

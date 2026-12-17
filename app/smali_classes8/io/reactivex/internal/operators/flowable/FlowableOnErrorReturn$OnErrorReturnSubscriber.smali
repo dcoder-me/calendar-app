@@ -1,0 +1,192 @@
+.class final Lio/reactivex/internal/operators/flowable/FlowableOnErrorReturn$OnErrorReturnSubscriber;
+.super Lio/reactivex/internal/subscribers/SinglePostCompleteSubscriber;
+.source "FlowableOnErrorReturn.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lio/reactivex/internal/subscribers/SinglePostCompleteSubscriber<",
+        "TT;TT;>;"
+    }
+.end annotation
+
+
+# static fields
+.field private static final serialVersionUID:J = -0x33ea157c2cf0a1deL
+
+
+# instance fields
+.field final valueSupplier:Llt/h;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Llt/h<",
+            "-",
+            "Ljava/lang/Throwable;",
+            "+TT;>;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Ldx/c;Llt/h;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ldx/c<",
+            "-TT;>;",
+            "Llt/h<",
+            "-",
+            "Ljava/lang/Throwable;",
+            "+TT;>;)V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0, p1}, Lio/reactivex/internal/subscribers/SinglePostCompleteSubscriber;-><init>(Ldx/c;)V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p2, p0, Lio/reactivex/internal/operators/flowable/FlowableOnErrorReturn$OnErrorReturnSubscriber;->valueSupplier:Llt/h;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public onComplete()V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lio/reactivex/internal/subscribers/SinglePostCompleteSubscriber;->downstream:Ldx/c;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Ldx/c;->onComplete()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public onError(Ljava/lang/Throwable;)V
+    .locals 2
+
+    .line 1
+    :try_start_0
+    iget-object v0, p0, Lio/reactivex/internal/operators/flowable/FlowableOnErrorReturn$OnErrorReturnSubscriber;->valueSupplier:Llt/h;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Llt/h;->apply(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    const-string v1, "The valueSupplier returned a null value"
+
+    .line 8
+    .line 9
+    invoke-static {v0, v1}, Lio/reactivex/internal/functions/a;->d(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 13
+    invoke-virtual {p0, p1}, Lio/reactivex/internal/subscribers/SinglePostCompleteSubscriber;->complete(Ljava/lang/Object;)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-void
+
+    .line 17
+    :catchall_0
+    move-exception v0
+
+    .line 18
+    invoke-static {v0}, Lio/reactivex/exceptions/a;->b(Ljava/lang/Throwable;)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget-object p0, p0, Lio/reactivex/internal/subscribers/SinglePostCompleteSubscriber;->downstream:Ldx/c;
+
+    .line 22
+    .line 23
+    new-instance v1, Lio/reactivex/exceptions/CompositeException;
+
+    .line 24
+    .line 25
+    filled-new-array {p1, v0}, [Ljava/lang/Throwable;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p1
+
+    .line 29
+    invoke-direct {v1, p1}, Lio/reactivex/exceptions/CompositeException;-><init>([Ljava/lang/Throwable;)V
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-interface {p0, v1}, Ldx/c;->onError(Ljava/lang/Throwable;)V
+
+    .line 33
+    .line 34
+    .line 35
+    return-void
+.end method
+
+.method public onNext(Ljava/lang/Object;)V
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)V"
+        }
+    .end annotation
+
+    .line 1
+    iget-wide v0, p0, Lio/reactivex/internal/subscribers/SinglePostCompleteSubscriber;->produced:J
+
+    .line 2
+    .line 3
+    const-wide/16 v2, 0x1
+
+    .line 4
+    .line 5
+    add-long/2addr v0, v2
+
+    .line 6
+    iput-wide v0, p0, Lio/reactivex/internal/subscribers/SinglePostCompleteSubscriber;->produced:J
+
+    .line 7
+    .line 8
+    iget-object p0, p0, Lio/reactivex/internal/subscribers/SinglePostCompleteSubscriber;->downstream:Ldx/c;
+
+    .line 9
+    .line 10
+    invoke-interface {p0, p1}, Ldx/c;->onNext(Ljava/lang/Object;)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method

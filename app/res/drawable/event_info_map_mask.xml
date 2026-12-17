@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/coui_card_radius_os17" />
+    <gradient android:startColor="@color/event_info_map_mask_start" android:endColor="@color/event_info_map_mask_end" android:angle="90.0" android:type="linear" android:centerY="0.6094" android:centerColor="@color/event_info_map_mask_center" />
+</shape>

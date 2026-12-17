@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="end_repeat_number">
+        <item quantity="one">Dopo %d occorrenza</item>
+        <item quantity="other">Dopo %d occorrenze</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">Dopo %d occorrenza</item>
+        <item quantity="other">Dopo %d occorrenze</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d occorrenza</item>
+        <item quantity="other">%d occorrenze</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Ogni giorno</item>
+        <item quantity="other">Ogni %d giorni</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Ogni mese</item>
+        <item quantity="other">Ogni %d mesi</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Ogni settimana</item>
+        <item quantity="other">Ogni %d settimane</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Ogni anno</item>
+        <item quantity="other">Ogni %d anni</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Ogni giorno</item>
+        <item quantity="other">Ogni %d giorni</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Ogni mese</item>
+        <item quantity="other">Ogni %d mesi</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Ogni settimana</item>
+        <item quantity="other">Ogni %d settimane</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Ogni anno</item>
+        <item quantity="other">Ogni %d anni</item>
+    </plurals>
+</resources>

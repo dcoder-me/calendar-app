@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/calendar_list_item_background" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/oplus_padding_start"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:paddingTop="@dimen/dp_11" android:paddingBottom="@dimen/dp_12" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textColor="@color/coui_preference_title_color" android:id="@id/calendar" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:textAlignment="viewStart" style="@style/ListItem_Title" />
+            <TextView android:textColor="@color/coui_preference_secondary_text_color" android:id="@id/status" android:visibility="gone" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" style="@style/ListItem_Summary" />
+        </LinearLayout>
+        <com.coui.appcompat.checkbox.COUICheckBox android:layout_gravity="center" android:id="@id/visible_check_box" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="15.0dp" />
+    </LinearLayout>
+    <View android:id="@id/item_divider" android:background="@color/coui_preference_category_divider_color" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

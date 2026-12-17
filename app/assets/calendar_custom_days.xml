@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--
+name:custom name
+desc:custom description
+date:custom date, distinguish between the lunar calendar or the Gregorian calendar, for the uncertain unfilled
+lunar:Lunar is 1 ,Gregorian is 0
+id: id of holiday
+start:The year that starts displaying, default 1900
+end:End of display year, default 2050
+
+Note: The version number needs to be updated each time you update.
+-->
+<filter-conf>
+    <version>2025103001</version>
+    <isOpen>1</isOpen>
+    <filter-name>calendar_custom_days</filter-name>
+
+    <string name="json_field">{
+        "version": "1",
+        "data_cn": [
+            {
+                "name": "胡桃生日",
+                "desc": "会在本堂主生辰之日前来拜访的人是谁呀~我在茶馆定好了座位，我们一起品茶作诗，谈天说地！",
+                "date": "0715",
+                "lunar": "0",
+                "id": "200",
+                "start": "1900",
+                "end": "2050",
+                "type": "OnePlus Ace Pro Genshin Impact"
+            },
+            {
+                "name": "香菱生日",
+                "desc": "今天一早起来，锅巴就一直吵吵闹闹的。我看他比划了半天才搞明白，他是想叫你来陪我过生日！刚巧，我也想去找你呢。",
+                "date": "1102",
+                "lunar": "0",
+                "id": "201",
+                "start": "1900",
+                "end": "2050",
+                "type": "一加 Ace 2 熔岩红"
+            },
+            {
+                "name": "刻晴生日",
+                "desc": "今天是刻晴的生日，快登录游戏祝她生日快乐吧~",
+                "date": "1120",
+                "lunar": "0",
+                "id": "202",
+                "start": "1900",
+                "end": "2050",
+                "type": "一加 Ace 3 原神刻晴定制机"
+            },
+            {
+                "name": "神里绫华生日",
+                "desc": "今天是神里绫华的生日，快登录游戏祝她生日快乐吧~",
+                "date": "0928",
+                "lunar": "0",
+                "id": "203",
+                "start": "1900",
+                "end": "2050",
+                "type": "一加 Ace 6T 原神神里绫华定制机"
+            },
+            {
+                "name": "漩涡鸣人生日",
+                "desc": "漩涡鸣人生日快乐，愿你永远热血沸腾\n守护同伴，羁绊长存！",
+                "date": "1010",
+                "lunar": "0",
+                "id": "204",
+                "start": "1900",
+                "end": "2050",
+                "type": "一加 Turbo 6 火影忍者"
+            },
+            {
+                "name": "宇智波佐助生日",
+                "desc": "宇智波佐助生日快乐，你所选择的道路即是你的忍道，前方便是你所追寻的答案",
+                "date": "0723",
+                "lunar": "0",
+                "id": "205",
+                "start": "1900",
+                "end": "2050",
+                "type": "一加 Turbo 6 火影忍者"
+            }
+        ],
+
+        "data_tw": [
+            {
+                "name": "胡桃生日",
+                "desc": "會在本堂主生辰之日前來拜訪的人是誰呀~我在茶館訂好位，我們一起品茶作詩，談天說地！",
+                "date": "0715",
+                "lunar": "0",
+                "id": "200",
+                "start": "1900",
+                "end": "2050",
+                "type": "OnePlus Ace Pro Genshin Impact"
+            },
+            {
+                "name": "香菱生日",
+                "desc": "今天一早起來，鍋巴就一直吵吵鬧鬧的。我看他比劃了半天才搞明白，他是想叫你來陪我過生日！剛巧，我也想去找你呢。",
+                "date": "1102",
+                "lunar": "1001",
+                "id": "201",
+                "start": "1900",
+                "end": "2050",
+                "type": "一加 Ace 2 熔岩红"
+            },
+            {
+                "name": "刻晴生日",
+                "desc": "今天是刻晴的生日，快登入遊戲祝她生日快樂吧~",
+                "date": "1120",
+                "lunar": "0",
+                "id": "202",
+                "start": "1900",
+                "end": "2050",
+                "type": "一加 Ace 3 原神刻晴定制机"
+            },
+            {
+                "name": "神里绫华生日",
+                "desc": "今天是神里绫华的生日，快登入遊戲祝她生日快樂吧~",
+                "date": "0928",
+                "lunar": "0",
+                "id": "203",
+                "start": "1900",
+                "end": "2050",
+                "type": "一加 Ace 6T 原神神里绫华定制机"
+            },
+            {
+                "name": "漩涡鸣人生日",
+                "desc": "漩渦鳴人生日快樂，願你永遠熱血沸騰\n守護同伴，羈絆長存！",
+                "date": "1010",
+                "lunar": "0",
+                "id": "204",
+                "start": "1900",
+                "end": "2050",
+                "type": "一加 Turbo 6 火影忍者"
+            },
+            {
+                "name": "宇智波佐助生日",
+                "desc": "宇智波佐助生日快樂，你所選擇的道路即是你的忍道，前方便是你所追尋的答案",
+                "date": "0723",
+                "lunar": "0",
+                "id": "205",
+                "start": "1900",
+                "end": "2050",
+                "type": "一加 Turbo 6 火影忍者"
+            }
+        ]
+    }</string>
+</filter-conf>

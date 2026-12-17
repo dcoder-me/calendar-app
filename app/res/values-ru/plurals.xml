@@ -1,0 +1,568 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">Через %s день</item>
+        <item quantity="few">Через %s дн.</item>
+        <item quantity="many">Через %s дн.</item>
+        <item quantity="other">Через %s дн.</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s день назад</item>
+        <item quantity="few">%s дн. назад</item>
+        <item quantity="many">%s дн. назад</item>
+        <item quantity="other">%s дн. назад</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">Завершить после %d повтора</item>
+        <item quantity="few">Завершить после %d повторов</item>
+        <item quantity="many">Завершить после %d повторов</item>
+        <item quantity="other">Завершить после %d повторов</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">После %s повтора</item>
+        <item quantity="few">После %s повторов</item>
+        <item quantity="many">После %s повторов</item>
+        <item quantity="other">После %s повторов</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Одновременно можно выбрать только %1$s элемент</item>
+        <item quantity="few">Одновременно можно выбрать не более %1$s элементов</item>
+        <item quantity="many">Одновременно можно выбрать не более %1$s элементов</item>
+        <item quantity="other">Одновременно можно выбрать не более %1$s элементов</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">Выбрано элементов: %1$s</item>
+        <item quantity="few">Выбрано элементов: %1$s</item>
+        <item quantity="many">Выбрано элементов: %1$s</item>
+        <item quantity="other">Выбрано элементов: %1$s</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">Удалить %d сообщение</item>
+        <item quantity="few">Удалить %d сообщения</item>
+        <item quantity="many">Удалить %d сообщений</item>
+        <item quantity="other">Удалить %d сообщения(-ий)</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">%s контакт выбран</item>
+        <item quantity="few">%d контакта выбрано</item>
+        <item quantity="many">%d контактов выбрано</item>
+        <item quantity="other">%d контактов выбрано</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d месяц</item>
+        <item quantity="few">%1$s ‧ %2$d мес</item>
+        <item quantity="many">%1$s ‧ %2$d мес</item>
+        <item quantity="other">%1$s ‧ %2$d мес.</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d год</item>
+        <item quantity="few">%1$s ‧ %2$d года/лет</item>
+        <item quantity="many">%1$s ‧ %2$d года/лет</item>
+        <item quantity="other">%1$s ‧ %2$d года (лет)</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s-я годовщина</item>
+        <item quantity="few">%s-я годовщина</item>
+        <item quantity="many">%s-я годовщина</item>
+        <item quantity="other">%s-я годовщина</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d года (лет)</item>
+        <item quantity="few">%1$s ‧ %2$d года</item>
+        <item quantity="many">%1$s ‧ %2$d года</item>
+        <item quantity="other">%1$s ‧ %2$d года (лет)</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">День рождения: %1$s ‧ %2$d</item>
+        <item quantity="few">День рождения: %1$s ‧ %2$d</item>
+        <item quantity="many">День рождения: %1$s ‧ %2$d</item>
+        <item quantity="other">День рождения: %1$s ‧ %2$d</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d-я годовщина</item>
+        <item quantity="few">%1$s ‧ %2$d-я годовщина</item>
+        <item quantity="many">%1$s ‧ %2$d-я годовщина</item>
+        <item quantity="other">%1$s ‧ %2$d-я годовщина</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">день назад</item>
+        <item quantity="few">дн. назад</item>
+        <item quantity="many">дн. назад</item>
+        <item quantity="other">дн. назад</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s день</item>
+        <item quantity="few">%s дн.</item>
+        <item quantity="many">%s дн.</item>
+        <item quantity="other">%s дн.</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Стр. %1$d из %2$d</item>
+        <item quantity="few">Стр. %1$d из %2$d</item>
+        <item quantity="many">Стр. %1$d из %2$d</item>
+        <item quantity="other">Стр. %1$d из %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ через %2$d день</item>
+        <item quantity="few">%1$s ‧ через %2$d дня</item>
+        <item quantity="many">%1$s ‧ через %2$d дня</item>
+        <item quantity="other">%1$s ‧ Через %2$d дн.</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">день</item>
+        <item quantity="few">дня</item>
+        <item quantity="many">дня</item>
+        <item quantity="other">дней</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d день</item>
+        <item quantity="few">%d дн.</item>
+        <item quantity="many">%d дн.</item>
+        <item quantity="other">%d дн.</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d событие будут удалены без возможности восстановления.</item>
+        <item quantity="few">%d события будут удалены без возможности восстановления.</item>
+        <item quantity="many">%d событий будут удалены без возможности восстановления.</item>
+        <item quantity="other">%d событий будут удалены без возможности восстановления.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">Удалить %1$s задачу?</item>
+        <item quantity="few">Удалить %1$s задачи?</item>
+        <item quantity="many">Удалить %1$s задач?</item>
+        <item quantity="other">Удалить %1$s задач?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s задача будет удалена без возможности восстановления.</item>
+        <item quantity="few">%1$s задачи будут удалены без возможности восстановления.</item>
+        <item quantity="many">%1$s задач будут удалены без возможности восстановления.</item>
+        <item quantity="other">%1$s задач будут удалены без возможности восстановления.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">После %d повтора</item>
+        <item quantity="few">После %d повторов</item>
+        <item quantity="many">После %d повторов</item>
+        <item quantity="other">После %d повторов</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d раз</item>
+        <item quantity="few">%d раза</item>
+        <item quantity="many">%d раз</item>
+        <item quantity="other">%d раз</item>
+    </plurals>
+    <plurals name="events_widget_unit_events">
+        <item quantity="one">%s событие</item>
+        <item quantity="few">%s события</item>
+        <item quantity="many">%s событий</item>
+        <item quantity="other">%s события(-ий)</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d приглашен(а)</item>
+        <item quantity="few">%d приглашенных</item>
+        <item quantity="many">%d приглашенных</item>
+        <item quantity="other">%d приглашены</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d час</item>
+        <item quantity="few">%d ч</item>
+        <item quantity="many">%d ч</item>
+        <item quantity="other">%d ч</item>
+    </plurals>
+    <plurals name="image_size_not_supported_over_n_mb">
+        <item quantity="one">Изображения размером более %d Мб не поддерживаются</item>
+        <item quantity="few">Изображения размером более %d Мб не поддерживаются</item>
+        <item quantity="many">Изображения размером более %d Мб не поддерживаются</item>
+        <item quantity="other">Изображения размером более %d Мб не поддерживаются</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">Выбраны %d элемента</item>
+        <item quantity="few">Выбраны %d элемента</item>
+        <item quantity="many">Выбраны %d элемента</item>
+        <item quantity="other">Выбрано: %d</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d выбрано</item>
+        <item quantity="few">Выбраны %d элемента</item>
+        <item quantity="other">%d выбрано</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d человек</item>
+        <item quantity="few">%d человека</item>
+        <item quantity="many">%d человека</item>
+        <item quantity="other">%d человек(а)</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d мин</item>
+        <item quantity="few">%d мин</item>
+        <item quantity="many">%d мин</item>
+        <item quantity="other">%d мин</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d новое уведомление</item>
+        <item quantity="few">%d новых уведомления</item>
+        <item quantity="many">%d новых уведомлений</item>
+        <item quantity="other">%d нового уведомления</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d задача</item>
+        <item quantity="few">%1$d задачи</item>
+        <item quantity="many">%1$d задач</item>
+        <item quantity="other">%1$d задачи</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">В течение %d дня событий не было</item>
+        <item quantity="few">Нет событий в ближайшие %d дн.</item>
+        <item quantity="many">В течение %d дней событий не было</item>
+        <item quantity="other">В течение %d дня событий не было</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="few">%d</item>
+        <item quantity="many">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d раз</item>
+        <item quantity="few">%d повтора</item>
+        <item quantity="many">%d повторов</item>
+        <item quantity="other">%d раз(а)</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">День рождения: %s</item>
+        <item quantity="few">День рождения: %s</item>
+        <item quantity="many">День рождения: %s</item>
+        <item quantity="other">День рождения: %s</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">Показан %d день</item>
+        <item quantity="few">Показано %d дня</item>
+        <item quantity="many">Показано %d дней</item>
+        <item quantity="other">Показано %d дня</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">за %d дн. до события в</item>
+        <item quantity="few">за %d дн. до события в</item>
+        <item quantity="many">за %d дн. до события в</item>
+        <item quantity="other">за %d дн. до события в</item>
+    </plurals>
+    <plurals name="recognized_event_count">
+        <item quantity="one">Найдено %d событие</item>
+        <item quantity="few">Найдены %d события</item>
+        <item quantity="many">Найдены %d событий</item>
+        <item quantity="other">Найдены %d событий</item>
+    </plurals>
+    <plurals name="recognized_todo_count">
+        <item quantity="one">Найдена %d задача</item>
+        <item quantity="few">Найдены %d задачи</item>
+        <item quantity="many">Найдены %d задач</item>
+        <item quantity="other">Найдены %d задач</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d новое уведомление</item>
+        <item quantity="few">Новых уведомлений: %d</item>
+        <item quantity="many">Новых уведомлений: %d</item>
+        <item quantity="other">Новых уведомлений: %d</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Ежедневно</item>
+        <item quantity="few">Каждые %d дня</item>
+        <item quantity="many">Каждые %d дня</item>
+        <item quantity="other">Каждые %d дн.</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Каждый месяц</item>
+        <item quantity="few">Каждые %d месяца</item>
+        <item quantity="many">Каждые %d месяца</item>
+        <item quantity="other">Каждые %d мес.</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Каждую неделю</item>
+        <item quantity="few">Каждые %d недели</item>
+        <item quantity="many">Каждые %d недели</item>
+        <item quantity="other">Каждые %d нед.</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Каждый год</item>
+        <item quantity="few">Каждые %d года</item>
+        <item quantity="many">Каждые %d года</item>
+        <item quantity="other">Каждые %d года (лет)</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Ежедневно</item>
+        <item quantity="few">Каждые %d дня</item>
+        <item quantity="many">Каждые %d дня</item>
+        <item quantity="other">Каждые %d дн.</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Повторять каждый день</item>
+        <item quantity="few">Повторять каждые %d дня</item>
+        <item quantity="many">Повторять каждые %d дня</item>
+        <item quantity="other">Повторять каждые %d дня</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">Каждый %s день</item>
+        <item quantity="few">Каждые %s дн.</item>
+        <item quantity="many">Каждые %s дн.</item>
+        <item quantity="other">Каждые %s дн.</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">Каждый %2$s месяц %1$s</item>
+        <item quantity="few">Каждые %2$s мес. %1$s</item>
+        <item quantity="many">Каждые %2$s мес. %1$s</item>
+        <item quantity="other">Каждые %2$s мес. %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">Каждую %2$s неделю %1$s</item>
+        <item quantity="few">Каждые %2$s нед. %1$s</item>
+        <item quantity="many">Каждые %2$s нед. %1$s</item>
+        <item quantity="other">Каждые %2$s нед. %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Каждый месяц</item>
+        <item quantity="few">Каждые %d месяца</item>
+        <item quantity="many">Каждые %d месяца</item>
+        <item quantity="other">Каждые %d мес.</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Повторять ежемесячно %1$s</item>
+        <item quantity="few">Повторять каждые %2$d месяца %1$s</item>
+        <item quantity="many">Повторять каждые %2$d месяца %1$s</item>
+        <item quantity="other">Повторять каждые %2$d месяца %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">Каждый %2$s месяц %1$s</item>
+        <item quantity="few">Каждые %2$s мес. %1$s</item>
+        <item quantity="many">Каждые %2$s мес. %1$s</item>
+        <item quantity="other">Каждые %2$s мес. %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Каждую неделю</item>
+        <item quantity="few">Каждые %d недели</item>
+        <item quantity="many">Каждые %d недели</item>
+        <item quantity="other">Каждые %d нед.</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Повторять еженедельно по %1$s</item>
+        <item quantity="few">Повторять каждые %2$d недели %1$s</item>
+        <item quantity="many">Повторять каждые %2$d недели %1$s</item>
+        <item quantity="other">Повторять каждые %2$d недели по %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">Каждую %2$s неделю %1$s</item>
+        <item quantity="few">Каждые %2$s нед. %1$s</item>
+        <item quantity="many">Каждые %2$s нед. %1$s</item>
+        <item quantity="other">Каждые %2$s нед. %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Каждый год</item>
+        <item quantity="few">Каждые %d года</item>
+        <item quantity="many">Каждые %d года</item>
+        <item quantity="other">Каждые %d года (лет)</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Повторять каждый год</item>
+        <item quantity="few">Повторять каждые %d года</item>
+        <item quantity="many">Повторять каждые %d года</item>
+        <item quantity="other">Повторять каждые %d года</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">Каждый %s год</item>
+        <item quantity="few">Каждые %s года</item>
+        <item quantity="many">Каждые %s лет</item>
+        <item quantity="other">Каждые %s лет</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">У вас еще %3$d другое событие между %1$s и %2$s.</item>
+        <item quantity="few">У вас еще %3$d других события между %1$s и %2$s.</item>
+        <item quantity="many">У вас еще %3$d других события между %1$s и %2$s.</item>
+        <item quantity="other">У вас еще %3$d других события между %1$s и %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">У вас еще %5$d другое событие между %1$s %2$s и %3$s %4$s.</item>
+        <item quantity="few">У вас еще %5$d других события между %1$s %2$s и %3$s %4$s.</item>
+        <item quantity="many">У вас еще %5$d других события между %1$s %2$s и %3$s %4$s.</item>
+        <item quantity="other">У вас еще %5$d других события между %1$s %2$s и %3$s %4$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">Еще %1$d другое событие в течение этого периода</item>
+        <item quantity="few">Еще %1$d других события в течение этого периода</item>
+        <item quantity="many">Еще %1$d других события в течение этого периода</item>
+        <item quantity="other">Еще %1$d других события в течение этого периода</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • Через %2$d день</item>
+        <item quantity="few">%1$s • Через %2$d дня</item>
+        <item quantity="many">%1$s • Через %2$d дней</item>
+        <item quantity="other">%1$s • Через %2$d дней</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • %2$d день назад</item>
+        <item quantity="few">%1$s • %2$d дня назад</item>
+        <item quantity="many">%1$s • %2$d дней назад</item>
+        <item quantity="other">%1$s • %2$d дней назад</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">Выполнено задач на прошлой неделе: %d.</item>
+        <item quantity="few">Выполнено задач на прошлой неделе: %d.</item>
+        <item quantity="many">Выполнено задач на прошлой неделе: %d.</item>
+        <item quantity="other">Выполнено задач на прошлой неделе: %d.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">Вы уже выполнили %d задачу.</item>
+        <item quantity="few">Вы уже выполнили %d задачи.</item>
+        <item quantity="many">Вы уже выполнили %d задач.</item>
+        <item quantity="other">Уже выполнено задач: %d.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">За 1 день до</item>
+        <item quantity="few">За %d дня до</item>
+        <item quantity="many">За %d дней до</item>
+        <item quantity="other">За %d дн. до</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">За 1 час до</item>
+        <item quantity="few">За %d часа до</item>
+        <item quantity="many">За %d часов до</item>
+        <item quantity="other">За %d ч до</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">За 1 минуту до</item>
+        <item quantity="few">За %d минуты до</item>
+        <item quantity="many">За %d минут до</item>
+        <item quantity="other">За %d мин до</item>
+    </plurals>
+    <plurals name="similar_agenda_num_tips">
+        <item quantity="one">%d дублирующееся событие</item>
+        <item quantity="few">%d дублирующихся события</item>
+        <item quantity="many">%d дублирующихся событий</item>
+        <item quantity="other">%d дублирующихся события(-ий)</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d предлагаемое событие</item>
+        <item quantity="few">%1$d предлагаемых событий</item>
+        <item quantity="many">%1$d предлагаемых события</item>
+        <item quantity="other">%1$d предлагаемых событий</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d предложенное событие сегодня</item>
+        <item quantity="few">%1$d предложенных события сегодня</item>
+        <item quantity="many">%1$d предложенных событий сегодня</item>
+        <item quantity="other">%1$d предложенных событий сегодня</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d рекомендуемая задача</item>
+        <item quantity="few">%1$d рекомендуемые задачи</item>
+        <item quantity="many">%1$d рекомендуемых задач</item>
+        <item quantity="other">%1$d рекомендуемых задач</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d рекомендуемая задача сегодня</item>
+        <item quantity="few">%1$d рекомендуемые задачи сегодня</item>
+        <item quantity="many">%1$d рекомендуемых задач сегодня</item>
+        <item quantity="other">%1$d рекомендуемых задач сегодня</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">Удалить %d событие?</item>
+        <item quantity="few">Удалить %d события?</item>
+        <item quantity="many">Удалить %d событий?</item>
+        <item quantity="other">Удалить %d событий?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">%d напоминание настроено.</item>
+        <item quantity="few">%d напоминания настроены.</item>
+        <item quantity="many">%d напоминаний настроены.</item>
+        <item quantity="other">%d напоминаний настроены.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d-я годовщина</item>
+        <item quantity="few">%1$s • %2$d-я годовщина</item>
+        <item quantity="many">%1$s • %2$d-я годовщина</item>
+        <item quantity="other">%1$s • %2$d-я годовщина</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">До %2$d-й годовщины (%1$s)</item>
+        <item quantity="few">До %2$d-й годовщины %1$s</item>
+        <item quantity="many">До %2$d-й годовщины %1$s</item>
+        <item quantity="other">До %2$d-й годовщины (%1$s)</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d-летняя годовщина</item>
+        <item quantity="few">%1$s • %2$d-летняя годовщина</item>
+        <item quantity="many">%1$s • %2$d-летняя годовщина</item>
+        <item quantity="other">%1$s • %2$d-летняя годовщина</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d-летняя годовщина
+Через сколько дней"</item>
+        <item quantity="few">"%1$s • %2$d-летняя годовщина
+Через сколько дней"</item>
+        <item quantity="many">"%1$s • %2$d-летняя годовщина
+Через сколько дней"</item>
+        <item quantity="other">"%1$s • %2$d-летняя годовщина
+Через сколько дней"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">День рождения %1$s • Через %2$d день</item>
+        <item quantity="few">День рождения %1$s • Через %2$d дн.</item>
+        <item quantity="many">День рождения %1$s • Через %2$d дн.</item>
+        <item quantity="other">День рождения %1$s • Через %2$d дн.</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s: ему (ей) исполняется %2$d года (лет)</item>
+        <item quantity="few">%1$s: ему (ей) исполняется %2$d года (лет)</item>
+        <item quantity="many">%1$s: ему (ей) исполняется %2$d года (лет)</item>
+        <item quantity="other">%1$s: ему (ей) исполняется %2$d года (лет)</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s: ему (ей) исполняется %2$d года (лет)</item>
+        <item quantity="few">%1$s: ему (ей) исполняется %2$d года (лет)</item>
+        <item quantity="many">%1$s: ему (ей) исполняется %2$d года (лет)</item>
+        <item quantity="other">%1$s: ему (ей) исполняется %2$d года (лет)</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s: ему (ей) исполняется %2$d года (лет)
+Через сколько дней"</item>
+        <item quantity="few">"%1$s: ему (ей) исполняется %2$d года (лет)
+Через сколько дней"</item>
+        <item quantity="many">"%1$s: ему (ей) исполняется %2$d года (лет)
+Через сколько дней"</item>
+        <item quantity="other">"%1$s: ему (ей) исполняется %2$d года (лет)
+Через сколько дней"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s: ему (ей) исполняется %2$d года (лет)</item>
+        <item quantity="few">%1$s: ему (ей) исполняется %2$d года (лет)</item>
+        <item quantity="many">%1$s: ему (ей) исполняется %2$d года (лет)</item>
+        <item quantity="other">%1$s: ему (ей) исполняется %2$d года (лет)</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s задача будет удалена с этого устройства, из облака и с других синхронизированных устройств без возможности восстановления.</item>
+        <item quantity="few">%1$s задач(и) будут удалены с этого устройства, из облака и с других синхронизированных устройств без возможности восстановления.</item>
+        <item quantity="many">%1$s задач(и) будут удалены с этого устройства, из облака и с других синхронизированных устройств без возможности восстановления.</item>
+        <item quantity="other">%1$s задач(и) будут удалены с этого устройства, из облака и с других синхронизированных устройств без возможности восстановления.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">Удалить %1$s задачу?</item>
+        <item quantity="few">Удалить %1$s задачи?</item>
+        <item quantity="many">Удалить %1$s задач?</item>
+        <item quantity="other">Удалить %1$s задач?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="few">%1$s</item>
+        <item quantity="many">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="few">%1$s</item>
+        <item quantity="many">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="total_week">
+        <item quantity="one">%1$d неделя</item>
+        <item quantity="few">%1$d недели</item>
+        <item quantity="many">%1$d недель</item>
+        <item quantity="other">%1$d нед.</item>
+    </plurals>
+</resources>

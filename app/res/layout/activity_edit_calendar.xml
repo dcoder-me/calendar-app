@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/root_view" android:tag="layout/activity_edit_calendar_0" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/content_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appBarLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp" app:layout_behavior="@string/second_activity_behavior">
+        <View android:id="@id/v_space" android:layout_width="match_parent" android:layout_height="@dimen/dp_32" />
+        <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/LargeToolbarTheme" />
+        <com.android.calendar.customviews.ProgressDivider android:id="@id/divider_line" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/divider_background_height" android:alpha="0.0" android:paddingStart="@dimen/common_margin" android:paddingEnd="@dimen/common_margin" />
+    </com.google.android.material.appbar.AppBarLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

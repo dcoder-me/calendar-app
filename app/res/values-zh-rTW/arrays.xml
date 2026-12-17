@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="all_day_reminder_minutes_labels">
+        <item>無</item>
+        <item>行程當天（9:00）</item>
+        <item>1 天前（9:00）</item>
+        <item>3 天前（9:00）</item>
+        <item>5 天前（9:00）</item>
+        <item>7 天前（9:00）</item>
+    </string-array>
+    <string-array name="calendar_month_header_array">
+        <item>日</item>
+        <item>一</item>
+        <item>二</item>
+        <item>三</item>
+        <item>四</item>
+        <item>五</item>
+        <item>六</item>
+    </string-array>
+    <string-array name="change_response_labels">
+        <item>僅限這項活動</item>
+        <item>所有後續活動</item>
+    </string-array>
+    <string-array name="chinese_leap_month">
+        <item>閏</item>
+        <item>月</item>
+    </string-array>
+    <string-array name="chinese_month_number">
+        <item>月</item>
+        <item>正</item>
+        <item>二</item>
+        <item>三</item>
+        <item>四</item>
+        <item>五</item>
+        <item>六</item>
+        <item>七</item>
+        <item>八</item>
+        <item>九</item>
+        <item>十</item>
+        <item>冬</item>
+        <item>臘</item>
+    </string-array>
+    <string-array name="delete_repeating_labels">
+        <item>僅刪除此行程</item>
+        <item>刪除此行程和未來行程</item>
+        <item>刪除所有行程</item>
+    </string-array>
+    <string-array name="duplicate_solar_festival_days">
+        <item>0701/建黨節/香港回歸紀念日</item>
+    </string-array>
+    <string-array name="email_dialog_items">
+        <item>傳送郵件</item>
+        <item>儲存郵件地址</item>
+        <item>複製郵件地址</item>
+    </string-array>
+    <string-array name="email_dialog_items_without_save">
+        <item>傳送郵件</item>
+        <item>複製郵件地址</item>
+    </string-array>
+    <string-array name="frequency_plural_type">
+        <item>天</item>
+        <item>週</item>
+        <item>月</item>
+        <item>年</item>
+    </string-array>
+    <string-array name="frequency_type">
+        <item>天</item>
+        <item>週</item>
+        <item>月</item>
+        <item>年</item>
+    </string-array>
+    <string-array name="holiday_solar_festival">
+        <item>04/1900/0101元旦</item>
+        <item>05/1900/0404清明節</item>
+        <item>06/1900/0501勞動節</item>
+        <item>07/1949/1001國慶節</item>
+    </string-array>
+    <string-array name="holiday_tradition_festival">
+        <item>01/0101春節</item>
+        <item>02/0505端午節</item>
+        <item>03/0815中秋節</item>
+    </string-array>
+    <string-array name="lunar_first_of_month">
+        <item>春節</item>
+        <item>二月</item>
+        <item>三月</item>
+        <item>四月</item>
+        <item>五月</item>
+        <item>六月</item>
+        <item>七月</item>
+        <item>八月</item>
+        <item>九月</item>
+        <item>十月</item>
+        <item>冬月</item>
+        <item>臘月</item>
+    </string-array>
+    <string-array name="lunar_str">
+        <item>初一</item>
+        <item>初二</item>
+        <item>初三</item>
+        <item>初四</item>
+        <item>初五</item>
+        <item>初六</item>
+        <item>初七</item>
+        <item>初八</item>
+        <item>初九</item>
+        <item>初十</item>
+        <item>十一</item>
+        <item>十二</item>
+        <item>十三</item>
+        <item>十四</item>
+        <item>十五</item>
+        <item>十六</item>
+        <item>十七</item>
+        <item>十八</item>
+        <item>十九</item>
+        <item>二十</item>
+        <item>廿一</item>
+        <item>廿二</item>
+        <item>廿三</item>
+        <item>廿四</item>
+        <item>廿五</item>
+        <item>廿六</item>
+        <item>廿七</item>
+        <item>廿八</item>
+        <item>廿九</item>
+        <item>三十</item>
+    </string-array>
+    <string-array name="modify_repeat_event">
+        <item>僅修改目前行程</item>
+        <item>僅修改目前及以後行程</item>
+        <item>修改所有行程</item>
+    </string-array>
+    <string-array name="month_labels">
+        <item>1 月</item>
+        <item>2 月</item>
+        <item>3 月</item>
+        <item>4 月</item>
+        <item>5 月</item>
+        <item>6 月</item>
+        <item>7 月</item>
+        <item>8 月</item>
+        <item>9 月</item>
+        <item>10 月</item>
+        <item>11 月</item>
+        <item>12 月</item>
+    </string-array>
+    <string-array name="prefEntries_alerts_vibrateWhen">
+        <item>始終</item>
+        <item>僅在靜音時</item>
+        <item>一律不</item>
+    </string-array>
+    <string-array name="preferences_default_reminder_labels">
+        <item>不提醒</item>
+        <item>準時</item>
+        <item>提前15分鐘</item>
+        <item>提前30分鐘</item>
+        <item>提前1小時</item>
+        <item>提前2小時</item>
+        <item>提前1天</item>
+        <item>提前2天</item>
+    </string-array>
+    <string-array name="preferences_week_start_day_labels">
+        <item>預設的語言區域</item>
+        <item>星期六</item>
+        <item>星期日</item>
+        <item>星期一</item>
+    </string-array>
+    <string-array name="quick_response_defaults">
+        <item>我會遲到幾分鐘。</item>
+        <item>我大約 10 分鐘後抵達。</item>
+        <item>別等我，請直接開始。</item>
+        <item>抱歉不克前往。我們再約時間。</item>
+    </string-array>
+    <string-array name="reminder_methods_labels">
+        <item>通知</item>
+        <item>電子郵件</item>
+        <item>文字簡訊</item>
+    </string-array>
+    <string-array name="reminder_minutes_labels">
+        <item>無</item>
+        <item>行程開始時</item>
+        <item>5 分鐘前</item>
+        <item>15 分鐘前</item>
+        <item>30 分鐘前</item>
+        <item>1 小時前</item>
+        <item>2 小時前</item>
+        <item>1 天前</item>
+        <item>2 天前</item>
+        <item>7 天前</item>
+    </string-array>
+    <string-array name="share_type_image">
+        <item>@string/share_type_image</item>
+    </string-array>
+    <string-array name="solar_festival">
+        <item>1900/0101元旦</item>
+        <item>2021/0110中國人民警察節</item>
+        <item>1900/0214情人節</item>
+        <item>1900/0308婦女節</item>
+        <item>1900/0312植樹節</item>
+        <item>1983/0315消費者權益日</item>
+        <item>1900/0401愚人節</item>
+        <item>1996/0423世界讀書日</item>
+        <item>1970/0422世界地球日</item>
+        <item>1900/0501勞動節</item>
+        <item>1900/0504青年節</item>
+        <item>1900/0601兒童節</item>
+        <item>1972/0605世界环境日</item>
+        <item>1938/0701建黨節</item>
+        <item>1937/0707七·七事變</item>
+        <item>1933/0801建軍節</item>
+        <item>2015/0903抗戰勝利紀念日</item>
+        <item>1900/0910教師節</item>
+        <item>1931/0918九·一八事變</item>
+        <item>1949/1001國慶節</item>
+        <item>1900/1031萬聖夜</item>
+        <item>2015/1213國家公祭日</item>
+        <item>1900/1224平安夜</item>
+        <item>1900/1225聖誕節</item>
+        <item>1945/0815日本投降日</item>
+        <item>1997/0701香港回歸紀念日</item>
+        <item>1999/1220澳門回歸紀念日</item>
+        <item>2014/0930烈士紀念日</item>
+        <item>2018/0819中國醫師節</item>
+        <item>2000/1108記者節</item>
+        <item>2025/1025台灣光復紀念日</item>
+        <item>1987/0626國際禁毒日</item>
+        <item>1911/1010辛亥革命紀念日</item>
+        <item>1950/1224長津湖戰役勝利日</item>
+        <item>1950/1025抗美援朝紀念日</item>
+    </string-array>
+    <string-array name="solar_term_zh">
+        <item>春分</item>
+        <item>清明</item>
+        <item>穀雨</item>
+        <item>立夏</item>
+        <item>小滿</item>
+        <item>芒種</item>
+        <item>夏至</item>
+        <item>小暑</item>
+        <item>大暑</item>
+        <item>立秋</item>
+        <item>處暑</item>
+        <item>白露</item>
+        <item>秋分</item>
+        <item>寒露</item>
+        <item>霜降</item>
+        <item>立冬</item>
+        <item>小雪</item>
+        <item>大雪</item>
+        <item>冬至</item>
+        <item>小寒</item>
+        <item>大寒</item>
+        <item>立春</item>
+        <item>雨水</item>
+        <item>驚蟄</item>
+    </string-array>
+    <string-array name="special_festivals">
+        <item>母親節</item>
+        <item>父親節</item>
+        <item>感恩節</item>
+    </string-array>
+    <string-array name="timezone_labels_new">
+        <item>馬紹爾群島</item>
+        <item>中途島</item>
+        <item>夏威夷</item>
+        <item>阿拉斯加州</item>
+        <item>太平洋時間</item>
+        <item>蒂華納</item>
+        <item>亞利桑那州</item>
+        <item>奇瓦瓦州</item>
+        <item>山區時間</item>
+        <item>中美洲</item>
+        <item>中部標準時間</item>
+        <item>墨西哥城</item>
+        <item>薩斯喀徹溫省</item>
+        <item>波哥大</item>
+        <item>東部時間</item>
+        <item>委內瑞拉</item>
+        <item>大西洋時間</item>
+        <item>馬瑙斯</item>
+        <item>聖地亞哥</item>
+        <item>紐芬蘭省</item>
+        <item>巴西利亞</item>
+        <item>布宜諾斯艾利斯</item>
+        <item>格陵蘭</item>
+        <item>蒙特維多</item>
+        <item>大西洋中部地區</item>
+        <item>亞速爾</item>
+        <item>佛得角群島</item>
+        <item>卡薩布蘭卡</item>
+        <item>倫敦，都柏林</item>
+        <item>阿姆斯特丹，柏林</item>
+        <item>貝爾格萊德</item>
+        <item>布魯塞爾</item>
+        <item>塞拉耶佛</item>
+        <item>溫荷克</item>
+        <item>西非時間</item>
+        <item>阿曼，約旦</item>
+        <item>雅典，伊斯坦堡</item>
+        <item>貝魯特，黎巴嫩</item>
+        <item>開羅</item>
+        <item>赫爾辛基</item>
+        <item>耶路撒冷</item>
+        <item>明斯克</item>
+        <item>哈拉雷</item>
+        <item>巴格達</item>
+        <item>莫斯科</item>
+        <item>科威特</item>
+        <item>內羅畢</item>
+        <item>德黑蘭</item>
+        <item>巴庫</item>
+        <item>第比利斯</item>
+        <item>埃里溫</item>
+        <item>杜拜</item>
+        <item>喀布爾</item>
+        <item>伊斯蘭馬巴德，卡拉奇</item>
+        <item>烏拉爾斯克</item>
+        <item>葉卡捷琳堡</item>
+        <item>加爾各答</item>
+        <item>斯里蘭卡</item>
+        <item>加德滿都</item>
+        <item>阿斯塔納</item>
+        <item>仰光</item>
+        <item>克拉斯諾亞爾斯克</item>
+        <item>曼谷</item>
+        <item>北京</item>
+        <item>中國香港</item>
+        <item>伊爾庫茨克</item>
+        <item>吉隆坡</item>
+        <item>伯斯</item>
+        <item>中國台北</item>
+        <item>首爾</item>
+        <item>東京，大阪府</item>
+        <item>雅庫茨克</item>
+        <item>阿德萊德</item>
+        <item>達爾文</item>
+        <item>布里斯本</item>
+        <item>荷巴特</item>
+        <item>雪梨，坎培拉</item>
+        <item>海參崴</item>
+        <item>關島</item>
+        <item>馬加丹</item>
+        <item>奧克蘭</item>
+        <item>斐濟</item>
+        <item>東加</item>
+    </string-array>
+    <string-array name="tradition_festival">
+        <item>除夕</item>
+        <item>0101春節</item>
+        <item>0107人日節</item>
+        <item>0115元宵節</item>
+        <item>0202龍抬頭</item>
+        <item>0303上巳節</item>
+        <item>0505端午節</item>
+        <item>0707七夕節</item>
+        <item>0715中元節</item>
+        <item>0815中秋節</item>
+        <item>0909重陽節</item>
+        <item>1001寒衣節</item>
+        <item>1015下元節</item>
+        <item>1208臘八節</item>
+        <item>1216尾牙</item>
+        <item>1223小年北</item>
+        <item>1224小年南</item>
+    </string-array>
+    <string-array name="usemainnumexist_dialog_items">
+        <item>撥打電話</item>
+        <item>傳送簡訊</item>
+        <item>儲存號碼</item>
+        <item>複製號碼</item>
+    </string-array>
+    <string-array name="usemainnumexist_dialog_items_no_call">
+        <item>傳送簡訊</item>
+        <item>儲存號碼</item>
+        <item>複製號碼</item>
+    </string-array>
+    <string-array name="usemainnumexist_dialog_items_without_save">
+        <item>撥打電話</item>
+        <item>傳送簡訊</item>
+        <item>複製號碼</item>
+    </string-array>
+    <string-array name="usemainnumexist_dialog_items_without_save_no_call">
+        <item>傳送簡訊</item>
+        <item>複製號碼</item>
+    </string-array>
+    <string-array name="web_dialog_items">
+        <item>開啟網址（需連線網路）</item>
+        <item>將網址儲存為書籤</item>
+        <item>複製網址</item>
+    </string-array>
+    <string-array name="week_days">
+        <item>星期日</item>
+        <item>星期一</item>
+        <item>星期二</item>
+        <item>星期三</item>
+        <item>星期四</item>
+        <item>星期五</item>
+        <item>星期六</item>
+    </string-array>
+    <string-array name="week_start_day">
+        <item>星期日</item>
+        <item>星期一</item>
+        <item>星期二</item>
+        <item>星期三</item>
+        <item>星期四</item>
+        <item>星期五</item>
+        <item>星期六</item>
+    </string-array>
+    <string-array name="week_string_array">
+        <item>日</item>
+        <item>一</item>
+        <item>二</item>
+        <item>三</item>
+        <item>四</item>
+        <item>五</item>
+        <item>六</item>
+    </string-array>
+</resources>

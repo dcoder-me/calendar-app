@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.calendar.module.invitation.ContactItemView android:id="@id/rel_contact_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_64" android:paddingEnd="@dimen/dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/cv_head" android:layout_width="@dimen/dp_36" android:layout_height="@dimen/dp_36" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dp_16">
+        <TextView android:textSize="@dimen/dp_18" android:textColor="@color/coui_color_white" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_letter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:fontFamily="sans-serif-light" />
+    </FrameLayout>
+    <LinearLayout android:gravity="end|bottom" android:layout_width="@dimen/dp_39_1" android:layout_height="@dimen/dp_42" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dp_16">
+        <ImageView android:id="@id/tv_status" android:visibility="gone" android:layout_width="@dimen/dp_16" android:layout_height="@dimen/dp_16" android:contentDescription="@null" />
+    </LinearLayout>
+    <com.coui.appcompat.checkbox.COUICheckBox android:id="@id/check_box" android:background="@null" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/contact_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dp_16" android:layout_toStartOf="@id/check_box" android:layout_toEndOf="@id/cv_head" android:layout_marginVertical="@dimen/dp_10">
+        <TextView android:textSize="@dimen/sp_16" android:textColor="@color/black" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="sans-serif-medium" android:textAlignment="viewStart" />
+        <TextView android:textSize="@dimen/sp_14" android:ellipsize="end" android:id="@id/tv_mail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_2" android:maxLines="1" android:fontFamily="sans-serif-regular" android:textAlignment="viewStart" />
+    </LinearLayout>
+    <View android:id="@id/contact_item_div" android:background="?couiColorDivider" android:layout_width="0.0dp" android:layout_height="@dimen/dp_0_3" android:layout_alignParentBottom="true" android:layout_alignStart="@id/contact_content" android:layout_alignParentEnd="true" />
+</com.android.calendar.module.invitation.ContactItemView>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_month_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_18">
+        <TextView android:textSize="@dimen/sp_24" android:textColor="?couiColorLabelPrimary" android:id="@id/tv_month_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif-semibold" android:textFontWeight="600" />
+        <TextView android:textSize="@dimen/sp_22" android:textColor="?couiColorLabelPrimary" android:id="@id/tv_month" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="月" android:fontFamily="sans-serif-medium" android:textFontWeight="700" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/sp_22" android:textStyle="bold" android:textColor="?couiColorPrimary" android:id="@id/tv_month_title_other" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_18" />
+    <View android:id="@id/divider_view" android:background="@color/coui_color_divider" android:layout_width="match_parent" android:layout_height="@dimen/divider_background_height" android:layout_marginTop="@dimen/dp_4" android:layout_marginBottom="@dimen/dp_10" android:forceDarkAllowed="false" />
+</LinearLayout>

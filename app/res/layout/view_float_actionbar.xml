@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.floatingactionbutton.COUIFloatingButton android:id="@id/fb_create_event" android:visibility="gone" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:transitionName="shared_element_end_root" android:forceDarkAllowed="false" app:fabButtonSize="@dimen/dp_44" app:mainFloatingButtonBackgroundColor="@color/White" app:mainFloatingButtonSrc="@drawable/color_floating_button_icon_add_small"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

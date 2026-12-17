@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/root_view" android:background="@color/white" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <ScrollView android:scrollbarSize="@dimen/dp_2" android:id="@id/content_view" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="always" android:nestedScrollingEnabled="true">
+            <LinearLayout android:orientation="vertical" android:id="@id/container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/dp_24" />
+        </ScrollView>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <include android:id="@id/appBarLayout" layout="@layout/coui_appbar_with_divider_layout" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

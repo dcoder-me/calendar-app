@@ -1,0 +1,56 @@
+.class public final synthetic Lka/a;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:Lof/f;
+
+.field public final synthetic b:Lcom/coloros/calendar/framework/cloudsyncability/config/CloudAccountAgentImpl;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lof/f;Lcom/coloros/calendar/framework/cloudsyncability/config/CloudAccountAgentImpl;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lka/a;->a:Lof/f;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lka/a;->b:Lcom/coloros/calendar/framework/cloudsyncability/config/CloudAccountAgentImpl;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lka/a;->a:Lof/f;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lka/a;->b:Lcom/coloros/calendar/framework/cloudsyncability/config/CloudAccountAgentImpl;
+
+    .line 4
+    .line 5
+    invoke-static {v0, p0}, Lcom/coloros/calendar/framework/cloudsyncability/config/CloudAccountAgentImpl;->b(Lof/f;Lcom/coloros/calendar/framework/cloudsyncability/config/CloudAccountAgentImpl;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method

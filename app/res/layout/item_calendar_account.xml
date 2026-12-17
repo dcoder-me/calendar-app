@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/oppo_category_root" android:tag="layout/item_calendar_account_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/tv_account_name" android:layout_marginTop="@dimen/dp_19" android:textAllCaps="false" android:layout_marginStart="@dimen/calendar_list_margin" android:layout_marginEnd="@dimen/calendar_list_margin" style="@style/Widget.COUI.List.Category.Title" />
+</LinearLayout>

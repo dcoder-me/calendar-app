@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="end_repeat_number">
+        <item quantity="one">Après %d occurrence</item>
+        <item quantity="other">Après %d occurrences</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">Après %d occurrence</item>
+        <item quantity="other">Après %d occurrences</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d occurrence</item>
+        <item quantity="other">%d occurrences</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Tous les jours</item>
+        <item quantity="other">Tous les %d jours</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Chaque mois</item>
+        <item quantity="other">tous les %d mois</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Chaque semaine</item>
+        <item quantity="other">Toutes les %d semaines</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Tous les ans</item>
+        <item quantity="other">tous les %d ans</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Tous les jours</item>
+        <item quantity="other">Tous les %d jours</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Chaque mois</item>
+        <item quantity="other">Tous les %d mois</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Chaque semaine</item>
+        <item quantity="other">Toutes les %d semaines</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Tous les ans</item>
+        <item quantity="other">tous les %d ans</item>
+    </plurals>
+</resources>

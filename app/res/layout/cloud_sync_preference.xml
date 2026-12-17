@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/bg_shape_cloud_round_9" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_40" android:layout_marginTop="@dimen/dp_24" app:round="@dimen/dp_12">
+        <TextView android:textSize="@dimen/dp_6" android:textStyle="bold" android:textColor="#0a7ffb" android:id="@id/tv_week" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_2" android:includeFontPadding="false" android:textFontWeight="700" />
+        <com.android.calendar.oppo.view.SafeCompactTextView android:textSize="@dimen/sp_20" android:textColor="#000000" android:id="@id/tv_day" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_2" android:layout_marginBottom="@dimen/dp_2" android:includeFontPadding="false" android:lineSpacingMultiplier="0.0" android:fontFamily="sans-serif-medium" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/dp_18" android:textColor="@color/coui_color_primary_neutral" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_8" android:text="@string/calendar_cloud_service" android:fontFamily="sans-serif-medium" style="@style/couiTextAppearanceHeadline3" />
+    <TextView android:textSize="@dimen/dp_14" android:textColor="@color/coui_color_label_secondary" android:gravity="center_horizontal" android:id="@id/tv_cloud_des" android:paddingBottom="@dimen/dp_24" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_2" android:text="@string/calendar_cloud_service_des_os16" android:textFontWeight="400" />
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.coloros.calendar.foundation.uikitlib.monthview.WeekBar android:id="@id/week" android:background="@color/base_background_color" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <FrameLayout android:id="@id/viewpager_parent" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/week">
+            <com.coloros.calendar.foundation.uikitlib.monthview.MonthViewPager android:id="@id/month" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:soundEffectsEnabled="false" android:contentDescription="@null" />
+        </FrameLayout>
+        <View android:id="@id/vertical_divider" android:tag="month_vertical_divider" android:background="@color/coui_divider_background_color" android:visibility="gone" android:layout_width="1.0px" android:layout_height="match_parent" android:forceDarkAllowed="false" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

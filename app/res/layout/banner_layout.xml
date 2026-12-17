@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/banner_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/img_banner" android:visibility="gone" android:layout_width="match_parent" android:layout_height="74.0dp" android:scaleType="fitXY" />
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/banner_text_container" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toStartOf="@id/close_container">
+        <ImageView android:id="@id/banner_icon" android:layout_width="58.0dp" android:layout_height="58.0dp" android:layout_centerVertical="true" />
+        <LinearLayout android:orientation="vertical" android:id="@id/banner_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="12.0dp" android:layout_toEndOf="@id/banner_icon">
+            <TextView android:textAppearance="@style/fbCopyCouiTextAppearanceButton" android:textColor="@color/cdp_banner_primary_neutral" android:ellipsize="end" android:id="@id/banner_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="诚邀您参与使用体验调研" android:maxLines="1" />
+            <TextView android:textAppearance="@style/fbCopyCouiTextAppearanceDescription" android:textColor="@color/cdp_banner_secondary_neutral" android:ellipsize="end" android:id="@id/banner_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="点击立即参与" android:maxLines="1" />
+        </LinearLayout>
+    </RelativeLayout>
+    <FrameLayout android:id="@id/close_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentEnd="true">
+        <ImageView android:id="@id/banner_A_close" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginTop="12.0dp" android:src="@drawable/banner_a_close" android:scaleType="fitXY" android:layout_marginEnd="14.0dp" />
+        <ImageView android:id="@id/banner_B_close" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginTop="8.0dp" android:src="@drawable/banner_b_close" android:scaleType="fitXY" android:layout_marginEnd="14.0dp" />
+    </FrameLayout>
+</RelativeLayout>

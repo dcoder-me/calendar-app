@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/color_transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/normal_bottom_sheet_toolbar" android:background="@null" android:layout_width="match_parent" android:layout_height="50.0dp" />
+    <com.coui.appcompat.edittext.COUIEditText android:textSize="@dimen/sp_14" android:id="@id/subscribe_input_box" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_20" android:hint="@string/past_or_input_url" android:inputType="textMultiLine" android:layout_marginStart="@dimen/dp_24" android:layout_marginEnd="@dimen/dp_24" app:quickDelete="true" style="?couiEditTextLineHintDisableStyle" />
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/root_view" android:tag="layout/activity_selection_contact_0" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent" android:splitMotionEvents="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.COUIRecyclerView android:id="@id/recyclerView" android:paddingBottom="@dimen/dp_40" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" android:contentDescription="@null" />
+    <include layout="@layout/appbar_with_search_divider_layout" />
+    <com.coui.appcompat.touchsearchview.COUITouchSearchView android:layout_gravity="end|center" android:id="@id/touch_search_bar" android:layout_width="@dimen/dp_22" android:layout_height="@dimen/dp_440" android:contentDescription="@null" android:layout_marginEnd="@dimen/dp_4" app:couiFirstIsCharacter="true" app:couiPopupWinFirstHeight="@dimen/dp_48" app:couiPopupWinFirstTextColor="@color/coui_color_primary_neutral" app:couiPopupWinFirstTextSize="@dimen/sp_20" app:couiPopupWinFirstWidth="@dimen/dp_48" app:couiUnionEnable="true" />
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/search_empty_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.oplus.anim.EffectiveAnimationView android:id="@id/empty_animation_view" android:layout_width="@dimen/dp_280" android:layout_height="@dimen/dp_200" />
+        <TextView android:textSize="@dimen/sp_16" android:textColor="@color/color_time_picker_week_text" android:gravity="center" android:id="@id/tv_empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/no_country" />
+    </LinearLayout>
+    <View android:id="@id/shader_layout" android:background="@drawable/dialog_background" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@null" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="@dimen/dp_24">
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_inviter_no_data" android:contentDescription="@null" />
+        <TextView android:textSize="@dimen/sp_16" android:textColor="@color/black_40" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_8" android:text="@string/no_contacts" />
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

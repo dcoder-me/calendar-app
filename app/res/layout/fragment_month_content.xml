@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coloros.calendar.foundation.uikitlib.monthview.MonthViewLayout android:id="@id/monthViewLayout" android:tag="layout/fragment_month_content_0" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@null"
+  xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.coloros.calendar.foundation.uikitlib.monthview.OplusMonthView android:id="@id/monthView" android:background="@color/base_background_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:contentDescription="@null" app:month_view_type="MONTH_VIEW_TYPE_MONTH" />
+    <androidx.recyclerview.widget.COUIRecyclerView android:id="@id/recycler_view" android:tag="binding_1" android:paddingBottom="@dimen/dp_60" android:focusable="true" android:clickable="true" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@null" />
+    <View android:id="@id/view_divider" android:background="@color/top_tip_frame" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_0.67" android:forceDarkAllowed="false" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/emptyView" android:background="@color/event_fragment_event_info_view_bg_color" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/empty_content" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.4">
+            <com.oplus.anim.EffectiveAnimationView android:id="@id/img" android:layout_width="@dimen/empty_iv_w_os17" android:layout_height="@dimen/empty_iv_h_os17" android:forceDarkAllowed="false" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <com.coui.appcompat.textview.COUITextView android:textSize="@dimen/sp_14" android:textColor="@color/coui_color_label_primary" android:gravity="center" android:id="@id/bottle" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/no_event_hint" android:layout_marginStart="@dimen/dp_64" android:layout_marginEnd="@dimen/dp_64" android:textFontWeight="400" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/img" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/float_layout" android:tag="binding_2" android:background="@color/color_transparent" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include android:id="@id/suggest_layout" layout="@layout/layout_monthview_suggest_event_group" />
+        <include android:id="@id/time_layout" layout="@layout/layout_monthview_left_right_time" />
+    </LinearLayout>
+</com.coloros.calendar.foundation.uikitlib.monthview.MonthViewLayout>

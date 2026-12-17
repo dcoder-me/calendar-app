@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:orientation="vertical" android:id="@id/single_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dp_32" android:paddingEnd="@dimen/dp_32" app:couiCardRadius="@dimen/dp_12" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <FrameLayout android:id="@id/input_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+            <LinearLayout android:orientation="vertical" android:id="@id/edittext_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <TextView android:textSize="12.0sp" android:textColor="?couiColorHintNeutral" android:layout_gravity="end|bottom" android:id="@id/input_count" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:paddingEnd="4.0dp" />
+        </FrameLayout>
+    </com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

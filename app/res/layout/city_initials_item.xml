@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="vertical" android:tag="layout/city_initials_item_0" android:background="@drawable/calendar_common_list_item_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_64"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/sp_14" android:textColor="@color/calendar_home_today_btn_color" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/index_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textAlignment="viewStart" android:layout_marginStart="@dimen/dp_24" android:layout_marginEnd="@dimen/dp_24" />
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:background="@drawable/alarm_group_list_selector_item" android:paddingTop="@dimen/dp_12" android:paddingBottom="@dimen/dp_12" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dp_24" android:paddingEnd="@dimen/dp_24">
+        <TextView android:textSize="@dimen/sp_16" android:textColor="@color/calendar_home_today_btn_color" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/list_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:fontFamily="sans-serif-medium" android:textAlignment="viewStart" />
+        <View android:layout_width="match_parent" android:layout_height="@dimen/dp_3" />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/black_60" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/gmt" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:textAlignment="viewStart" />
+    </LinearLayout>
+    <View android:layout_gravity="bottom" android:id="@id/divider_line" android:background="?couiColorDivider" android:layout_width="match_parent" android:layout_height="0.33000004dp" android:layout_marginStart="@dimen/dp_24" android:layout_marginEnd="@dimen/dp_24" android:forceDarkAllowed="false" />
+</LinearLayout>

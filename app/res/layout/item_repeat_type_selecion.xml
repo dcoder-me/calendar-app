@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/item_repeat_type_selecion_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dp_16" android:paddingEnd="@dimen/dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <CheckedTextView android:textSize="@dimen/sp_16" android:textColor="@color/black_85" android:gravity="center_vertical" android:id="@id/check" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:checkMark="?android:listChoiceIndicatorSingle" android:minHeight="@dimen/importer_list_item_height" android:fontFamily="sans-serif-medium" />
+    <View android:background="?couiColorDivider" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_3" android:paddingStart="@dimen/support_preference_listview_item_checkTextView_padding_left" android:paddingEnd="@dimen/support_preference_listview_item_checkTextView_padding_right" />
+</LinearLayout>

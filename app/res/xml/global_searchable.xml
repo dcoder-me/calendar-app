@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<searchable android:label="@string/app_label" android:value="com.android.calendar.oppo.search.GlobalSearchSupport" android:hint="@string/agenda_search_hint" android:searchMode="showSearchLabelAsBadge" android:searchSuggestAuthority="com.android.calendar.search.AUTHORITY" android:searchSuggestSelection=" ? " android:searchSuggestIntentData="content://com.android.calendar/events" android:imeOptions="actionSearch" android:includeInGlobalSearch="true" android:searchSettingsDescription="@string/global_search_descrip"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

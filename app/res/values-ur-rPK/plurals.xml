@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">%s دن میں</item>
+        <item quantity="other">%s دنوں میں</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s دن پہلے</item>
+        <item quantity="other">%s دن قبل</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">‫‏%d‬ دفعہ واقع ہونے کے بعد ختم کریں</item>
+        <item quantity="other">‫‏%d‬ دفعہ واقع ہونے کے بعد ختم کریں</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">%s وقوعے کے بعد</item>
+        <item quantity="other">%s وقوعوں کے بعد</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">ایک وقت میں %1$s سے زيادہ آئٹم منتخب نہیں کیا جا سکتا</item>
+        <item quantity="other">ایک وقت میں %1$s سے زيادہ آئٹمز منتخب نہیں کیے جا سکتے</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">‏%1$s‬ منتخب کیا گیا</item>
+        <item quantity="other">‏%1$s‬ منتخب کیا گیا</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">%d پیغام حذف کریں</item>
+        <item quantity="other">%d پیغامات حذف کریں</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">%s رابطہ منتخب کیا گیا</item>
+        <item quantity="other">%d رابطے منتخب کیے گئے</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‫‏‧‬ %2$d مہینہ</item>
+        <item quantity="other">%1$s ‫‏‧‬ %2$d مہینے</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‫‏‧‬ %2$d سال</item>
+        <item quantity="other">%1$s ‫‏‧‬ %2$d سال</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s اینیورسری</item>
+        <item quantity="other">%s اینیورسری</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‫‏‧‬ %2$d سال عمر</item>
+        <item quantity="other">%1$s ‫‏‧‬ %2$d سال عمر</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‫‏‧‬ %2$d سالگرہ</item>
+        <item quantity="other">%1$s ‫‏‧‬ %2$d سالگرہ</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‫‏‧‬ %2$d اینیورسری</item>
+        <item quantity="other">%1$s ‫‏‧‬ %2$d اینیورسری</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">دن پہلے</item>
+        <item quantity="other">دن قبل</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">‫‏%s‬ دن</item>
+        <item quantity="other">‫‏%s‬ دن</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">صفحہ %1$d از %2$d</item>
+        <item quantity="other">صفحہ %1$d از %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‫‏‧‬ %2$d دن میں</item>
+        <item quantity="other">%1$s ‫‏‧‬ %2$d دنوں میں</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">دن</item>
+        <item quantity="other">دن</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">‫‏%d‬ دن</item>
+        <item quantity="other">‫‏%d‬ دن</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d ایونٹ کو مستقل طور پر حذف کر دیا جائے گا۔</item>
+        <item quantity="other">%d ایونٹس کو مستقل طور پر حذف کر دیا جائے گا۔</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">%1$sٹو ڈو حذف کریں؟</item>
+        <item quantity="other">%1$s کرنے کے کاموں حذف کریں؟</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s‫‏‬ ٹو ڈو کو مستقل طور پر حذف کر دیا جائے گا۔</item>
+        <item quantity="other">%1$s‫‏‬ کرنے کے کاموں کو مستقل طور پر حذف کر دیا جائے گا۔</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">%d دفعہ ہونے کے بعد</item>
+        <item quantity="other">%d دفعہ ہونے کے بعد</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d دفعہ کے لیے</item>
+        <item quantity="other">%d دفعہ کے لیے</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d مدعو شدہ</item>
+        <item quantity="other">%d مدعو شدہ</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d گھنٹہ</item>
+        <item quantity="other">%d گھنٹے</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">‫‏%d‬ کو منتخب کیا گیا</item>
+        <item quantity="other">‫‏%d‬ کو منتخب کیا گیا</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">‫‏%d‬ کو منتخب کیا گیا</item>
+        <item quantity="other">‫‏%d‬ کو منتخب کیا گیا</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">‫‏%d‬ شخص</item>
+        <item quantity="other">%d لوگ</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%dمنٹ</item>
+        <item quantity="other">%dمنٹس</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">‫‏%1$d‬ ٹو ڈو</item>
+        <item quantity="other">‫‏%1$d‬ کرنے کے کام</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">%d دن میں کوئی ایونٹ نہیں</item>
+        <item quantity="other">%d دنوں میں کوئی ایونٹ نہیں</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d وقوعہ</item>
+        <item quantity="other">%d وقوعے</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s سالگرہ</item>
+        <item quantity="other">%s سالگرہ</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">%d دن دکھایا جا رہا ہے</item>
+        <item quantity="other">%d دن دکھائے جا رہے ہیں</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d دن پہلے بوقت</item>
+        <item quantity="other">%d دن پہلے بوقت</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d نئی اطلاع</item>
+        <item quantity="other">%d نئے اعلانات</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">ہر روز</item>
+        <item quantity="other">ہر %d دن بعد</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">ہر مہینے</item>
+        <item quantity="other">ہر %d مہینے بعد</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">ہر ہفتے</item>
+        <item quantity="other">ہر %d ہفتے بعد</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">ہر سال</item>
+        <item quantity="other">ہر %d سال بعد</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">ہر روز</item>
+        <item quantity="other">ہر %d دن بعد</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">ہر روز دوہرائیں</item>
+        <item quantity="other">ہر %d روز بعد دوہرائیں</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">ہر %s دن</item>
+        <item quantity="other">ہر %s دن</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">ہر %2$s مہینے کی %1$s کو</item>
+        <item quantity="other">ہر %2$s مہینے کی %1$s کو</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">ہر %2$s ہفتے کی %1$s کو</item>
+        <item quantity="other">ہر %2$s ہفتے کی %1$s کو</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">ہر مہینے</item>
+        <item quantity="other">ہر %d مہینے بعد</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">ہر مہینے %1$s پر دوہرائیں</item>
+        <item quantity="other">ہر %2$d مہینوں بعد %1$s کو دوہرائیں</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">ہر %2$s مہینے کی %1$s کو</item>
+        <item quantity="other">ہر %2$s مہینے کی %1$s کو</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">ہر ہفتے</item>
+        <item quantity="other">ہر %d ہفتے بعد</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">ہر %1$s کو دوہرائیں</item>
+        <item quantity="other">ہر %2$d ہفتوں بعد %1$s کو دوہرائیں</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">ہر %2$s ہفتے کی %1$s کو</item>
+        <item quantity="other">ہر %2$s ہفتے کی %1$s کو</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">ہر سال</item>
+        <item quantity="other">ہر %d سال بعد</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">ہر سال دوہرائیں</item>
+        <item quantity="other">ہر %d سال بعد دوہرائیں</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">ہر %s سال</item>
+        <item quantity="other">ہر %s سال</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">%1$s اور %2$s کے درمیان آپ کا %3$d اور ایونٹ ہے۔</item>
+        <item quantity="other">%1$s اور %2$s کے درمیان آپ کے %3$d اور ایونٹس ہیں۔</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">%1$s %2$s اور %3$s %4$s کے درمیان آپ کا %5$d اور ایونٹ ہے۔</item>
+        <item quantity="other">%1$s %2$s اور %3$s %4$s کے درمیان آپ کے %5$d اور ایونٹس ہیں۔</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">اس عرصے کے دوران %1$d اور ایونٹ</item>
+        <item quantity="other">اس عرصے کے دوران %1$d اور ایونٹس</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s ‫‏•‬ %2$d دن میں</item>
+        <item quantity="other">%1$s ‫‏•‬ %2$d دنوں میں</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s ‫‏•‬ %2$d دن پہلے</item>
+        <item quantity="other">%1$s ‫‏•‬ %2$d دن پہلے</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">پچھلے ہفتے آپ نے %d کرنے کا کام مکمل کیا ہے۔</item>
+        <item quantity="other">پچھلے ہفتے آپ نے %d کرنے کے کام مکمل کیے ہیں۔</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">آپ نے اب تک %d کرنے کا کام مکمل کیا ہے۔</item>
+        <item quantity="other">آپ نے اب تک %d کرنے کے کام مکمل کیے ہیں۔</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 دن قبل</item>
+        <item quantity="other">%d دن قبل</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 گھنٹہ قبل</item>
+        <item quantity="other">%d گھنٹے قبل</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 منٹ قبل</item>
+        <item quantity="other">%d منٹ قبل</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d تجویز کردہ ایونٹ</item>
+        <item quantity="other">%1$d تجویز کردہ ایونٹس</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d آج کا تجویز کردہ ایونٹ</item>
+        <item quantity="other">%1$dآج کے تجویز کردہ ایونٹس</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d تجویز کردہ ٹو ڈو</item>
+        <item quantity="other">%1$d تجویز کردہ ٹو ڈوز</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d آج تجویز کردہ ٹو ڈو</item>
+        <item quantity="other">%1$d آج تجویز کردہ ٹو ڈوز</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">%d ایونٹ حذف کریں؟</item>
+        <item quantity="other">%d ایونٹس حذف کریں؟</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">%d یاددہانی سیٹ کی گئی ہے۔</item>
+        <item quantity="other">%d یاددہانیاں سیٹ کی گئی ہیں۔</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s ‫‏•‬ %2$d اینیورسری</item>
+        <item quantity="other">%1$s ‫‏•‬ %2$d اینیورسری</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">%1$s کے دن کی %2$d اینیورسری تک</item>
+        <item quantity="other">%1$s کے دن کی %2$d اینیورسری تک</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d سالگرہ</item>
+        <item quantity="other">%1$s • %2$d سالگرہ</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d سالگرہ
+ اب سے دن بعد"</item>
+        <item quantity="other">"%1$s • %2$d سالگرہ
+ اب سے دن بعد"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">%1$s کی سالگرہ • %2$d دن میں</item>
+        <item quantity="other">%1$s کی سالگرہ • %2$d دنوں میں</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s کی عمر %2$d ہو جائے گی</item>
+        <item quantity="other">%1$s کی عمر %2$d ہو جائے گی</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s کی عمر %2$d ہو گئی ہے</item>
+        <item quantity="other">%1$s کی عمر %2$d ہو گئی ہے</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s کی عمر %2$d
+ اب سے دن بعد"</item>
+        <item quantity="other">"%1$s کی عمر %2$d
+ اب سے دن بعد"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s کی عمر %2$d ہو گئی ہے</item>
+        <item quantity="other">%1$s کی عمر %2$d ہو گئی ہے</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$sکرنے کے کام کو مستقل طور پر اس ڈيوائس، کلاؤڈ اور دیگر سنک کردہ ڈيوائسز سے حذف کر ديا جائے گا۔</item>
+        <item quantity="other">%1$sکرنے کے کاموں کو مستقل طور پر اس ڈيوائس، کلاؤڈ اور دیگر سنک کردہ ڈيوائسز سے حذف کر ديا جائے گا۔</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">%1$sکرنے کا کام حذف کریں؟</item>
+        <item quantity="other">%1$sکرنے کے کام حذف کریں؟</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/calendar_item_icon" />
+        <TextView android:textSize="@dimen/dp_12" android:textColor="@color/label_calendar_text_color_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="黄历｜辛丑年 癸巳月 己未日 星期二" android:fontFamily="sans-serif" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/dp_16" android:textColor="@color/calendar_month_agendas_type_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_12" android:text="三月三十" android:fontFamily="sans-serif-medium" />
+    <RelativeLayout android:id="@id/yi_ll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+        <TextView android:textSize="@dimen/dp_12" android:textColor="#c79b83" android:id="@id/yi_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/yi_label" style="@style/AlignmentStartStyle" />
+        <TextView android:textSize="@dimen/dp_12" android:textColor="@color/calendar_month_agendas_type_normal" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="进人口  牧养  置产  塞穴  结网" android:maxLines="1" android:fontFamily="sans-serif" android:layout_marginStart="@dimen/dp_6" android:layout_toEndOf="@id/yi_tv" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_4">
+        <TextView android:textSize="@dimen/dp_12" android:textColor="@color/calendar_home_sub_title_text_color" android:id="@id/ji_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ji_label" style="@style/AlignmentStartStyle" />
+        <TextView android:textSize="@dimen/dp_12" android:textColor="@color/calendar_month_agendas_type_normal" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="余事勿取" android:maxLines="1" android:fontFamily="sans-serif" android:layout_marginStart="@dimen/dp_6" android:layout_toEndOf="@id/ji_tv" />
+    </RelativeLayout>
+</LinearLayout>

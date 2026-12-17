@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/home" android:checked="true" android:title="@string/app_label" android:checkable="true" />
+    <item android:icon="@drawable/navi_ic_my" android:id="@id/my" android:title="@string/tab_mine" android:checkable="true" />
+</menu>

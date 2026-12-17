@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oplus="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory oplus:isFirstCategory="true">
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/all_day_agenda" android:key="key_all_day_agenda" />
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/general_agenda" android:key="preferences_default_reminder" />
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/birthdays_anniversaries_countdowns" android:key="key_birthdays_anniversaries" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</androidx.preference.PreferenceScreen>

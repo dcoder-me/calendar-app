@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">Po %s d.</item>
+        <item quantity="few">Po %s d.</item>
+        <item quantity="many">Po %s d.</item>
+        <item quantity="other">Po %s d.</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">Prieš %s d.</item>
+        <item quantity="few">Prieš %s d.</item>
+        <item quantity="many">Prieš %s d.</item>
+        <item quantity="other">Prieš %s d.</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">Baigti po %d pasikartojimo</item>
+        <item quantity="few">Baigti po %d pasikartojimų</item>
+        <item quantity="many">Baigti po %d pasikartojimo</item>
+        <item quantity="other">Baigti po %d pasikartojimų</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">Po %s pasikartojimo</item>
+        <item quantity="few">Po %s pasikartojimų</item>
+        <item quantity="many">Po %s pasikartojimų</item>
+        <item quantity="other">Po %s pasikartojimų</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Vienu metu galima pasirinkti ne daugiau kaip %1$s elementą</item>
+        <item quantity="few">Vienu metu galima pasirinkti ne daugiau kaip %1$s elementus</item>
+        <item quantity="many">Vienu metu galima pasirinkti ne daugiau kaip %1$s elementų</item>
+        <item quantity="other">Vienu metu galima pasirinkti ne daugiau kaip %1$s elemento</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">Pasirinkta %1$s</item>
+        <item quantity="few">Pasirinkta %1$s</item>
+        <item quantity="many">Pasirinkta %1$s</item>
+        <item quantity="other">Pasirinkta %1$s</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">Trinti %d žinutę</item>
+        <item quantity="few">Trinti %d žinutes</item>
+        <item quantity="many">Trinti %d žinutės</item>
+        <item quantity="other">Trinti %d žinučių</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">Pasirinktas %s adresatas</item>
+        <item quantity="few">Pasirinkta adresatų: %d</item>
+        <item quantity="many">Pasirinkta adresatų: %d</item>
+        <item quantity="other">Pasirinkta adresatų: %d</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d mėnuo</item>
+        <item quantity="few">%1$s ‧ %2$d mėnesiai</item>
+        <item quantity="many">%1$s ‧ %2$d mėnesių</item>
+        <item quantity="other">%1$s ‧ %2$d mėnesiai</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d metai</item>
+        <item quantity="few">%1$s ‧ %2$d metai</item>
+        <item quantity="many">%1$s ‧ %2$d metų</item>
+        <item quantity="other">%1$s ‧ %2$d metai</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s sukaktis</item>
+        <item quantity="few">%s sukaktis</item>
+        <item quantity="many">%s sukaktis</item>
+        <item quantity="other">%s sukaktis</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d metai</item>
+        <item quantity="few">%1$s ‧ %2$d metai</item>
+        <item quantity="many">%1$s ‧ %2$d metų</item>
+        <item quantity="other">%1$s ‧ %2$d metai</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d gimtadienis</item>
+        <item quantity="few">%1$s ‧ %2$d gimtadienis</item>
+        <item quantity="many">%1$s ‧ %2$d gimtadienis</item>
+        <item quantity="other">%1$s ‧ %2$d gimtadienis</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d sukaktis</item>
+        <item quantity="few">%1$s ‧ %2$d sukaktis</item>
+        <item quantity="many">%1$s ‧ %2$d sukaktis</item>
+        <item quantity="other">%1$s ‧ %2$d sukaktis</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">Prieš d.</item>
+        <item quantity="few">Prieš d.</item>
+        <item quantity="many">Prieš d.</item>
+        <item quantity="other">Prieš d.</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s diena</item>
+        <item quantity="few">%s dienos (-ų)</item>
+        <item quantity="many">%s dienos (-ų)</item>
+        <item quantity="other">%s dienos (-ų)</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">%1$d psl. iš %2$d</item>
+        <item quantity="few">%1$d psl. iš %2$d</item>
+        <item quantity="many">%1$d psl. iš %2$d</item>
+        <item quantity="other">%1$d psl. iš %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ po %2$d dienos</item>
+        <item quantity="few">%1$s ‧ po %2$d dienų</item>
+        <item quantity="many">%1$s ‧ po %2$d dienų</item>
+        <item quantity="other">%1$s ‧ po %2$d dienų</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">diena</item>
+        <item quantity="few">dienos (-ų)</item>
+        <item quantity="many">dienos (-ų)</item>
+        <item quantity="other">d.</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d d.</item>
+        <item quantity="few">%d d.</item>
+        <item quantity="many">%d d.</item>
+        <item quantity="other">%d d.</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d įvykis bus ištrintas visam laikui.</item>
+        <item quantity="few">%d įvykiai bus ištrinti visam laikui.</item>
+        <item quantity="many">%d įvykio bus ištrinti visam laikui.</item>
+        <item quantity="other">%d įvykių bus ištrinti visam laikui.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">Ar ištrinti %1$s užduotį?</item>
+        <item quantity="few">Ar ištrinti užduotis (%1$s)?</item>
+        <item quantity="many">Ar ištrinti užduotis (%1$s)?</item>
+        <item quantity="other">Ar ištrinti užduotis (%1$s)?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s užduotis bus ištrinta visam laikui.</item>
+        <item quantity="few">%1$s užduotys bus ištrintos visam laikui.</item>
+        <item quantity="many">%1$s užduoties bus ištrinta visam laikui.</item>
+        <item quantity="other">%1$s užduočių bus ištrinta visam laikui.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">Po %d pasikartojimo</item>
+        <item quantity="few">Po %d pasikartojimų</item>
+        <item quantity="many">Po %d pasikartojimų</item>
+        <item quantity="other">Po %d pasikartojimų</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d kartą</item>
+        <item quantity="few">%d kartų</item>
+        <item quantity="many">%d kartų</item>
+        <item quantity="other">%d kartų</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">Pakviesta %d</item>
+        <item quantity="few">Pakviesta %d</item>
+        <item quantity="many">Pakviesta %d</item>
+        <item quantity="other">Pakviesta %d</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d val.</item>
+        <item quantity="few">%d val.</item>
+        <item quantity="many">%d val.</item>
+        <item quantity="other">%d val.</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">Pasirinkta: %d</item>
+        <item quantity="few">Pasirinkta: %d</item>
+        <item quantity="many">Pasirinkta: %d</item>
+        <item quantity="other">Pasirinkta: %d</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d žmogus</item>
+        <item quantity="few">%d žmonės (-ių)</item>
+        <item quantity="many">%d žmonės (-ių)</item>
+        <item quantity="other">%d žmonės (-ių)</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d min.</item>
+        <item quantity="few">%d min.</item>
+        <item quantity="many">%d min.</item>
+        <item quantity="other">%d min.</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d užduotis</item>
+        <item quantity="few">%1$d užduotys</item>
+        <item quantity="many">%1$d užduotys</item>
+        <item quantity="other">%1$d užduočių</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">Nėra įvykių per %d d.</item>
+        <item quantity="few">Nėra įvykių per %d d.</item>
+        <item quantity="many">Nėra įvykių per %d d.</item>
+        <item quantity="other">Nėra įvykių per %d d.</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="few">%d</item>
+        <item quantity="many">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d įvykis</item>
+        <item quantity="few">%d pasikartojimai</item>
+        <item quantity="many">%d pasikartojimų</item>
+        <item quantity="other">%d įvykiai</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s gimtadienis</item>
+        <item quantity="few">%s gimtadienis</item>
+        <item quantity="many">%s gimtadienis</item>
+        <item quantity="other">%s gimtadienis</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">Rodoma %d d.</item>
+        <item quantity="few">Rodoma %d d.</item>
+        <item quantity="many">Rodoma %d d.</item>
+        <item quantity="other">Rodoma %d d.</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">Prieš %d d.</item>
+        <item quantity="few">Prieš %d d.</item>
+        <item quantity="many">Prieš %d d.</item>
+        <item quantity="other">Prieš %d d.</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d naujas pranešimas</item>
+        <item quantity="few">%d nauji pranešimai</item>
+        <item quantity="many">%d naujo pranešimo</item>
+        <item quantity="other">Naujų pranešimų: %d</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Kas diena</item>
+        <item quantity="few">Kas %d d.</item>
+        <item quantity="many">Kas %d d.</item>
+        <item quantity="other">Kas %d dienų</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Kas mėnesį</item>
+        <item quantity="few">Kas %d mėn.</item>
+        <item quantity="many">Kas %d mėn.</item>
+        <item quantity="other">Kas %d mėnesius</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Kas savaitę</item>
+        <item quantity="few">Kas %d sav.</item>
+        <item quantity="many">Kas %d sav.</item>
+        <item quantity="other">Kas %d savaites</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Kas metais</item>
+        <item quantity="few">Kas %d m.</item>
+        <item quantity="many">Kas %d m.</item>
+        <item quantity="other">Kas %d metais</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Kas diena</item>
+        <item quantity="few">Kas %d d.</item>
+        <item quantity="many">Kas %d d.</item>
+        <item quantity="other">Kas %d dienų</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Kartoti kiekvieną dieną</item>
+        <item quantity="few">Kartoti kas %d d.</item>
+        <item quantity="many">Kartoti kas %d d.</item>
+        <item quantity="other">Kartoti kas %d d.</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">Kas %s d.</item>
+        <item quantity="few">Kas %s d.</item>
+        <item quantity="many">Kas %s d.</item>
+        <item quantity="other">Kas %s d.</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">Kas %2$s mėn. %1$s</item>
+        <item quantity="few">Kas %2$s mėn. %1$s</item>
+        <item quantity="many">Kas %2$s mėn. %1$s</item>
+        <item quantity="other">Kas %2$s mėn. %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">Kas %2$s sav. %1$s</item>
+        <item quantity="few">Kas %2$s sav. %1$s</item>
+        <item quantity="many">Kas %2$s sav. %1$s</item>
+        <item quantity="other">Kas %2$s sav. %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Kas mėnesį</item>
+        <item quantity="few">Kas %d mėn.</item>
+        <item quantity="many">Kas %d mėn.</item>
+        <item quantity="other">Kas %d mėnesius</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Kartoti kiekvieną mėnesį %1$s</item>
+        <item quantity="few">Kartoti kas %2$d mėn. %1$s</item>
+        <item quantity="many">Kartoti kas %2$d mėn. %1$s</item>
+        <item quantity="other">Kartoti kas %2$d mėn. %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">Kas %2$s mėn. %1$s</item>
+        <item quantity="few">Kas %2$s mėn. %1$s</item>
+        <item quantity="many">Kas %2$s mėn. %1$s</item>
+        <item quantity="other">Kas %2$s mėn. %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Kas savaitę</item>
+        <item quantity="few">Kas %d sav.</item>
+        <item quantity="many">Kas %d sav.</item>
+        <item quantity="other">Kas %d savaites</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Kartoti kiekvieną %1$s</item>
+        <item quantity="few">Kartoti kas %2$d sav. %1$s</item>
+        <item quantity="many">Kartoti kas %2$d sav. %1$s</item>
+        <item quantity="other">Kartoti kas %2$d sav. %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">Kas %2$s sav. %1$s</item>
+        <item quantity="few">Kas %2$s sav. %1$s</item>
+        <item quantity="many">Kas %2$s sav. %1$s</item>
+        <item quantity="other">Kas %2$s sav. %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Kas metais</item>
+        <item quantity="few">Kas %d m.</item>
+        <item quantity="many">Kas %d m.</item>
+        <item quantity="other">Kas %d metais</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Kartoti kasmet</item>
+        <item quantity="few">Kartoti kas %d m.</item>
+        <item quantity="many">Kartoti kas %d m.</item>
+        <item quantity="other">Kartoti kas %d m.</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">Kas %s m.</item>
+        <item quantity="few">Kas %s m.</item>
+        <item quantity="many">Kas %s m.</item>
+        <item quantity="other">Kas %s m.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">Turite %3$d kitą įvykį nuo %1$s iki %2$s.</item>
+        <item quantity="few">Turite kitų įvykių (%3$d) nuo %1$s iki %2$s.</item>
+        <item quantity="many">Turite kitų įvykių (%3$d) nuo %1$s iki %2$s.</item>
+        <item quantity="other">Turite kitų įvykių (%3$d) nuo %1$s iki %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">Turite %5$d kitą įvykį nuo %1$s iki %2$s %3$s%4$s.</item>
+        <item quantity="few">Turite kitų įvykių (%5$d) nuo %1$s iki %2$s %3$s%4$s.</item>
+        <item quantity="many">Turite kitų įvykių (%5$d) nuo %1$s iki %2$s %3$s%4$s.</item>
+        <item quantity="other">Turite kitų įvykių (%5$d) nuo %1$s iki %2$s %3$s%4$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">%1$d kitas įvykis per šį laikotarpį</item>
+        <item quantity="few">Kitų įvykių (%1$d) per šį laikotarpį</item>
+        <item quantity="many">Kitų įvykių (%1$d) per šį laikotarpį</item>
+        <item quantity="other">Kitų įvykių (%1$d) per šį laikotarpį</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • per %2$d d.</item>
+        <item quantity="few">%1$s • per %2$d d.</item>
+        <item quantity="many">%1$s • per %2$d d.</item>
+        <item quantity="other">%1$s • per %2$d d.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">Prieš%1$s • %2$d d.</item>
+        <item quantity="few">Prieš %1$s • %2$d d.</item>
+        <item quantity="many">Prieš %1$s • %2$d d.</item>
+        <item quantity="other">Prieš %1$s • %2$d d.</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">Praėjusią savaitę atlikote %d užduotį.</item>
+        <item quantity="few">Praėjusią savaitę atlikote %d užduotis.</item>
+        <item quantity="many">Praėjusią savaitę atlikote %d užduoties.</item>
+        <item quantity="other">Praėjusią savaitę atlikote %d užduočių.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">Iki šiol atlikote %d užduotį.</item>
+        <item quantity="few">Iki šiol atlikote %d užduotis.</item>
+        <item quantity="many">Iki šiol atlikote %d užduoties.</item>
+        <item quantity="other">Iki šiol atlikote %d užduočių.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">Prieš 1 d.</item>
+        <item quantity="few">Prieš %d d.</item>
+        <item quantity="many">Prieš %d d.</item>
+        <item quantity="other">Prieš %d d.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">Prieš 1 val.</item>
+        <item quantity="few">Prieš %d val.</item>
+        <item quantity="many">Prieš %d val.</item>
+        <item quantity="other">Prieš %d val.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">Prieš 1 min.</item>
+        <item quantity="few">Prieš %d min.</item>
+        <item quantity="many">Prieš %d min.</item>
+        <item quantity="other">Prieš %d min.</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d siūlomas renginys</item>
+        <item quantity="few">%1$d siūlomi renginiai</item>
+        <item quantity="many">%1$d siūlomo renginio</item>
+        <item quantity="other">%1$d siūlomų renginių</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d siūlomas įvykis šiandien</item>
+        <item quantity="few">%1$d siūlomi įvykiai šiandien</item>
+        <item quantity="many">%1$d siūlomi įvykiai šiandien</item>
+        <item quantity="other">%1$d siūlomi įvykiai šiandien</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d siūloma užduotis</item>
+        <item quantity="few">Siūlomų užduočių: %1$d</item>
+        <item quantity="many">Siūlomų užduočių: %1$d</item>
+        <item quantity="other">Siūlomų užduočių: %1$d</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">Siūlomų užduočių šiandien: %1$d</item>
+        <item quantity="few">Siūlomų užduočių šiandien: %1$d</item>
+        <item quantity="many">Siūlomų užduočių šiandien: %1$d</item>
+        <item quantity="other">Siūlomų užduočių šiandien: %1$d</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">Trinti %d įvykį?</item>
+        <item quantity="few">Trinti %d įvykius?</item>
+        <item quantity="many">Trinti %d įvykio?</item>
+        <item quantity="other">Trinti %d įvykių?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">Nustatytas %d priminimas.</item>
+        <item quantity="few">Nustatyta priminimų: %d.</item>
+        <item quantity="many">Nustatyta priminimų: %d.</item>
+        <item quantity="other">Nustatyta priminimų: %d.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d sukaktis</item>
+        <item quantity="few">%1$s • %2$d sukaktis</item>
+        <item quantity="many">%1$s • %2$d sukaktis</item>
+        <item quantity="other">%1$s • %2$d sukaktis</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">Iki %2$d sukakties (%1$s diena)</item>
+        <item quantity="few">Iki %2$d sukakties (%1$s dienų)</item>
+        <item quantity="many">Iki %2$d sukakties (%1$s dienų)</item>
+        <item quantity="other">Iki %2$d sukakties (%1$s dienų)</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d m. sukaktis</item>
+        <item quantity="few">%1$s • %2$d m. sukaktis</item>
+        <item quantity="many">%1$s • %2$d m. sukaktis</item>
+        <item quantity="other">%1$s • %2$d m. sukaktis</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d m. sukaktis
+Dienos nuo dabar"</item>
+        <item quantity="few">"%1$s • %2$d m. sukaktis
+Dienos nuo dabar"</item>
+        <item quantity="many">"%1$s • %2$d m. sukaktis
+Dienos nuo dabar"</item>
+        <item quantity="other">"%1$s • %2$d m. sukaktis
+Dienos nuo dabar"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">%1$s gimtadienis • Po %2$d d.</item>
+        <item quantity="few">%1$s gimtadienis • Po %2$d d.</item>
+        <item quantity="many">%1$s gimtadienis • Po %2$d d.</item>
+        <item quantity="other">%1$s gimtadienis • Po %2$d d.</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s sukanka (po %2$d dienos)</item>
+        <item quantity="few">%1$s sukanka (po %2$d dienų)</item>
+        <item quantity="many">%1$s sukanka (po %2$d dienų)</item>
+        <item quantity="other">%1$s sukanka (po %2$d dienų)</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s sukanka (po %2$d dienos)</item>
+        <item quantity="few">%1$s sukanka (po %2$d dienos)</item>
+        <item quantity="many">%1$s sukanka (po %2$d dienos)</item>
+        <item quantity="other">%1$s sukanka (po %2$d dienos)</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s sukanka (po %2$d dienos)
+Dienos nuo dabar"</item>
+        <item quantity="few">"%1$s sukanka (po %2$d dienos)
+Dienos nuo dabar"</item>
+        <item quantity="many">"%1$s sukanka (po %2$d dienos)
+Dienos nuo dabar"</item>
+        <item quantity="other">"%1$s sukanka (po %2$d dienos)
+Dienos nuo dabar"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s sukanka (po %2$d dienos)</item>
+        <item quantity="few">%1$s sukanka (po %2$d dienų)</item>
+        <item quantity="many">%1$s sukanka (po %2$d dienų)</item>
+        <item quantity="other">%1$s sukanka (po %2$d dienų)</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s užduotis bus visam laikui pašalinta iš šio renginio, debesies ir kitų sinchronizuojamų įrenginių.</item>
+        <item quantity="few">Užduotys (%1$s) bus visam laikui pašalintos iš šio įrenginio, debesies ir kitų sinchronizuojamų įrenginių.</item>
+        <item quantity="many">Užduotys (%1$s) bus visam laikui pašalintos iš šio įrenginio, debesies ir kitų sinchronizuojamų įrenginių.</item>
+        <item quantity="other">Užduotys (%1$s) bus visam laikui pašalintos iš šio įrenginio, debesies ir kitų sinchronizuojamų įrenginių.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">Ar ištrinti %1$s užduotį?</item>
+        <item quantity="few">Ar ištrinti užduotis (%1$s)?</item>
+        <item quantity="many">Ar ištrinti užduotis (%1$s)?</item>
+        <item quantity="other">Ar ištrinti užduotis (%1$s)?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="few">%1$s</item>
+        <item quantity="many">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="few">%1$s</item>
+        <item quantity="many">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

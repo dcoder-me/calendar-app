@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:name="vector" android:height="@dimen/dp_20" android:width="@dimen/dp_20" android:viewportWidth="72.0" android:viewportHeight="72.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:name="group">
+        <path android:name="path_width" android:pathData="M 23 18 L 17 18 C 15.895 18 15 18.895 15 20 L 15 56 C 15 57.105 15.895 58 17 58 L 55 58 C 56.105 58 57 57.105 57 56 L 57 20 C 57 18.895 56.105 18 55 18 L 50 18 M 27 13 L 27 23 M 46 13 L 46 23 M 32 18 L 41 18" android:strokeColor="@color/calendar_month_agenda_icon_color" android:strokeWidth="4.0" />
+        <path android:name="path_width" android:pathData="M 35.597 47.16 C 31.347 43.816 28.779 41.087 27.894 38.971 C 26.386 35.364 28.474 32.562 30.647 31.996 C 32.455 31.525 34.24 32.515 36 34.964 C 37.76 32.515 39.545 31.525 41.353 31.996 C 43.526 32.562 45.614 35.364 44.106 38.971 C 43.193 41.153 40.491 43.988 36 47.476 Z" android:strokeColor="@color/calendar_month_agenda_icon_color" android:strokeWidth="4.0" />
+    </group>
+</vector>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/settings_holidays"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oplus="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="visible_settings_category" oplus:top_margin_type="small">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/settings_public_holidays" android:key="preference_public_holidays" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/settings_religious_holidays" android:key="preference_religious_holidays" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</androidx.preference.PreferenceScreen>

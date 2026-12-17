@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/constellation_root_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp">
+        <ImageView android:layout_gravity="center" android:id="@id/constellation_image" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_marginTop="@dimen/dp_12" />
+        <TextView android:textSize="@dimen/sp_14" android:textColor="@color/constellationTitleColor" android:layout_gravity="center" android:id="@id/constellation_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_4" />
+        <TextView android:textSize="@dimen/sp_10" android:textColor="@color/constellationTimeColor" android:layout_gravity="center" android:id="@id/constellation_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_4" android:layout_marginBottom="@dimen/dp_14" />
+    </LinearLayout>
+</LinearLayout>

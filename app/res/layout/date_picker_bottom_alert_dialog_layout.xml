@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/date_picker_bottom_alert_dialog_layout_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:contentDescription="@null"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/dp_14" android:textColor="@color/black_60" android:layout_gravity="center" android:id="@id/tv_select_date" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.android.calendar.customviews.HighCalendarPicker android:layout_gravity="center_horizontal" android:id="@id/high_calendar_picker" android:layout_width="match_parent" android:layout_height="wrap_content" android:minWidth="300.0dp" android:contentDescription="@null" android:calendarViewShown="true" />
+</LinearLayout>

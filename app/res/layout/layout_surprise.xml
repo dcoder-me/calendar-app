@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/list_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/tv_surprise_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_40" android:text="@string/scene_lastweek_done" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/surpriseTitleTextStyle" />
+    <TextView android:id="@id/tv_surprise_desc" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_surprise_title" style="@style/surpriseDescTextStyle" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/lv_surprise" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:adjustViewBounds="true" android:importantForAccessibility="no" app:lottie_cacheComposition="false" app:lottie_clipToCompositionBounds="false" />
+    <FrameLayout android:id="@id/fl_surprise_back" android:background="@drawable/cancel_create_bg" android:clickable="true" android:layout_width="@dimen/dimen_56" android:layout_height="@dimen/dimen_56" android:layout_marginBottom="@dimen/dimen_32" android:contentDescription="@string/back_description" android:elevation="@dimen/dimen_10" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/cancel_create" android:importantForAccessibility="no" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

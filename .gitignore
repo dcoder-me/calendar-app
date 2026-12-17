@@ -1,0 +1,7 @@
+# Built and signed apps go on the Releases page, never in git
+*.apk
+*.jks
+*.keystore
+# Only the two build outputs; the app itself has folders named "build" that must stay
+/build/
+/app/build/

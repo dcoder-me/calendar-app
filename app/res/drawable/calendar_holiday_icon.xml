@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:name="vector" android:height="@dimen/dp_20" android:width="@dimen/dp_20" android:viewportWidth="72.0" android:viewportHeight="72.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:name="path_width" android:pathData="M 32 35 L 38.941 30.355 L 46 35 L 46 13 L 54 13 C 55.105 13 56 13.895 56 15 L 56 57 C 56 58.105 55.105 59 54 59 L 18 59 C 16.895 59 16 58.105 16 57 L 16 15 C 16 13.895 16.895 13 18 13 L 32 13 L 32 35 Z M 32 13 L 46 13" android:strokeColor="@color/calendar_month_agenda_icon_color" android:strokeWidth="4.0" android:fillType="evenOdd" />
+</vector>

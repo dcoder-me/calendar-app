@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/root_view" android:tag="layout/activity_add_inviter_0" android:fitsSystemWindows="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/content_view" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.coui.appcompat.grid.COUIPercentWidthRecyclerView android:id="@id/recycler_view" android:tag="binding_2" android:paddingBottom="@dimen/coui_list_to_ex_bottom_padding" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="-6.0dp" android:contentDescription="@null" android:splitMotionEvents="false" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:tag="binding_3" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="@dimen/dp_24">
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_inviter_no_data" android:contentDescription="@null" />
+        <TextView android:textSize="@dimen/sp_16" android:textColor="@color/coui_color_disabled_neutral" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_8" android:text="@string/no_inviter_des" />
+        <TextView android:textAppearance="?couiTextAppearanceButton" android:textSize="@dimen/sp_16" android:textColor="?couiColorPrimary" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_8" android:text="@string/add" android:onClick="showAddInviterDialog" android:fontFamily="sans-serif-medium" />
+    </LinearLayout>
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appBarLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp" app:layout_behavior="@string/second_activity_behavior">
+        <View android:id="@id/v_space" android:layout_width="match_parent" android:layout_height="@dimen/dp_32" />
+        <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar" android:layout_width="match_parent" android:layout_height="@dimen/toolbar_min_height" app:supportTitle="@string/add_inviter_title" app:supportTitleTextAppearance="@style/textAppearanceSecondTitle" style="@style/LargeToolbarTheme" />
+        <com.android.calendar.customviews.ProgressDivider android:id="@id/divider_line" android:layout_width="match_parent" android:layout_height="@dimen/divider_background_height" android:alpha="0.0" android:paddingStart="@dimen/common_margin" android:paddingEnd="@dimen/common_margin" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <ViewStub android:layout_gravity="bottom" android:id="@id/navigation_tool_stub" android:layout="@layout/add_inviter_navigation_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

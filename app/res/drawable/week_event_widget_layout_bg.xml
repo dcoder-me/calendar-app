@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient android:startColor="@color/today_app_widget_start_background" android:endColor="@color/today_app_widget_end_background" android:angle="0.0" android:type="linear" />
+    <corners android:radius="@dimen/dp_20" />
+</shape>

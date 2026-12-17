@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<filter-conf>
+    <version>20191018</version>
+    <isOpen>1</isOpen>
+    <filter-name>calendar_config</filter-name>
+    <!--account type 1:oms 2:calendar-->
+    <string name="json_field">{
+        "version": "1"
+        }
+    </string>
+
+</filter-conf>

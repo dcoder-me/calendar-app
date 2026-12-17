@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="50.0dp" android:width="50.0dp" android:viewportWidth="50.0" android:viewportHeight="50.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#ffffff" android:pathData="M25,25m-25,0a25,25 0,1 1,50 0a25,25 0,1 1,-50 0" android:fillAlpha="0.24" />
+    <path android:fillColor="@drawable/$card_widget_icon__0" android:pathData="M3.619,12.037C1.323,15.816 0,20.254 0,25C0,29.902 1.411,34.474 3.849,38.333C8.277,45.344 16.095,50 25,50C33.905,50 41.723,45.344 46.152,38.333C48.589,34.474 50,29.902 50,25C50,20.098 48.589,15.526 46.152,11.667C41.723,4.656 33.905,0 25,0C15.939,0 8.004,4.82 3.619,12.037Z" android:fillAlpha="0.5" />
+    <path android:fillColor="#ffffff" android:pathData="M25,35C30.523,35 35,30.523 35,25C35,19.477 30.523,15 25,15C19.477,15 15,19.477 15,25C15,30.523 19.477,35 25,35ZM24.631,29.234L31.237,22.025L29.763,20.674L23.833,27.144L21.237,24.312L19.763,25.663L23.036,29.234C23.465,29.702 24.202,29.702 24.631,29.234Z" android:fillType="evenOdd" />
+</vector>

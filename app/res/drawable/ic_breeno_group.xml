@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="37.0dp" android:width="37.0dp" android:viewportWidth="37.0" android:viewportHeight="37.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$ic_breeno_group__0" android:pathData="M8.721,0.731L28.721,0.731A8,8 0,0 1,36.721 8.731L36.721,28.731A8,8 0,0 1,28.721 36.731L8.721,36.731A8,8 0,0 1,0.721 28.731L0.721,8.731A8,8 0,0 1,8.721 0.731z" />
+    <path android:fillColor="@drawable/$ic_breeno_group__1" android:pathData="M8.721,0.731L28.721,0.731A8,8 0,0 1,36.721 8.731L36.721,28.731A8,8 0,0 1,28.721 36.731L8.721,36.731A8,8 0,0 1,0.721 28.731L0.721,8.731A8,8 0,0 1,8.721 0.731z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
+    <path android:fillColor="@drawable/$ic_breeno_group__2" android:pathData="M8.721,0.731L28.721,0.731A8,8 0,0 1,36.721 8.731L36.721,28.731A8,8 0,0 1,28.721 36.731L8.721,36.731A8,8 0,0 1,0.721 28.731L0.721,8.731A8,8 0,0 1,8.721 0.731z" android:strokeAlpha="0.4" android:fillAlpha="0.4" />
+    <path android:fillColor="@drawable/$ic_breeno_group__3" android:pathData="M27.367,27.351C29.279,25.439 26.895,19.943 22.028,15.084C17.162,10.225 11.673,7.833 9.761,9.745C7.849,11.658 10.234,17.154 15.1,22.012C19.966,26.871 25.447,29.263 27.367,27.351Z" />
+    <path android:fillColor="@drawable/$ic_breeno_group__4" android:pathData="M9.771,26.501C12.793,29.98 19.249,29.313 24.19,25.024C29.132,20.735 30.691,14.429 27.669,10.957C24.648,7.486 18.192,8.146 13.25,12.434C8.309,16.723 6.75,23.029 9.771,26.501Z" />
+    <path android:fillColor="@drawable/$ic_breeno_group__5" android:pathData="M22.188,15.262C20.111,13.184 17.914,11.557 15.935,10.523C15.013,11.048 14.106,11.685 13.251,12.427C12.111,13.417 11.151,14.519 10.379,15.666C11.399,17.713 13.078,20.015 15.253,22.19C17.33,24.267 19.527,25.894 21.506,26.929C22.428,26.404 23.336,25.766 24.19,25.024C25.33,24.034 26.29,22.932 27.062,21.785C26.035,19.738 24.363,17.436 22.188,15.262Z" android:strokeAlpha="0.82" android:fillAlpha="0.82" />
+</vector>

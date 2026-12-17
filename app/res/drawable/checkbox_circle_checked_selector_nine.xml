@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oppo="http://schemas.android.com/apk/res-auto">
+    <item android:state_enabled="true" android:id="@id/part_normal" android:drawable="@drawable/checkbox_circle_unchecked" oppo:coui_state_allSelect="false" oppo:coui_state_partSelect="true" />
+    <item android:state_enabled="false" android:drawable="@drawable/checkbox_circle_unchecked" oppo:coui_state_allSelect="false" oppo:coui_state_partSelect="true" />
+    <item android:state_enabled="true" android:id="@id/selected_normal" android:drawable="@drawable/checkbox_circle_checked_color_nine" oppo:coui_state_allSelect="true" oppo:coui_state_partSelect="false" />
+    <item android:state_enabled="true" android:id="@id/unselected_normal" android:drawable="@drawable/checkbox_circle_unchecked" oppo:coui_state_allSelect="false" oppo:coui_state_partSelect="false" />
+    <item android:state_enabled="false" android:drawable="@drawable/checkbox_circle_unchecked" oppo:coui_state_allSelect="false" oppo:coui_state_partSelect="false" />
+</selector>

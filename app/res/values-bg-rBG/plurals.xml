@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">След %s ден</item>
+        <item quantity="other">След %s дни</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">Преди %s ден</item>
+        <item quantity="other">Преди %s дни</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">Прекратяване след %d събитие</item>
+        <item quantity="other">Прекратяване след %d събития</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">След %s възникване</item>
+        <item quantity="other">След %s възниквания</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Наведнъж може да се избере не повече от %1$s елемент</item>
+        <item quantity="other">Наведнъж могат да се изберат не повече от %1$s елемента</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">%1$s избрано</item>
+        <item quantity="other">%1$s избрани</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">Изтриване на %d съобщение</item>
+        <item quantity="other">Изтриване на %d съобщения</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">%s избран контакт</item>
+        <item quantity="other">%d избрани контакта</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d месец</item>
+        <item quantity="other">%1$s ‧ %2$d месеца</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d година</item>
+        <item quantity="other">%1$s ‧ %2$d години</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s годишнина</item>
+        <item quantity="other">%s годишнина</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d година</item>
+        <item quantity="other">%1$s ‧ %2$d години</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d рожден ден</item>
+        <item quantity="other">%1$s ‧ %2$d рожден ден</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d годишнина</item>
+        <item quantity="other">%1$s ‧ %2$d годишнина</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">ден по-рано</item>
+        <item quantity="other">дни по-рано</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s ден</item>
+        <item quantity="other">%s дни</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Страница %1$d от %2$d</item>
+        <item quantity="other">Страница %1$d от %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ След %2$d ден</item>
+        <item quantity="other">%1$s ‧ След %2$d дни</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">ден</item>
+        <item quantity="other">дни</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d ден</item>
+        <item quantity="other">%d дни</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d събитие ще бъде изтрито за постоянно.</item>
+        <item quantity="other">%d събития ще бъдат изтрити за постоянно.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">Изтриване на %1$s задача?</item>
+        <item quantity="other">Изтриване на %1$s задачи?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s задача ще бъде изтрита за постоянно.</item>
+        <item quantity="other">%1$s задачи ще бъдат изтрити за постоянно.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">След %d възникване</item>
+        <item quantity="other">След %d възниквания</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">за %d път</item>
+        <item quantity="other">за %d пъти</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d поканен</item>
+        <item quantity="other">%d поканен</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d час</item>
+        <item quantity="other">%d часа</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d избрани</item>
+        <item quantity="other">%d избрани</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d избран</item>
+        <item quantity="other">%d избрани</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d човек</item>
+        <item quantity="other">%d души</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d минута</item>
+        <item quantity="other">%d минути</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d задача</item>
+        <item quantity="other">%1$d задачи</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">Няма събития след %d ден</item>
+        <item quantity="other">Няма събития след %d дни</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d събитие</item>
+        <item quantity="other">%d събития</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s рожден ден</item>
+        <item quantity="other">%s рожден ден</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">Показване на %d ден</item>
+        <item quantity="other">Показване на %d дни</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d ден по-рано в</item>
+        <item quantity="other">%d дни по-рано в</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d ново известие</item>
+        <item quantity="other">%d нови известия</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Всеки ден</item>
+        <item quantity="other">На всеки %d дни</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Всеки месец</item>
+        <item quantity="other">На всеки %d месеца</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Всяка седмица</item>
+        <item quantity="other">На всеки %d седмици</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Всяка година</item>
+        <item quantity="other">На всеки %d години</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Всеки ден</item>
+        <item quantity="other">На всеки %d дни</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Да се повтаря всеки ден</item>
+        <item quantity="other">Да се повтаря на всеки %d дни</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">На всеки %s ден</item>
+        <item quantity="other">На всеки %s дни</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">На всеки %2$s месец на %1$s число</item>
+        <item quantity="other">На всеки %2$s месеца на %1$s число</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">На всяка %2$s седмица в/ъв %1$s</item>
+        <item quantity="other">На всеки %2$s седмици в/ъв %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Всеки месец</item>
+        <item quantity="other">На всеки %d месеца</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Да се повтаря всеки месец на %1$s</item>
+        <item quantity="other">Да се повтаря на всеки %2$d месеца на %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">На всеки %2$s месец на %1$s число</item>
+        <item quantity="other">На всеки %2$s месеца на %1$s число</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Всяка седмица</item>
+        <item quantity="other">На всеки %d седмици</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Да се повтаря всяка %1$s</item>
+        <item quantity="other">Да се повтаря на всеки %2$d в(ъв) %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">На всяка %2$s седмица в/ъв %1$s</item>
+        <item quantity="other">На всеки %2$s седмици в/ъв %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Всяка година</item>
+        <item quantity="other">На всеки %d години</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Да се повтаря всяка година</item>
+        <item quantity="other">Да се повтаря на всеки %d години</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">На всяка %s година</item>
+        <item quantity="other">На всеки %s години</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">Имате %3$d друго събитие между %1$s и %2$s.</item>
+        <item quantity="other">Имате %3$d други събития между %1$s и %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">Имате %5$d друго събитие между %1$s %2$s и %3$s %4$s.</item>
+        <item quantity="other">Имате %5$d други събития между %1$s %2$s и %3$s %4$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">%1$d друго събитие през този период</item>
+        <item quantity="other">%1$d други събития през този период</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • След %2$d ден</item>
+        <item quantity="other">%1$s • След %2$d дни</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • Преди %2$d ден</item>
+        <item quantity="other">%1$s • Преди %2$d дни</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">Завършихте %d задачи миналата седмица.</item>
+        <item quantity="other">Завършихте %d задачи миналата седмица.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">Досега завършихте %d задача.</item>
+        <item quantity="other">Досега завършихте %d задачи.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 ден преди това</item>
+        <item quantity="other">%d дни преди това</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 час преди това</item>
+        <item quantity="other">%d часа преди това</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 минута преди това</item>
+        <item quantity="other">%d минути преди това</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d предложено събитие</item>
+        <item quantity="other">%1$d предложени събития</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d предложено събитие днес</item>
+        <item quantity="other">%1$d предложени събития днес</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d предложена задача</item>
+        <item quantity="other">%1$d предложени задачи</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d предложена задача днес</item>
+        <item quantity="other">%1$d предложени задачи днес</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">Изтриване на %d събитие?</item>
+        <item quantity="other">Изтриване на %d събития?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">%d напомняне е настроено.</item>
+        <item quantity="other">%d напомняния са настроени.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d годишнина</item>
+        <item quantity="other">%1$s • %2$d годишнина</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">До %2$d годишнина от %1$s</item>
+        <item quantity="other">До %2$d годишнина от %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d-годишнина</item>
+        <item quantity="other">%1$s • %2$d-годишнина</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d-годишнина
+След няколко дни"</item>
+        <item quantity="other">"%1$s • %2$d-годишнина
+След няколко дни"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">Рожденият ден на %1$s е след %2$d ден</item>
+        <item quantity="other">Рожденият ден на %1$s е след %2$d дни</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s става на %2$d</item>
+        <item quantity="other">%1$s става на %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s става на %2$d</item>
+        <item quantity="other">%1$s става на %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s става на %2$d
+След няколко дни"</item>
+        <item quantity="other">"%1$s става на %2$d
+След няколко дни"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s става на %2$d</item>
+        <item quantity="other">%1$s става на %2$d</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s задача ще бъде изтрита за постоянно от това устройство, облака и други синхронизирани устройства.</item>
+        <item quantity="other">%1$s задачи ще бъдат изтрити за постоянно от това устройство, облака и други синхронизирани устройства.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">Изтриване на %1$s задача?</item>
+        <item quantity="other">Изтриване на %1$s задачи?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

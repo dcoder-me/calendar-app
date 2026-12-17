@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/fl_view" android:background="@drawable/bg_selector_check_round_16_5" android:padding="@dimen/dp_4" android:layout_width="@dimen/dp_60" android:layout_height="@dimen/dp_60" android:layout_marginEnd="@dimen/dp_8"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coloros.calendar.widget.CardRoundConstraintLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" app:cardRound="@dimen/dp_12">
+        <ImageView android:id="@id/iv_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:forceDarkAllowed="false" />
+    </com.coloros.calendar.widget.CardRoundConstraintLayout>
+</FrameLayout>

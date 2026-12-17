@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/privacy"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oplus="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory oplus:top_margin_type="small">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/personal_protection_policy" android:key="preferences_personal_protection_policy" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/domestic_user_protocol" android:key="preferences_user_protocol" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/information_flow_collect_user_msg" android:key="preferences_collect_personal_information" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/third_info_share_list_title" android:key="preferences_third_info_share_list" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:persistent="true" android:title="@string/information_flow_recommendation_switch" android:key="preferences_information_flow_recommendation" android:summary="@string/information_flow_recommendation_switch_sub_v2" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/ad_interest_management_title" android:key="preferences_ad_interest_management" android:summary="@string/ad_interest_management_content1" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:persistent="true" android:title="@string/map_privacy_switch_title" android:key="sp_key_agree_map_privacy" android:summary="@string/map_privacy_switch_sub" android:defaultValue="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</androidx.preference.PreferenceScreen>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:orientation="vertical" android:id="@id/todo_root_view" android:tag="layout/item_week_todo_list_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:forceDarkAllowed="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/content_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_64" android:layout_marginHorizontal="@dimen/dp_16">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_64" android:layout_marginEnd="@dimen/dp_8" android:layout_toStartOf="@id/todo_check_box_ff">
+            <View android:id="@id/todo_line_view" android:background="@drawable/todo_item_bc" android:layout_width="@dimen/dp_3" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_12" android:layout_marginBottom="@dimen/dp_12" android:minHeight="@dimen/dp_40" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dp_12" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_12" android:layout_marginBottom="@dimen/dp_12" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/dp_12" android:layout_toStartOf="@id/todo_star_tag" android:layout_toEndOf="@id/todo_line_view">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="12.0dp">
+                    <com.coui.appcompat.textview.COUITextView android:textSize="@dimen/sp_16" android:textColor="@color/black_90" android:ellipsize="end" android:id="@id/todo_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:textDirection="locale" android:textFontWeight="500" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/parent_sub_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+                        <ImageView android:id="@id/ic_task_reminder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_task_reminder" android:layout_marginEnd="@dimen/dp_4" />
+                        <com.coui.appcompat.textview.COUITextView android:textSize="@dimen/sp_14" android:textColor="@color/black_55" android:ellipsize="end" android:id="@id/todo_time" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginEnd="@dimen/dp_4" android:textFontWeight="400" />
+                        <TextView android:textSize="@dimen/sp_14" android:textColor="@color/black_55" android:id="@id/tv_task_expired" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/todo_overdue" android:textFontWeight="400" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <View android:id="@id/todo_star_tag" android:background="@drawable/ic_todo_select_priority" android:visibility="invisible" android:layout_width="@dimen/dp_14" android:layout_height="@dimen/dp_14" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/todo_check_box_ff" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/dp_16" android:layout_alignParentEnd="true">
+            <androidx.appcompat.widget.AppCompatCheckBox android:gravity="center" android:id="@id/todo_check_box_list" android:background="@null" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="24.0dp" android:layout_height="24.0dp" android:button="@drawable/task_checkbox" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

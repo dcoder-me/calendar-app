@@ -1,0 +1,57 @@
+.class public final Lcom/google/android/gms/internal/ads/zzgpq;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-ads@@23.6.0"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/ads/zzgog;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/gms/internal/ads/zzgnx;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/security/GeneralSecurityException;
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 p0, 0x1
+
+    .line 5
+    invoke-static {p0}, Lcom/google/android/gms/internal/ads/zzgks;->zza(I)Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p0
+
+    .line 9
+    if-eqz p0, :cond_0
+
+    .line 10
+    .line 11
+    return-void
+
+    .line 12
+    :cond_0
+    new-instance p0, Ljava/security/GeneralSecurityException;
+
+    .line 13
+    .line 14
+    const-string p1, "Can not use AES-CMAC in FIPS-mode."
+
+    .line 15
+    .line 16
+    invoke-direct {p0, p1}, Ljava/security/GeneralSecurityException;-><init>(Ljava/lang/String;)V
+
+    .line 17
+    .line 18
+    .line 19
+    throw p0
+.end method

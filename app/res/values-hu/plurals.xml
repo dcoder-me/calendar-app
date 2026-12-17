@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">%s napon belül</item>
+        <item quantity="other">%s napon belül</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s napja</item>
+        <item quantity="other">%s napja</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">Befejezés %d előfordulást követően</item>
+        <item quantity="other">Befejezés %d előfordulást követően</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">%s alkalmat követően</item>
+        <item quantity="other">%s alkalmat követően</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Egyszerre maximum %1$s elem választható ki</item>
+        <item quantity="other">Egyszerre maximum %1$s elem választható ki</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">%1$s kiválasztva</item>
+        <item quantity="other">%1$s kiválasztva</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">%d üzenet törlése</item>
+        <item quantity="other">%d üzenet törlése</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">%s kiválasztott névjegy</item>
+        <item quantity="other">%d kiválasztott névjegy</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d hónap</item>
+        <item quantity="other">%1$s ‧ %2$d hónap</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d év</item>
+        <item quantity="other">%1$s ‧ %2$d év</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s. évforduló</item>
+        <item quantity="other">%s. évforduló</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d éves</item>
+        <item quantity="other">%1$s ‧ %2$d éves</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d. születésnap</item>
+        <item quantity="other">%1$s ‧ %2$d. születésnap</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d. évforduló</item>
+        <item quantity="other">%1$s ‧ %2$d. évforduló</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">napja</item>
+        <item quantity="other">napja</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s nap</item>
+        <item quantity="other">%s nap</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">%1$d/%2$d. oldal</item>
+        <item quantity="other">%1$d/%2$d. oldal</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ %2$d nap múlva</item>
+        <item quantity="other">%1$s ‧ %2$d nap múlva</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">nap</item>
+        <item quantity="other">nap</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d nap</item>
+        <item quantity="other">%d nap</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d esemény véglegesen törölve lesz.</item>
+        <item quantity="other">%d esemény véglegesen törölve lesz.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">Töröl %1$s teendőt?</item>
+        <item quantity="other">Töröl %1$s teendőt?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s teendő véglegesen törölve lesz.</item>
+        <item quantity="other">%1$s teendő véglegesen törölve lesz.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">%d alkalmat követően</item>
+        <item quantity="other">%d alkalmat követően</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d alkalommal</item>
+        <item quantity="other">%d alkalommal</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d meghívott</item>
+        <item quantity="other">%d meghívott</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d óra</item>
+        <item quantity="other">%d óra</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d kiválasztva</item>
+        <item quantity="other">%d kiválasztva</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d kiválasztva</item>
+        <item quantity="other">%d kiválasztva</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d személy</item>
+        <item quantity="other">%d ember</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d perc</item>
+        <item quantity="other">%d perc</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d új értesítés</item>
+        <item quantity="other">%d új értesítés</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d teendő</item>
+        <item quantity="other">%1$d teendő</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">%d napon belül nincs esemény</item>
+        <item quantity="other">%d napon belül nincs esemény</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d előfordulás</item>
+        <item quantity="other">%d alkalom</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s. születésnap</item>
+        <item quantity="other">%s. születésnap</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">%d nap megjelenítése</item>
+        <item quantity="other">%d nap megjelenítése</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d nappal ezelőtt ekkor:</item>
+        <item quantity="other">%d nappal ezelőtt ekkor:</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d új értesítés</item>
+        <item quantity="other">%d új értesítés</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Minden nap</item>
+        <item quantity="other">Minden %d. nap</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Minden hónapban</item>
+        <item quantity="other">Minden %d. hónapban</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Minden héten</item>
+        <item quantity="other">Minden %d. héten</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Minden évben</item>
+        <item quantity="other">Minden %d. évben</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Minden nap</item>
+        <item quantity="other">Minden %d. nap</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Ismétlés minden nap</item>
+        <item quantity="other">Ismétlés minden %d. nap</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">%s naponta</item>
+        <item quantity="other">%s naponta</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">%2$s havonta ekkor: %1$s</item>
+        <item quantity="other">%2$s havonta ekkor: %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">%2$s hetente ekkor: %1$s</item>
+        <item quantity="other">%2$s hetente ekkor: %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Minden hónapban</item>
+        <item quantity="other">Minden %d. hónapban</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Ismétlés minden hónapban ekkor: %1$s</item>
+        <item quantity="other">Ismétlés minden %2$d. hónapban ekkor: %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">%2$s havonta ekkor: %1$s</item>
+        <item quantity="other">%2$s havonta ekkor: %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Minden héten</item>
+        <item quantity="other">Minden %d. héten</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Ismétlés minden %1$s. héten</item>
+        <item quantity="other">Ismétlés minden %2$d. héten ekkor: %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">%2$s hetente ekkor: %1$s</item>
+        <item quantity="other">%2$s hetente ekkor: %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Minden évben</item>
+        <item quantity="other">Minden %d. évben</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Ismétlés minden évben</item>
+        <item quantity="other">Ismétlés minden %d. évben</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">%s évente</item>
+        <item quantity="other">%s évente</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">%3$d további esemény van %1$s és között %2$s.</item>
+        <item quantity="other">%3$d további esemény van %1$s és között %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">%5$d további esemény van %1$s %2$s és %3$s %4$s között.</item>
+        <item quantity="other">%5$d további esemény van %1$s %2$s és %3$s %4$s között.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">%1$d további esemény ebben az időszakban</item>
+        <item quantity="other">%1$d további esemény ebben az időszakban</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • %2$d nap múlva</item>
+        <item quantity="other">%1$s • %2$d nap múlva</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • %2$d napja</item>
+        <item quantity="other">%1$s • %2$d napja</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">%d teendőt végzett el az előző héten.</item>
+        <item quantity="other">%d teendőt végzett el az előző héten.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">Eddig %d teendőt végzett el.</item>
+        <item quantity="other">Eddig %d teendőt végzett el.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 nappal előtte</item>
+        <item quantity="other">%d nappal előtte</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 órával előtte</item>
+        <item quantity="other">%d órával előtte</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 perccel előtte</item>
+        <item quantity="other">%d perccel előtte</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d javasolt esemény</item>
+        <item quantity="other">%1$d javasolt esemény</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d javasolt esemény mára</item>
+        <item quantity="other">%1$d javasolt esemény mára</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d javasolt teendő</item>
+        <item quantity="other">%1$d javasolt teendő</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d javasolt teendő mára</item>
+        <item quantity="other">%1$d javasolt teendő mára</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">Töröl %d eseményt?</item>
+        <item quantity="other">Töröl %d eseményt?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">%d emlékeztető lett beállítva.</item>
+        <item quantity="other">%d emlékeztető lett beállítva.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d. évforduló</item>
+        <item quantity="other">%1$s • %2$d. évforduló</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">%1$s %2$d. évfordulójáig</item>
+        <item quantity="other">%1$s %2$d. évfordulójáig</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d éves évfordulója</item>
+        <item quantity="other">%1$s • %2$d éves évfordulója</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d éves évfordulója
+Nap múlva mostantól"</item>
+        <item quantity="other">"%1$s • %2$d éves évfordulója
+Nap múlva mostantól"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">%1$s születésnapja • %2$d nap múlva</item>
+        <item quantity="other">%1$s születésnapja • %2$d nap múlva</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s %2$d éves lesz</item>
+        <item quantity="other">%1$s %2$d éves lesz</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s %2$d éves lesz</item>
+        <item quantity="other">%1$s %2$d éves lesz</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s %2$d éves lesz
+Nap múlva mostantól"</item>
+        <item quantity="other">"%1$s %2$d éves lesz
+Nap múlva mostantól"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s %2$d éves lesz</item>
+        <item quantity="other">%1$s %2$d éves lesz</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s teendő végleg törölve lesz erről az eszközről, a felhőből és a többi szinkronizált eszközről.</item>
+        <item quantity="other">%1$s teendő végleg törölve lesz erről az eszközről, a felhőből és a többi szinkronizált eszközről.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">Töröl %1$s teendőt?</item>
+        <item quantity="other">Töröl %1$s teendőt?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

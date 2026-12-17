@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">%s хоногийн дараа</item>
+        <item quantity="other">%s хоногийн дараа</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s хоногийн өмнө</item>
+        <item quantity="other">%s хоногийн өмнө</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">%d удаагийн дараа хуваарь дуусна</item>
+        <item quantity="other">%d удаагийн дараа хуваарь дуусна</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">%s удаагийн дараа даалгавар дуусна</item>
+        <item quantity="other">%s удаагийн дараа даалгавар дуусна</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Хамгийн ихдээ %1$s-г сонгох боломжтой</item>
+        <item quantity="other">Хамгийн ихдээ %1$s-г сонгох боломжтой</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">Сонгосон %1$s</item>
+        <item quantity="other">Сонгосон %1$s</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">%d ширхэг мэдэгдэл устгах</item>
+        <item quantity="other">%d ширхэг мэдэгдэл устгах</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">Сонгосон %s харилцагч</item>
+        <item quantity="other">Сонгосон %d харилцагч</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d сар</item>
+        <item quantity="other">%1$s ‧ %2$d сар</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d жилийн ой</item>
+        <item quantity="other">%1$s ‧ %2$d жилийн ой</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s жилийн ой</item>
+        <item quantity="other">%s жилийн ой</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d нас</item>
+        <item quantity="other">%1$s ‧ %2$d нас</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d настай</item>
+        <item quantity="other">%1$s ‧ %2$d настай</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d жилийн ой</item>
+        <item quantity="other">%1$s ‧ %2$d жилийн ой</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">хоногийн өмнө</item>
+        <item quantity="other">хоногийн өмнө</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s хоног</item>
+        <item quantity="other">%s хоног</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Хуудас %1$d, нийт хуудас %2$d</item>
+        <item quantity="other">Хуудас %1$d, нийт хуудас %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ %2$d хоногийн дараа</item>
+        <item quantity="other">%1$s ‧ %2$d хоногийн дараа</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">Хоног</item>
+        <item quantity="other">Хоног</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d ширхэг хуваарийг бүрмөсөн устах</item>
+        <item quantity="other">%d ширхэг хуваарийг бүрмөсөн устах</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">%1$s ширхэг даалгаврыг устгах уу?</item>
+        <item quantity="other">%1$s ширхэг даалгаврыг устгах уу?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s ширхэг даалгаврыг бүрмөсөн устгах</item>
+        <item quantity="other">%1$s ширхэг даалгаврыг бүрмөсөн устгах</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">%d удаагийн дараа хуваарь дуусна</item>
+        <item quantity="other">%d удаагийн дараа хуваарь дуусна</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d удаа давтах</item>
+        <item quantity="other">%d удаа давтах</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">Урилгатай %d гишүүд</item>
+        <item quantity="other">Урилгатай %d гишүүд</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d-г сонгосон</item>
+        <item quantity="other">%d-г сонгосон</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">Сонгосон %d гишүүд</item>
+        <item quantity="other">Сонгосон %d гишүүд</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d хүн</item>
+        <item quantity="other">%d хүн</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d шинэ мэдэгдэл</item>
+        <item quantity="other">%d шинэ мэдэгдэл</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d ширхэг даалгавар</item>
+        <item quantity="other">%1$d ширхэг даалгавар</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">%d хоногийн дотор хуваарь байхгүй</item>
+        <item quantity="other">%d хоногийн дотор хуваарь байхгүй</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d ширхэг</item>
+        <item quantity="other">%d ширхэг</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d удаа</item>
+        <item quantity="other">%d удаа</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s настай</item>
+        <item quantity="other">%s настай</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">Зөвхөн %d хоногийн доторх хуваарийг харуулах</item>
+        <item quantity="other">Зөвхөн %d хоногийн доторх хуваарийг харуулах</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d шинэ мэдэгдэл байна</item>
+        <item quantity="other">%d шинэ мэдэгдэл байна</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Хуваарь өдөр бүр давтагдана</item>
+        <item quantity="other">Хуваарь %d өдөр бүөр давтагдана</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Хуваарь сар бүр давтагдана</item>
+        <item quantity="other">Хуваарь %d сар бүр давтагдана</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Хуваарь долоо хоног бүр давтагдана</item>
+        <item quantity="other">Хуваарь %d долоо хоног бүр давтагдана</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Хуваарь жил бүр давтагдана</item>
+        <item quantity="other">Хуваарь %d жил бүр давтагдана</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Өдөр бүр давтагдана</item>
+        <item quantity="other">%d өдөр бүр давтагдана</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Хуваарь өдөр бүр давтагдана</item>
+        <item quantity="other">Хуваарь %d өдөр бүр давтагдана</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">Даалгавар %s өдөр бүр давтагдана</item>
+        <item quantity="other">Даалгавар %s өдөр бүр давтагдана</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">%2$s сар бүрийн %1$s -д давтагдана</item>
+        <item quantity="other">%2$s сар бүрийн %1$s -д давтагдана</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">%2$s долоо хоногийн %1$s бүр давтагдана</item>
+        <item quantity="other">%2$s долоо хоногийн %1$s бүр давтагдана</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Сар бүр давтагдана</item>
+        <item quantity="other">%d сар бүр давтагдана</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Хуваарь сар бүрийн %1$s-д давтагдана</item>
+        <item quantity="other">Хуваарь %2$d сарын %1$s-д давтагдана</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">Даалгавар %2$s сарын %1$s-д давтагдана</item>
+        <item quantity="other">Даалгавар %2$s сарын %1$s-д давтагдана</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Долоо хоног бүр давтагдана</item>
+        <item quantity="other">%d долоо хоног бүр давтагдана</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Хуваарь бүр %1$s давтагдана</item>
+        <item quantity="other">Хуваарь %2$d долоо хоног бүр %1$s давтагдана</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">Даалгавар %2$s долоо хоног бүр %1$s давтагдана</item>
+        <item quantity="other">Даалгавар %2$s долоо хоног бүр %1$s давтагдана</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Жил бүр давтагдана</item>
+        <item quantity="other">%d жил бүр давтагдана</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Хуваарь жил бүр давтагдана</item>
+        <item quantity="other">Хуваарь %d жил бүр нэг удаа давтагдана</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">Даалгавар %s жил бүр нэг удаа давтагдана</item>
+        <item quantity="other">Даалгавар %s жил бүр нэг удаа давтагдана</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">%1$s - %2$s нь нийт %3$d хуваарьтай</item>
+        <item quantity="other">%1$s - %2$s нь нийт %3$d хуваарьтай</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">%1$s %2$s - %3$s %4$s нь нийт %5$d хуваарьтай</item>
+        <item quantity="other">%1$s %2$s - %3$s %4$s нь нийт %5$d хуваарьтай</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">Энэ хугацаанд %1$d хуваарьтай</item>
+        <item quantity="other">Энэ хугацаанд %1$d хуваарьтай</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s %2$d хоногийн дараа</item>
+        <item quantity="other">%1$s %2$d хоногийн дараа</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s %2$d хоногийн өмнө</item>
+        <item quantity="other">%1$s %2$d хоногийн өмнө</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 хоногийн өмнө</item>
+        <item quantity="other">%d хоногийн өмнө</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 цагийн өмнө</item>
+        <item quantity="other">%d цагийн өмнө</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 минутын өмнө</item>
+        <item quantity="other">%d минутын өмнө</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d ширхэг санал болгох зүйлс</item>
+        <item quantity="other">%1$d ширхэг санал болгох зүйлс</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">Өнөөдрийн %1$d санал болгох зүйлс</item>
+        <item quantity="other">Өнөөдрийн %1$d санал болгох зүйлс</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d ширхэг санал болгосон даалгавар</item>
+        <item quantity="other">%1$d ширхэг санал болгосон даалгавар</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">Өнөөдрийн %1$d ширхэг санал болгосон даалгавар</item>
+        <item quantity="other">Өнөөдрийн %1$d ширхэг санал болгосон даалгавар</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">%d ширхэг хуваарийг устгах уу?</item>
+        <item quantity="other">%d ширхэг хуваарийг устгах уу?</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s %2$d жилийн ой</item>
+        <item quantity="other">%1$s %2$d жилийн ой</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">Жилийн ой хүртэл %1$s %2$d байна</item>
+        <item quantity="other">Жилийн ой хүртэл %1$s %2$d байна</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s %2$d жилийн ой хүртэл</item>
+        <item quantity="other">%1$s %2$d жилийн ой хүртэл</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s %2$d жилийн ой хүртэл
+үлдсэн"</item>
+        <item quantity="other">"%1$s %2$d жилийн ой хүртэл
+үлдсэн"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">%1$s · төрсөн өдөр · %2$d хоногийн дараа</item>
+        <item quantity="other">%1$s · төрсөн өдөр · %2$d хоногийн дараа</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s %2$d насны ой хүртэл</item>
+        <item quantity="other">%1$s %2$d насны ой хүртэл</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s %2$d нас хүртэл</item>
+        <item quantity="other">%1$s %2$d нас хүртэл</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s %2$d нас хүртэл
+үлдсэн"</item>
+        <item quantity="other">"%1$s %2$d нас хүртэл
+үлдсэн"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s %2$d насны ой</item>
+        <item quantity="other">%1$s %2$d насны ой</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s даалгавар энэ төхөөрөмж, үүлэн сан болон бусад синк төхөөрөмжөөс бүрэн устгагдана</item>
+        <item quantity="other">%1$s даалгавар энэ төхөөрөмж, үүлэн сан болон бусад синк төхөөрөмжөөс бүрэн устгагдана</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">%1$s ширхэг даалгаврыг устгах уу</item>
+        <item quantity="other">%1$s ширхэг даалгаврыг устгах уу</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s ширхэг</item>
+        <item quantity="other">%1$s ширхэг</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">Нийт %1$s ширхэг</item>
+        <item quantity="other">Нийт %1$s ширхэг</item>
+    </plurals>
+</resources>

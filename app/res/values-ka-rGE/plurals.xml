@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">%s დღეში</item>
+        <item quantity="other">%s დღეში</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s დღის წინ</item>
+        <item quantity="other">%s დღის წინ</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">%s შემთხვევის შემდეგ</item>
+        <item quantity="other">%s შემთხვევის შემდეგ</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">ერთდროულად %1$s-ზე მეტი ერთეულის არჩევა შეუძლებელია</item>
+        <item quantity="other">ერთდროულად %1$s-ზე მეტი ერთეულის არჩევა შეუძლებელია</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">არჩეულია %1$s</item>
+        <item quantity="other">არჩეულია %1$s</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">%s კონტაქტი არჩეულია</item>
+        <item quantity="other">%d კონტაქტი არჩეულია</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s წლისთავი</item>
+        <item quantity="other">%s-ე წლისთავი</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d დაბადების დღე</item>
+        <item quantity="other">%1$s ‧ %2$d-ე დაბადების დღე</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d წლისთავი</item>
+        <item quantity="other">%1$s ‧ %2$d-ე წლისთავი</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">დღის წინ</item>
+        <item quantity="other">დღის წინ</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s დღე</item>
+        <item quantity="other">%s დღე</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">გვერდი %1$d / %2$d</item>
+        <item quantity="other">გვერდი %1$d / %2$d</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">დღე</item>
+        <item quantity="other">დღეები</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d დღე</item>
+        <item quantity="other">%d დღე</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d მოვლენა სამუდამოდ წაიშლება.</item>
+        <item quantity="other">%d მოვლენა სამუდამოდ წაიშლება.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">წაიშალოს %1$s შეასრულებელი ამოცანა?</item>
+        <item quantity="other">წაიშალოს %1$s შესასრულებელი დავალება?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s შესასრულებელი ამოცანა სამუდამოდ წაიშლება.</item>
+        <item quantity="other">%1$s შესასრულებელი დავალება სამუდამოდ წაიშლება.</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d-ჯერ</item>
+        <item quantity="other">%d-ჯერ</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d საათი</item>
+        <item quantity="other">%d საათი</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d წუთი</item>
+        <item quantity="other">%d წუთი</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d შესასრულებელი</item>
+        <item quantity="other">%1$d შესასრულებელი</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s დაბადების დღე</item>
+        <item quantity="other">%s-ე დაბადების დღე</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d დღის წინ ამ დროს:</item>
+        <item quantity="other">%d დღის წინ ამ დროს:</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d ახალი შეტყობინება</item>
+        <item quantity="other">%d ახალი შეტყობინებები</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">ყოველ %s დღეში ერთხელ</item>
+        <item quantity="other">ყოველ %s დღეში ერთხელ</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">ყოველ %2$s თვეში ერთხელ %1$s</item>
+        <item quantity="other">ყოველ %2$s თვეში ერთხელ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">ყოველ %2$s კვირაში ერთხელ %1$s</item>
+        <item quantity="other">ყოველ %2$s კვირაში ერთხელ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">ყოველ %2$s თვეში ერთხელ %1$s</item>
+        <item quantity="other">ყოველ %2$s თვეში ერთხელ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">ყოველ %2$s კვირაში ერთხელ %1$s</item>
+        <item quantity="other">ყოველ %2$s კვირაში ერთხელ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">ყოველ %s წელს</item>
+        <item quantity="other">ყოველ %s წელს</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">გასულ კვირას თქვენ შეასრულეთ %d შესასრულებელი ამოცანა.</item>
+        <item quantity="other">გასულ კვირას თქვენ შეასრულეთ %d შესასრულებელი ამოცანა.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">ამ მომენტისთვის შეასრულეთ %d შესასრულებელი ამოცანა.</item>
+        <item quantity="other">ამ მომენტისთვის შეასრულეთ %d შესასრულებელი ამოცანა.</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d შემოთავაზებული მოვლენა</item>
+        <item quantity="other">%1$d შემოთავაზებული მოვლენა</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">დღეს შემოთავაზებული %1$d მოვლენა</item>
+        <item quantity="other">დღეს შემოთავაზებული %1$d მოვლენა</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d შემოთავაზებული შესასრულებელი დავალება</item>
+        <item quantity="other">%1$d შემოთავაზებული შესასრულებელი დავალება</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d შემოთავაზებული შესასრულებელი ამოცანა დღეს</item>
+        <item quantity="other">%1$d შემოთავაზებული შესასრულებელი ამოცანა დღეს</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">წაიშალოს %d მოვლენა?</item>
+        <item quantity="other">წაიშალოს %d მოვლენა?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">%d შეხსენება დაყენებულია.</item>
+        <item quantity="other">%d შეხსენება დაყენებულია.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d წლისთავი</item>
+        <item quantity="other">%1$s • %2$d წლისთავი</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">%2$d-მდე %1$s-ის წლისთავი</item>
+        <item quantity="other">%2$d-მდე %1$s-ის წლისთავი</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d წლის იუბილე</item>
+        <item quantity="other">%1$s • %2$d წლის იუბილე</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d წლის იუბილე
+რამდენიმე დღის შემდეგ"</item>
+        <item quantity="other">"%1$s • %2$d წლის იუბილე
+რამდენიმე დღის შემდეგ"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">%1$s-ის დაბადების დღე • %2$d დღეში</item>
+        <item quantity="other">%1$s-ის დაბადების დღე • %2$d დღეში</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s ხდება %2$d-ის</item>
+        <item quantity="other">%1$s ხდება %2$d-ის</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s ხდება %2$d</item>
+        <item quantity="other">%1$s ხდება %2$d-ის</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s ხდება %2$d-ის
+რამდენიმე დღის შემდეგ"</item>
+        <item quantity="other">"%1$s ხდება %2$d
+რამდენიმე დღის შემდეგ"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s ხდება %2$d-ის</item>
+        <item quantity="other">%1$s ხდება %2$d-ის</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s შესასრულებელი ამოცანა სამუდამოდ წაიშლება ამ მოწყობილობიდან, ღრუბლიდან და სხვა სინქრონიზებული მოწყობილობებიდან.</item>
+        <item quantity="other">%1$s შესასრულებელი ამოცანა სამუდამოდ წაიშლება ამ მოწყობილობიდან, ღრუბლიდან და სხვა სინქრონიზებული მოწყობილობებიდან.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">წაიშალოს %1$s შესასრულებელი ამოცანა?</item>
+        <item quantity="other">წაიშალოს %1$s შესასრულებელი ამოცანა?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

@@ -1,0 +1,38 @@
+.class public final synthetic Lcom/android/calendar/todo/w0;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Lmw/f;
+
+
+# direct methods
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lmw/e;ILjava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p3, Ln8/m;
+
+    .line 2
+    .line 3
+    invoke-static {p1, p2, p3}, Lcom/android/calendar/todo/CustomRepeatRuleFragment;->q0(Lmw/e;ILn8/m;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method

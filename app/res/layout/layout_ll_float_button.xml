@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="end|bottom" android:id="@id/ll_float_button" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp_100"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.calendar.ui.main.calendar.view.NaviSearchView android:id="@id/vs_fb_back_today" android:focusable="true" android:visibility="gone" android:clickable="true" android:clipChildren="false" android:layout_width="@dimen/coui_bottom_floating_navigation_bar_height" android:layout_height="@dimen/coui_bottom_floating_navigation_bar_height" android:scaleType="center" android:importantForAccessibility="yes" android:forceDarkAllowed="false" />
+</FrameLayout>

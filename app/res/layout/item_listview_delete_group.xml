@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="65.32999dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textAppearance="?couiTextAppearanceHeadline6" android:textColor="?couiColorPrimaryNeutral" android:id="@id/title" android:paddingTop="@dimen/coui_slide_view_item_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="title" android:textAlignment="viewStart" app:layout_constraintBottom_toTopOf="@id/subtitle" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="16.0sp" android:textColor="?couiColorSecondNeutral" android:id="@id/subtitle" android:paddingBottom="@dimen/coui_slide_view_item_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="subtitle" android:textAlignment="viewStart" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/title" />
+</androidx.constraintlayout.widget.ConstraintLayout>

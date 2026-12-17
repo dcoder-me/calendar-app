@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">%s օր անց</item>
+        <item quantity="other">%s օր անց</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s օր առաջ</item>
+        <item quantity="other">%s օր առաջ</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">%s առաջացումից հետո</item>
+        <item quantity="other">%s առաջացումից հետո</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Միաժամանակ հնարավոր է ընտրել ոչ ավելի, քան %1$s տարր</item>
+        <item quantity="other">Միաժամանակ հնարավոր է ընտրել ոչ ավելի, քան %1$s տարր</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">%1$s ընտրված</item>
+        <item quantity="other">%1$s ընտրված</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">ընտրվել է %s կոնտակտ</item>
+        <item quantity="other">ընտրվել է %d կոնտակտ</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s տարեդարձ</item>
+        <item quantity="other">%s-րդ տարեդարձ</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d ծննդյան օր</item>
+        <item quantity="other">%1$s ‧ %2$d-րդ ամյակ</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d տարեդարձ</item>
+        <item quantity="other">%1$s ‧ %2$d-րդ տարեդարձ</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">օր առաջ</item>
+        <item quantity="other">օր առաջ</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s օր</item>
+        <item quantity="other">%s օր</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Էջ %1$d՝ %2$d-ից</item>
+        <item quantity="other">Էջ %1$d՝ %2$d-ից</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">օր</item>
+        <item quantity="other">օրեր</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d օր</item>
+        <item quantity="other">%d օր</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d իրադարձություն ընդմիշտ կջնջվի:</item>
+        <item quantity="other">%d իրադարձություն ընդմիշտ կջնջվի։</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">Ջնջե՞լ %1$s անելիք:</item>
+        <item quantity="other">Ջնջե՞լ %1$s անելիք:</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s անելիքն ընդմիշտ կջնջվի:</item>
+        <item quantity="other">%1$s անելիքն ընդմիշտ կջնջվի:</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d անգամ</item>
+        <item quantity="other">%d անգամ</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d ժամ</item>
+        <item quantity="other">%d ժամ</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d րոպե</item>
+        <item quantity="other">%d րոպե</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d անելիք</item>
+        <item quantity="other">%1$d անելիք</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s ծննդյան օր</item>
+        <item quantity="other">%s-ամյակ</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d օր նախքան ժամը</item>
+        <item quantity="other">%d օր նախքան ժամը</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d նոր ծանուցում</item>
+        <item quantity="other">%d նոր ծանուցում</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">Ամեն %s օրը մեկ</item>
+        <item quantity="other">Ամեն %s օրը մեկ</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">Ամեն %2$s ամիսը մեկ՝ %1$s-ին</item>
+        <item quantity="other">Ամեն %2$s ամիսը մեկ՝ %1$s-ին</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">Ամեն %2$s շաբաթը մեկ՝ %1$s-ին</item>
+        <item quantity="other">Ամեն %2$s շաբաթը մեկ՝ %1$s-ին</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">Ամեն %2$s ամիսը մեկ՝ %1$s-ին</item>
+        <item quantity="other">Ամեն %2$s ամիսը մեկ՝ %1$s-ին</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">Ամեն %2$s շաբաթը մեկ՝ %1$s-ին</item>
+        <item quantity="other">Ամեն %2$s շաբաթը մեկ՝ %1$s-ին</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">Ամեն %s տարին մեկ</item>
+        <item quantity="other">Ամեն %s տարին մեկ</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">Դուք անցյալ շաբաթ ավարտել եք %d անելիք։</item>
+        <item quantity="other">Դուք անցյալ շաբաթ ավարտել եք %d անելիք։</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">Դուք մինչև հիմա ավարտել եք %d անելիք։</item>
+        <item quantity="other">Դուք մինչև հիմա ավարտել եք %d անելիք։</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d առաջարկվող իրադարձություն</item>
+        <item quantity="other">%1$d առաջարկվող իրադարձություններ</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d առաջարկվող իրադարձություն այսօրվա համար</item>
+        <item quantity="other">%1$d առաջարկվող իրադարձություն այսօրվա համար</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d առաջարկվող անելիք</item>
+        <item quantity="other">%1$d առաջարկվող անելիք</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d առաջարկվող անելիք այսօր</item>
+        <item quantity="other">%1$d առաջարկվող անելիք այսօր</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">Ջնջե՞լ %d իրադարձություն:</item>
+        <item quantity="other">Ջնջե՞լ %d իրադարձություն:</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">Կարգավորվել է %d հիշեցում:</item>
+        <item quantity="other">Կարգավորվել է %d հիշեցում:</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d դարեդարձ</item>
+        <item quantity="other">%1$s • %2$d դարեդարձ</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">Մինչև %1$s-ի %2$d տարեդարձը</item>
+        <item quantity="other">Մինչև %1$s-ի %2$d տարեդարձը</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d տարվա տարեդարձ</item>
+        <item quantity="other">%1$s • %2$d տարվա տարեդարձ</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d տարվա տարեդարձ
+Օր այս պահից"</item>
+        <item quantity="other">"%1$s • %2$d տարվա տարեդարձ
+Օր այս պահից"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">%1$s-ի ծննդյան օրը • %2$d օրից</item>
+        <item quantity="other">%1$s-ի ծննդյան օրը • %2$d օրից</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s-ը դառնում է %2$d տարեկան</item>
+        <item quantity="other">%1$s-ը դառնում է %2$d տարեկան</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s-ը դառնում է %2$d տարեկան</item>
+        <item quantity="other">%1$s-ը դառնում է %2$d տարեկան</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s-ը դառնում է տարեկան%2$d
+Օր այս պահից"</item>
+        <item quantity="other">"%1$s-ը դառնում է տարեկան%2$d
+Օր այս պահից"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s-ը դառնում է %2$d տարեկան</item>
+        <item quantity="other">%1$s-ը դառնում է %2$d տարեկան</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s աենլիք ընդմիշտ կջնջվի այս սարքից, ամպային պահոցից և այլ համաժամեցված սարքերից։</item>
+        <item quantity="other">%1$s Անելիք ընդմիշտ կջնջվի այս սարքից, ամպային պահոցից և այլ համաժամեցված սարքերից։</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">Ջնջե՞լ %1$s անելիք:</item>
+        <item quantity="other">Ջնջե՞լ %1$s անելիք:</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

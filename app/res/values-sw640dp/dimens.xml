@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="caldav_login_btn_width">280.0dp</dimen>
+    <dimen name="caldav_login_padding">106.0dp</dimen>
+    <dimen name="subscribe_btn_max_width">300.0dp</dimen>
+    <dimen name="sync_time_button_max_width">280.0dp</dimen>
+</resources>

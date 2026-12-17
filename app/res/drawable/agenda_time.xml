@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:name="agenda_time" android:height="@dimen/dp_force_alert_18" android:width="@dimen/dp_force_alert_18" android:viewportWidth="72.0" android:viewportHeight="72.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:name="path_width" android:pathData="M 36 60 C 22.745 60 12 49.255 12 36 C 12 22.745 22.745 12 36 12 C 49.255 12 60 22.745 60 36 C 60 49.255 49.255 60 36 60 Z" android:strokeColor="@color/white_55" android:strokeWidth="4.0" />
+    <path android:name="path_width" android:pathData="M 34 25 L 34 39 L 45 39" android:strokeColor="@color/white_55" android:strokeWidth="4.0" />
+</vector>

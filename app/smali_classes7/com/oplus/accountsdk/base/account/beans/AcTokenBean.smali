@@ -1,0 +1,217 @@
+.class public Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;
+.super Ljava/lang/Object;
+.source "AcTokenBean.java"
+
+
+# instance fields
+.field private accessToken:Ljava/lang/String;
+
+.field private accessTokenExp:Ljava/lang/Long;
+
+.field private accessTokenRfAdv:Ljava/lang/Long;
+
+.field private idToken:Ljava/lang/String;
+
+.field private refreshToken:Ljava/lang/String;
+
+.field private refreshTokenExp:Ljava/lang/Long;
+
+.field private refreshTokenRfAdv:Ljava/lang/Long;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->idToken:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->accessToken:Ljava/lang/String;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->refreshToken:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->accessTokenExp:Ljava/lang/Long;
+
+    .line 11
+    .line 12
+    iput-object p5, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->refreshTokenExp:Ljava/lang/Long;
+
+    .line 13
+    .line 14
+    iput-object p6, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->accessTokenRfAdv:Ljava/lang/Long;
+
+    .line 15
+    .line 16
+    iput-object p7, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->refreshTokenRfAdv:Ljava/lang/Long;
+
+    .line 17
+    .line 18
+    return-void
+.end method
+
+
+# virtual methods
+.method public getAccessToken()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->accessToken:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getAccessTokenExp()Ljava/lang/Long;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->accessTokenExp:Ljava/lang/Long;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getAccessTokenRfAdv()Ljava/lang/Long;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->accessTokenRfAdv:Ljava/lang/Long;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getIdToken()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->idToken:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getRefreshToken()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->refreshToken:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getRefreshTokenExp()Ljava/lang/Long;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->refreshTokenExp:Ljava/lang/Long;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getRefreshTokenRfAdv()Ljava/lang/Long;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->refreshTokenRfAdv:Ljava/lang/Long;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public setAccessToken(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->accessToken:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setAccessTokenExp(Ljava/lang/Long;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->accessTokenExp:Ljava/lang/Long;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setAccessTokenRfAdv(Ljava/lang/Long;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->accessTokenRfAdv:Ljava/lang/Long;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setIdToken(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->idToken:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setRefreshToken(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->refreshToken:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setRefreshTokenExp(Ljava/lang/Long;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->refreshTokenExp:Ljava/lang/Long;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setRefreshTokenRfAdv(Ljava/lang/Long;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/oplus/accountsdk/base/account/beans/AcTokenBean;->refreshTokenRfAdv:Ljava/lang/Long;
+
+    .line 2
+    .line 3
+    return-void
+.end method

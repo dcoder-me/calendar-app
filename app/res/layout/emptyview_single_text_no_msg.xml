@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/empty_view_img" android:layout_width="@dimen/empty_iv_wh" android:layout_height="@dimen/empty_iv_wh" android:src="@drawable/calendar_ic_no_data" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/calendar_loading_status_color" android:id="@id/empty_view_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/empty_view_img" android:layout_centerHorizontal="true" android:alpha="0.2" />
+        <View android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="48.0dp" android:layout_below="@id/empty_view_text" />
+    </RelativeLayout>
+</RelativeLayout>

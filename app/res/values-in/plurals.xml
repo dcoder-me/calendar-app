@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">Dalam %s hari</item>
+        <item quantity="other">Dalam %s hari</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s hari lalu</item>
+        <item quantity="other">%s hari lalu</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">Akhiri setelah %d kali terjadi</item>
+        <item quantity="other">Akhiri setelah %d kali terjadi</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">Setelah %s kejadian</item>
+        <item quantity="other">Setelah %s kejadian</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Tidak dapat memilih lebih dari %1$s item sekaligus</item>
+        <item quantity="other">Tidak dapat memilih lebih dari %1$s item sekaligus</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">%1$s dipilih</item>
+        <item quantity="other">%1$s dipilih</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">Hapus %d pesan</item>
+        <item quantity="other">Hapus %d pesan</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">%s kontak dipilih</item>
+        <item quantity="other">%d kontak dipilih</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d bulan</item>
+        <item quantity="other">%1$s ‧ %2$d bulan</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d tahun</item>
+        <item quantity="other">%1$s ‧ %2$d tahun</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s hari jadi</item>
+        <item quantity="other">Hari jadi ke-%s</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d tahun</item>
+        <item quantity="other">%1$s ‧ %2$d tahun</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d hari ulang tahun</item>
+        <item quantity="other">Hari ulang tahun ke-%1$s ‧ %2$d</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d hari jadi</item>
+        <item quantity="other">Hari jadi ke-%1$s ‧ %2$d</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">hari lalu</item>
+        <item quantity="other">hari lalu</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s hari</item>
+        <item quantity="other">%s hari</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Halaman %1$d dari %2$d</item>
+        <item quantity="other">Halaman %1$d dari %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ Dalam %2$d hari</item>
+        <item quantity="other">%1$s ‧ Dalam waktu %2$d hari</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">hari</item>
+        <item quantity="other">hari</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d hari</item>
+        <item quantity="other">%d hari</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d acara akan dihapus secara permanen.</item>
+        <item quantity="other">%d acara akan dihapus secara permanen.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">Hapus %1$s agenda?</item>
+        <item quantity="other">Hapus %1$s agenda?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s agenda akan dihapus secara permanen.</item>
+        <item quantity="other">%1$s agenda akan dihapus secara permanen.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">Setelah %d terjadi</item>
+        <item quantity="other">Setelah %d terjadi</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">untuk %d kali</item>
+        <item quantity="other">untuk %d kali</item>
+    </plurals>
+    <plurals name="events_widget_unit_events">
+        <item quantity="one">%s acara</item>
+        <item quantity="other">%s acara</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d diajak</item>
+        <item quantity="other">%d diajak</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d jam</item>
+        <item quantity="other">%d jam</item>
+    </plurals>
+    <plurals name="image_size_not_supported_over_n_mb">
+        <item quantity="one">Gambar yang berukuran lebih dari %d MB tidak didukung</item>
+        <item quantity="other">Gambar yang berukuran lebih dari %d MB tidak didukung</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d dipilih</item>
+        <item quantity="other">%d Dipilih</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d dipilih</item>
+        <item quantity="other">%d dipilih</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d orang</item>
+        <item quantity="other">%d orang</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d menit</item>
+        <item quantity="other">%d menit</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d notifikasi baru</item>
+        <item quantity="other">%d notifikasi baru</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d agenda</item>
+        <item quantity="other">%1$d agenda</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">Tidak ada acara dalam %d hari</item>
+        <item quantity="other">Tidak ada acara dalam %d hari</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d kejadian</item>
+        <item quantity="other">%d kejadian</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s hari ulang tahun</item>
+        <item quantity="other">Hari jadi ke-%s</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">Menampilkan %d hari</item>
+        <item quantity="other">Menampilkan %d hari</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d hari sebelum pukul</item>
+        <item quantity="other">%d hari sebelum pukul</item>
+    </plurals>
+    <plurals name="recognized_event_count">
+        <item quantity="one">%d acara ditemukan</item>
+        <item quantity="other">%d acara ditemukan</item>
+    </plurals>
+    <plurals name="recognized_todo_count">
+        <item quantity="one">%d agenda ditemukan</item>
+        <item quantity="other">%d agenda ditemukan</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d notifikasi baru</item>
+        <item quantity="other">%d notifikasi baru</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Tiap hari</item>
+        <item quantity="other">Tiap %d hari</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Tiap bulan</item>
+        <item quantity="other">Tiap %d bulan</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Tiap minggu</item>
+        <item quantity="other">Tiap %d minggu</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Tiap tahun</item>
+        <item quantity="other">Tiap %d tahun</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Tiap Hari</item>
+        <item quantity="other">Tiap %d hari</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Ulangi setiap hari</item>
+        <item quantity="other">Ulangi setiap %d hari</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">Setiap %s hari</item>
+        <item quantity="other">Setiap %s hari</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">Setiap %2$s bulan pada tanggal %1$s</item>
+        <item quantity="other">Setiap %2$s bulan pada tanggal %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">Setiap %2$s minggu pada %1$s</item>
+        <item quantity="other">Setiap %2$s minggu pada %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Tiap bulan</item>
+        <item quantity="other">Tiap %d bulan</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Ulangi setiap bulan pada %1$s</item>
+        <item quantity="other">Ulangi setiap %2$d bulan pada hari ke-%1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">Setiap %2$s bulan pada tanggal %1$s</item>
+        <item quantity="other">Setiap %2$s bulan pada tanggal %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Tiap minggu</item>
+        <item quantity="other">Tiap %d minggu</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Ulangi setiap %1$s</item>
+        <item quantity="other">Ulangi setiap %2$d minggu pada %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">Setiap %2$s minggu pada %1$s</item>
+        <item quantity="other">Setiap %2$s minggu pada %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Tiap tahun</item>
+        <item quantity="other">Tiap %d tahun</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Ulangi setiap tahun</item>
+        <item quantity="other">Ulangi setiap %d tahun</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">Setiap %s tahun</item>
+        <item quantity="other">Setiap %s tahun</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">Anda memiliki %3$d acara lainnya antara %1$s dan %2$s.</item>
+        <item quantity="other">Anda memiliki %3$d acara lainnya antara %1$s dan %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">Anda memiliki %5$d acara lainnya antara %1$s %2$s dan %3$s %4$s.</item>
+        <item quantity="other">Anda memiliki %5$d acara lainnya antara %1$s %2$s dan %3$s %4$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">%1$d acara lainnya selama periode ini</item>
+        <item quantity="other">%1$d acara lainnya selama periode ini</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • Dalam %2$d hari</item>
+        <item quantity="other">%1$s • Dalam %2$d hari</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • %2$d hari yang lalu</item>
+        <item quantity="other">%1$s • %2$d hari yang lalu</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">Anda menyelesaikan %d agenda untuk pekan lalu.</item>
+        <item quantity="other">Anda menyelesaikan %d agenda untuk pekan lalu.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">Anda telah menyelesaikan %d agenda sejauh ini.</item>
+        <item quantity="other">Anda telah menyelesaikan %d agenda sejauh ini.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 hari sebelumnya</item>
+        <item quantity="other">%d hari sebelumnya</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 jam sebelumnya</item>
+        <item quantity="other">%d jam sebelumnya</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 menit sebelumnya</item>
+        <item quantity="other">%d menit sebelumnya</item>
+    </plurals>
+    <plurals name="similar_agenda_num_tips">
+        <item quantity="one">%d acara duplikat</item>
+        <item quantity="other">%d acara duplikat</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d acara yang disarankan</item>
+        <item quantity="other">%1$d acara yang disarankan</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d acara yang disarankan hari ini</item>
+        <item quantity="other">%1$d acara yang disarankan hari ini</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d agenda yang disarankan</item>
+        <item quantity="other">%1$d agenda yang disarankan</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d agenda yang disarankan hari ini</item>
+        <item quantity="other">%1$d agenda yang disarankan hari ini</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">Hapus %d acara?</item>
+        <item quantity="other">Hapus %d acara?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">%d pengingat telah diatur.</item>
+        <item quantity="other">%d pengingat telah diatur.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d hari jadi</item>
+        <item quantity="other">%1$s • %2$d hari jadi</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">Hingga %2$d hari jadi %1$s</item>
+        <item quantity="other">Hingga %2$d hari jadi %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">Hari jadi %1$s • %2$d tahun</item>
+        <item quantity="other">Hari jadi %1$s • %2$d tahun</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"Hari jadi %1$s • %2$d tahun
+Hari dari sekarang"</item>
+        <item quantity="other">"Hari jadi %1$s • %2$d tahun
+Hari dari sekarang"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">Ulang tahun %1$s • Dalam %2$d hari</item>
+        <item quantity="other">Ulang tahun %1$s • Dalam %2$d hari</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s kini berusia %2$d</item>
+        <item quantity="other">%1$s kini berusia %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s kini berusia %2$d</item>
+        <item quantity="other">%1$s kini berusia %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s kini berusia %2$d
+Hari dari sekarang"</item>
+        <item quantity="other">"%1$s kini berusia %2$d
+Hari dari sekarang"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s kini berusia %2$d</item>
+        <item quantity="other">%1$s kini berusia %2$d</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s agenda akan dihapus secara permanen dari perangkat ini, cloud, dan perangkat lain yang disinkronkan.</item>
+        <item quantity="other">%1$s agenda akan dihapus secara permanen dari perangkat ini, cloud, dan perangkat lain yang disinkronkan.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">Hapus %1$s agenda?</item>
+        <item quantity="other">Hapus %1$s agenda?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="total_week">
+        <item quantity="one">%1$d minggu</item>
+        <item quantity="other">%1$d minggu</item>
+    </plurals>
+</resources>

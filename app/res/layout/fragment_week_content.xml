@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coloros.calendar.foundation.uikitlib.monthview.MonthViewLayout android:id="@id/monthViewLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@null">
+        <com.coloros.calendar.foundation.uikitlib.monthview.OplusMonthView android:id="@id/monthView" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@null" app:month_view_type="MONTH_VIEW_TYPE_WEEK" />
+        <com.android.calendar.ui.main.calendar.view.DayViewPager android:id="@id/day_view_pager" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@null" app:day_view_type="DAY_VIEW_TYPE_WEEK" />
+        <View android:id="@id/divider" android:background="@color/month_view_divider_color" android:layout_width="match_parent" android:layout_height="0.33000004dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </com.coloros.calendar.foundation.uikitlib.monthview.MonthViewLayout>
+    <View android:id="@id/divider_top" android:background="@color/month_view_divider_color" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.33000004dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

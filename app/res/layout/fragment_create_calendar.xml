@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:id="@id/root_view" android:tag="layout/fragment_create_calendar_0" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.calendar.ui.widget.ForceTouchScrollView android:id="@id/content_view" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_content" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/fl_calendar_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16" android:layout_marginHorizontal="@dimen/dp_16" android:paddingHorizontal="@dimen/dp_16" android:paddingVertical="@dimen/dp_6" style="@style/cardEditBackground">
+                <com.coui.appcompat.edittext.COUIEditText android:textSize="@dimen/sp_16" android:textColor="@color/black" android:textColorHint="@color/coui_color_label_secondary" android:id="@id/et_calendar_name" android:tag="binding_1" android:background="@color/color_transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_21" android:hint="@string/category_name" android:singleLine="true" android:inputType="text" android:imeOptions="actionNext" android:fontFamily="sans-serif-medium" app:quickDelete="true" style="?couiEditTextHintLines" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/cet_calendar_describe_ll" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16" android:layout_marginHorizontal="@dimen/dp_16" android:paddingHorizontal="@dimen/dp_16" android:paddingVertical="@dimen/dp_6" style="@style/cardEditBackground">
+                <com.coui.appcompat.edittext.COUIScrolledEditText android:textSize="@dimen/sp_16" android:textColor="@color/black" android:textColorHint="@color/coui_color_label_secondary" android:id="@id/cet_calendar_describe" android:background="@color/color_transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxHeight="@dimen/dp_148" android:minHeight="@dimen/dp_21" android:hint="@string/hint_description" android:maxLength="500" android:inputType="textMultiLine" android:fontFamily="sans-serif-medium" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16" android:layout_marginHorizontal="@dimen/dp_16" android:paddingVertical="@dimen/dp_16" style="@style/cardEditBackground">
+                <TextView android:textSize="@dimen/sp_16" android:textColor="@color/black_90" android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/color" android:fontFamily="sans-serif-medium" android:layout_marginHorizontal="@dimen/dp_16" />
+                <com.android.calendar.ui.widget.CalendarColorSelectGridView android:id="@id/select_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_7" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.android.calendar.ui.widget.ForceTouchScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

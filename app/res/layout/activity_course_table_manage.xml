@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/root_view" android:tag="layout/activity_course_table_manage_0" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/content_layout" android:background="@color/coui_color_background_with_card" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.google.android.material.appbar.AppBarLayout android:id="@id/appBarLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp" app:layout_behavior="@string/second_activity_behavior">
+            <View android:id="@id/v_space" android:layout_width="match_parent" android:layout_height="@dimen/dp_32" />
+            <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar" android:tag="binding_1" android:layout_width="match_parent" app:supportTitleTextAppearance="@style/textAppearanceSecondTitle" style="@style/LargeToolbarTheme" />
+            <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/select_toolbar" android:tag="binding_2" android:visibility="gone" android:layout_width="match_parent" app:supportTitleTextAppearance="@style/textAppearanceSecondTitle" style="@style/LargeToolbarTheme" />
+            <com.android.calendar.customviews.ProgressDivider android:id="@id/divider_line" android:layout_width="match_parent" android:layout_height="@dimen/divider_background_height" android:alpha="0.0" android:paddingStart="@dimen/common_margin" android:paddingEnd="@dimen/common_margin" />
+        </com.google.android.material.appbar.AppBarLayout>
+        <androidx.recyclerview.widget.COUIRecyclerView android:id="@id/recyclerView" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="@dimen/dp_12" android:layout_weight="1.0" android:layout_marginHorizontal="@dimen/dp_12" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_no_content" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guideline" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.35" app:layout_constraintTop_toBottomOf="@id/appBarLayout" />
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/ll_no_content" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" app:layout_constraintBottom_toBottomOf="@id/guideline" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/guideline">
+                <com.oplus.anim.EffectiveAnimationView android:id="@id/img_no_content" android:layout_width="@dimen/empty_iv_w" android:layout_height="@dimen/empty_iv_h" android:forceDarkAllowed="false" />
+                <TextView android:textSize="@dimen/dp_16" android:id="@id/tv_no_content" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_course_table" android:fontFamily="sans-serif-medium" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+    <com.coui.appcompat.bottomfloatingedittoolbar.COUIBottomFloatingEditToolbar android:id="@id/navigation_tool" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" app:couiEditToolbarMenu="@menu/event_info_only_delete_title_bar" />
+</RelativeLayout>

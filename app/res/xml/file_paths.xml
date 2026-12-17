@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path name="images" path="images/" />
+    <cache-path name="scanImages" path="scanImages/" />
+    <cache-path name="vcs" path="vcs/" />
+    <cache-path name="fluid_icon" path="fluidIcon/" />
+</paths>

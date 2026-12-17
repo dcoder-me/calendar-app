@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.anim.EffectiveAnimationView android:id="@id/iv_noNetwork" android:layout_width="@dimen/empty_iv_wh" android:layout_height="@dimen/empty_iv_wh" android:forceDarkAllowed="false" app:anim_autoPlay="true" app:anim_rawRes="@raw/no_network" />
+    <TextView android:textSize="@dimen/sp_16" android:textColor="@color/calendar_loading_status_color" android:id="@id/tv_noNetwork" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/load_fail" android:alpha="0.3" />
+</LinearLayout>

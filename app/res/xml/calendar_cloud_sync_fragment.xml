@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/calendar_sync"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oplus="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="visible_settings_categoty" oplus:top_margin_type="small">
+        <com.android.calendar.oppo.preferences.CalendarCloudSyncPreference android:selectable="false" android:key="preferences_custom_layout" android:defaultValue="false" />
+        <com.android.calendar.oppo.preferences.CalendarSwitchColorPreference android:persistent="true" android:title="@string/calendar_sync" android:key="preferences_cloud_sync_switch" android:defaultValue="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="visible_settings_categoty" oplus:top_margin_type="small">
+        <com.android.calendar.oppo.preferences.CalendarSwitchColorPreference android:persistent="true" android:title="@string/allow_use_of_mobile_network" android:key="preferences_allow_use_of_mobile_network" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/already_turned_on_synced_devices" android:key="preferences_already_turned_on_synced_devices" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</androidx.preference.PreferenceScreen>

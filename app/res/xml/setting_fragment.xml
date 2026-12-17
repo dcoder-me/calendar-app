@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/preferences_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oplus="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/account_calendar" oplus:isPreferenceVisible="true" oplus:top_margin_type="small">
+        <com.android.calendar.oppo.preferences.CalendarJumpPreference android:title="@string/account" android:key="preferences_account_calendar" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/calendar_sync" android:key="preferences_cloud_sync" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/account_calendar" android:key="preferences_calendar_class" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/preferences_view_title" android:key="visible_settings_category" oplus:isPreferenceVisible="true" oplus:top_margin_type="small">
+        <com.coui.appcompat.preference.COUIMenuPreference android:title="@string/default_event_type" android:key="preference_defaultCalendar" android:defaultValue="true" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/calendar_event_filter" android:key="preference_event_filter" />
+        <com.coui.appcompat.preference.COUIMenuPreference android:title="@string/preferences_week_start_day_title" android:key="key_week_start_day_preference" android:entryValues="@array/week_start_day" />
+        <com.android.calendar.oppo.preferences.CalendarSwitchColorPreference android:title="@string/use_fixed_time_zone" android:key="preferences_home_tz_enabled" android:summary="@string/use_fixed_time_zone_tips" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:persistent="true" android:layout="@layout/coui_preference" android:title="@string/preferences_home_tz_title" android:key="preferences_tz_override" android:defaultValue="@string/preferences_home_tz_default" />
+        <com.android.calendar.oppo.preferences.CalendarColorPreference android:title="@string/setting_show_widget" android:key="preferences_show_widgets" oplus:isPreferenceVisible="false" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:persistent="true" android:title="@string/settings_barcelona_display" android:key="preferences_barcelona" android:summary="@string/settings_barcelona_tips" android:defaultValue="true" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/calendar_display_item" android:key="preferences_calendar_display_item" />
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/settings_events_clear_expired_event" android:key="preferences_events_clear" />
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/settings_events_clear_same_event" android:key="preferences_events_deduplication" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/calendar_relation_item" android:key="preferences_calendar_relation_item" oplus:isPreferenceVisible="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/reminder_label_text" android:key="preference_category_reminder" oplus:isPreferenceVisible="true">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/calendar_channel_push_name" android:key="preferences_push_notification_setting" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/default_reminder_method" android:key="preferences_default_reminder_method" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/preferences_default_reminder_title" android:key="preferences_default_reminder" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/setting_meeting_reminder" android:key="preferences_meeting_remind" android:summary="@string/setting_meeting_reminder_desc" android:defaultValue="true" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/preferences_other_title" oplus:isPreferenceVisible="true">
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/calendar_app_version" android:key="preferences_app_version" oplus:isBackgroundAnimationEnabled="false" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/information_flow_collect_user_msg" android:key="preferences_personal_info_privacy" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/third_info_share_list_title" android:key="preferences_third_info_privacy" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/privacy" android:key="preferences_settings_privacy" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/setting_about" android:key="preferences_about" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/help_and_feedback" android:key="preferences_help_and_feedback" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <androidx.preference.Preference android:layout="@layout/color_preference_setting_footer" android:selectable="false" />
+</androidx.preference.PreferenceScreen>

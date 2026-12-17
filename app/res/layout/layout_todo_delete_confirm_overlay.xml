@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/todo_delete_confirm_overlay" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:forceDarkAllowed="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/todo_delete_confirm_dim" android:background="#99000000" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/todo_delete_confirm_panel" android:background="@drawable/bg_todo_delete_confirm_panel" android:padding="@dimen/dimen_4" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/dimen_56" android:layout_marginBottom="@dimen/dimen_16" android:layout_marginStart="@dimen/dimen_16" android:layout_marginEnd="@dimen/dimen_16" android:forceDarkAllowed="false">
+        <TextView android:textSize="16.0sp" android:textColor="@color/color_FFFFFF_single" android:gravity="center" android:id="@id/todo_delete_confirm_cancel" android:background="@drawable/bg_todo_delete_confirm_btn" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/scene_btn_cancel" android:layout_weight="1.0" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/detail_cancel_color" android:gravity="center" android:id="@id/todo_delete_confirm_delete" android:background="@drawable/bg_todo_delete_confirm_btn" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/scene_btn_delete" android:layout_weight="1.0" />
+    </LinearLayout>
+</FrameLayout>

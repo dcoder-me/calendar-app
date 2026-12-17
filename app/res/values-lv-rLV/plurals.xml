@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="zero">Pēc %s dienām</item>
+        <item quantity="one">Pēc %s dienas</item>
+        <item quantity="other">Pēc %s dienām</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="zero">Pirms %s dienām</item>
+        <item quantity="one">Pirms %s dienas</item>
+        <item quantity="other">Pirms %s dienām</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="zero">Beigsies pēc %d reizēm</item>
+        <item quantity="one">Beigsies pēc %d reizes</item>
+        <item quantity="other">Beigsies pēc %d reizēm</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="zero">Pēc %s gadījumiem</item>
+        <item quantity="one">Pēc %s gadījuma</item>
+        <item quantity="other">Pēc %s gadījumiem</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="zero">Vienlaikus var atlasīt ne vairāk kā %1$s vienumus</item>
+        <item quantity="one">Vienlaikus var atlasīt ne vairāk kā %1$s vienumu</item>
+        <item quantity="other">Vienlaikus var atlasīt ne vairāk kā %1$s vienumus</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="zero">Atlasīts %1$s</item>
+        <item quantity="one">%1$s atlasīts</item>
+        <item quantity="other">%1$s atlasīts</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="zero">Vai izdzēst %d ziņojumus</item>
+        <item quantity="one">Vai izdzēst %d ziņojumu</item>
+        <item quantity="other">Vai izdzēst %d ziņojumus</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="zero">Atlasīts %d kontaktpersonu</item>
+        <item quantity="one">Atlasīta %s kontaktpersona</item>
+        <item quantity="other">Atlasītas %d kontaktpersonas</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="zero">%1$s ‧ %2$d mēneši</item>
+        <item quantity="one">%1$s ‧ %2$d mēnesis</item>
+        <item quantity="other">%1$s ‧ %2$d mēneši</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="zero">%1$s ‧ %2$d gadi</item>
+        <item quantity="one">%1$s ‧ %2$d gads</item>
+        <item quantity="other">%1$s ‧ %2$d gadi</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="zero">%s. gadadiena</item>
+        <item quantity="one">%s. gadadiena</item>
+        <item quantity="other">%s. gadadiena</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="zero">%1$s ‧ %2$d gadi</item>
+        <item quantity="one">%1$s ‧ %2$d gadi</item>
+        <item quantity="other">%1$s ‧ %2$d gadi</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="zero">%1$s ‧ %2$d. dzimšanas diena</item>
+        <item quantity="one">%1$s ‧ %2$d. dzimšanas diena</item>
+        <item quantity="other">%1$s ‧ %2$d. dzimšanas diena</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="zero">%1$s ‧ %2$d. gadadiena</item>
+        <item quantity="one">%1$s ‧ %2$d. gadadiena</item>
+        <item quantity="other">%1$s ‧ %2$d. gadadiena</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="zero">Pirms dienām</item>
+        <item quantity="one">Pirms dienas</item>
+        <item quantity="other">Pirms dienām</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="zero">%s dienu</item>
+        <item quantity="one">%s diena</item>
+        <item quantity="other">%s dienas</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="zero">%1$d. no %2$d lapas(-ām)</item>
+        <item quantity="one">%1$d. no %2$d lapas(-ām)</item>
+        <item quantity="other">%1$d. no %2$d lapas(-ām)</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="zero">%1$s ‧ Pēc %2$d dienām</item>
+        <item quantity="one">%1$s ‧ Pēc %2$d dienas</item>
+        <item quantity="other">%1$s ‧ Pēc %2$d dienām</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="zero">dienu</item>
+        <item quantity="one">diena</item>
+        <item quantity="other">dienas</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="zero">%d dienas</item>
+        <item quantity="one">%d diena</item>
+        <item quantity="other">%d dienas</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="zero">%d pasākumi tiks neatgriezeniski izdzēsti.</item>
+        <item quantity="one">%d pasākums tiks neatgriezeniski izdzēsts.</item>
+        <item quantity="other">%d pasākumi tiks neatgriezeniski izdzēsti.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="zero">Vai izdzēst %1$s uzdevumus?</item>
+        <item quantity="one">Vai izdzēst %1$s uzdevumu?</item>
+        <item quantity="other">Vai izdzēst %1$s uzdevumus?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="zero">%1$s uzdevumi tiks neatgriezeniski izdzēsti.</item>
+        <item quantity="one">%1$s uzdevums tiks neatgriezeniski izdzēsts.</item>
+        <item quantity="other">%1$s uzdevumi tiks neatgriezeniski izdzēsti.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="zero">Pēc %d notikumiem</item>
+        <item quantity="one">Pēc %d notikuma</item>
+        <item quantity="other">Pēc %d notikumiem</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="zero">%d reizēm</item>
+        <item quantity="one">%d reizei</item>
+        <item quantity="other">%d reizēm</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="zero">Uzaicināts: %d</item>
+        <item quantity="one">Uzaicināts: %d</item>
+        <item quantity="other">Uzaicināts: %d</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="zero">%d stundas</item>
+        <item quantity="one">%d stunda</item>
+        <item quantity="other">%d stundas</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="zero">%d atlasīti</item>
+        <item quantity="one">%d atlasīts</item>
+        <item quantity="other">%d atlasīti</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="zero">%d personas</item>
+        <item quantity="one">%d persona</item>
+        <item quantity="other">%d personas</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="zero">%d minūtes</item>
+        <item quantity="one">%d minūte</item>
+        <item quantity="other">%d minūtes</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="zero">%1$d uzdevumi</item>
+        <item quantity="one">%1$d uzdevums</item>
+        <item quantity="other">%1$d uzdevumi</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="zero">Nav notikumu %d dienās</item>
+        <item quantity="one">Nav notikumu %d dienā</item>
+        <item quantity="other">Nav notikumu %d dienās</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="zero">%d</item>
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="zero">%d notikumi</item>
+        <item quantity="one">%d Gadījums</item>
+        <item quantity="other">%d gadījumi</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="zero">%s. dzimšanas diena</item>
+        <item quantity="one">%s. dzimšanas diena</item>
+        <item quantity="other">%s. dzimšanas diena</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="zero">Rāda %d dienas</item>
+        <item quantity="one">Rāda %d dienu</item>
+        <item quantity="other">Rāda %d dienas</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="zero">%d d pirms</item>
+        <item quantity="one">%d d pirms</item>
+        <item quantity="other">%d d pirms</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="zero">%d jauni paziņojumi</item>
+        <item quantity="one">Jauns %d paziņojums</item>
+        <item quantity="other">Jauni %d paziņojumi</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="zero">Reizi %d dienās</item>
+        <item quantity="one">Katru dienu</item>
+        <item quantity="other">Ik pēc %d dienām</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="zero">Reizi %d mēnešos</item>
+        <item quantity="one">Katru mēnesi</item>
+        <item quantity="other">Ik pēc %d mēnešiem</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="zero">Reizi %d nedēļās</item>
+        <item quantity="one">Katru nedēļu</item>
+        <item quantity="other">Ik pēc %d nedēļām</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="zero">Reizi %d gados</item>
+        <item quantity="one">Katru gadu</item>
+        <item quantity="other">Ik pēc %d gadiem</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="zero">Reizi %d dienās</item>
+        <item quantity="one">Katru dienu</item>
+        <item quantity="other">Ik pēc %d dienām</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="zero">Atkārtot katru %d. dienu</item>
+        <item quantity="one">Atkārtot katru dienu</item>
+        <item quantity="other">Atkārtot katru %d. dienu</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="zero">Ik pēc %s dienām</item>
+        <item quantity="one">Ik pēc %s dienas</item>
+        <item quantity="other">Ik pēc %s dienām</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="zero">Ik pēc %2$s mēnešiem %1$s</item>
+        <item quantity="one">Ik pēc %2$s mēneša %1$s</item>
+        <item quantity="other">Ik pēc %2$s mēnešiem %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="zero">Ik pēc %2$s nedēļām %1$s</item>
+        <item quantity="one">Ik pēc %2$s nedēļas %1$s</item>
+        <item quantity="other">Ik pēc %2$s nedēļām %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="zero">Reizi %d mēnešos</item>
+        <item quantity="one">Katru mēnesi</item>
+        <item quantity="other">Ik pēc %d mēnešiem</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="zero">Atkārtot ik pēc %2$d mēnešiem %1$s</item>
+        <item quantity="one">Atkārtot katru mēnesi %1$s</item>
+        <item quantity="other">Atkārtot ik pēc %2$d mēnešiem %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="zero">Ik pēc %2$s mēnešiem %1$s</item>
+        <item quantity="one">Ik pēc %2$s mēneša %1$s</item>
+        <item quantity="other">Ik pēc %2$s mēnešiem %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="zero">Reizi %d nedēļās</item>
+        <item quantity="one">Katru nedēļu</item>
+        <item quantity="other">Ik pēc %d nedēļām</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="zero">Atkārtot katru %1$s. nedēļu %2$d</item>
+        <item quantity="one">Atkārtot katru %1$s</item>
+        <item quantity="other">Atkārtot katru %1$s. nedēļu %2$d</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="zero">Ik pēc %2$s nedēļām %1$s</item>
+        <item quantity="one">Ik pēc %2$s nedēļas %1$s</item>
+        <item quantity="other">Ik pēc %2$s nedēļām %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="zero">Reizi %d gados</item>
+        <item quantity="one">Katru gadu</item>
+        <item quantity="other">Ik pēc %d gadiem</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="zero">Atkārtot katru %d. gadu</item>
+        <item quantity="one">Atkārtot katru gadu</item>
+        <item quantity="other">Atkārtot katru %d. gadu</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="zero">Ik pēc %s gadiem</item>
+        <item quantity="one">Ik pēc %s gada</item>
+        <item quantity="other">Ik pēc %s gadiem</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="zero">Jums ir %3$d citu notikumu no %1$s līdz %2$s.</item>
+        <item quantity="one">Jums ir %3$d cits notikums no %1$s līdz %2$s.</item>
+        <item quantity="other">Jums ir %3$d citi notikumi no %1$s līdz %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="zero">Jums ir %5$d citu notikumu no %1$s %2$s līdz %3$s %4$s.</item>
+        <item quantity="one">Jums ir %5$d cits notikums no %1$s %2$s līdz %3$s %4$s.</item>
+        <item quantity="other">Jums ir %5$d citi notikumi no %1$s %2$s līdz %3$s %4$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="zero">%1$d citu notikumu šajā periodā</item>
+        <item quantity="one">%1$d cits notikums šajā periodā</item>
+        <item quantity="other">%1$d citi notikumi šajā periodā</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="zero">%1$s • %2$d dienās</item>
+        <item quantity="one">%1$s • %2$d dienā</item>
+        <item quantity="other">%1$s • %2$d dienās</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="zero">%1$s • Pirms %2$d dienām</item>
+        <item quantity="one">%1$s • Pirms %2$d dienas</item>
+        <item quantity="other">%1$s • Pirms %2$d dienām</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="zero">Jūs pagājušajā nedēļā pabeidzāt šādu skaitu uzdevumu: %d.</item>
+        <item quantity="one">Jūs pagājušajā nedēļā pabeidzāt šādu skaitu uzdevumu: %d.</item>
+        <item quantity="other">Jūs pagājušajā nedēļā pabeidzāt šādu skaitu uzdevumu: %d.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="zero">Jūs līdz šim pabeidzāt šādu skaitu uzdevumu: %d.</item>
+        <item quantity="one">Jūs līdz šim pabeidzāt šādu skaitu uzdevumu: %d.</item>
+        <item quantity="other">Jūs līdz šim pabeidzāt šādu skaitu uzdevumu: %d.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="zero">%d dienas pirms notikuma</item>
+        <item quantity="one">1 dienu pirms notikuma</item>
+        <item quantity="other">%d dienas pirms notikuma</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="zero">%d stundas pirms notikuma</item>
+        <item quantity="one">1 stundu pirms notikuma</item>
+        <item quantity="other">%d stundas pirms notikuma</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="zero">%d minūtes pirms notikuma</item>
+        <item quantity="one">1 minūti pirms notikuma</item>
+        <item quantity="other">%d minūtes pirms notikuma</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="zero">%1$d ieteiktie pasākumi</item>
+        <item quantity="one">%1$d ieteiktais pasākums</item>
+        <item quantity="other">%1$d ieteiktie pasākumi</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="zero">%1$d šodien ieteiktie notikumi</item>
+        <item quantity="one">%1$d šodien ieteiktais notikums</item>
+        <item quantity="other">%1$d šodien ieteiktie notikumi</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="zero">%1$d ieteiktie uzdevumi</item>
+        <item quantity="one">%1$d ieteiktais uzdevums</item>
+        <item quantity="other">%1$d ieteiktie uzdevumi</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="zero">%1$d ieteiktie uzdevumi šodien</item>
+        <item quantity="one">%1$d ieteiktais uzdevums šodien</item>
+        <item quantity="other">%1$d ieteiktie uzdevumi šodien</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="zero">Vai dzēst %d pasākumus?</item>
+        <item quantity="one">Vai dzēst %d pasākumu?</item>
+        <item quantity="other">Vai dzēst %d pasākumus?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="zero">%d atgādinājumi ir iestatīti.</item>
+        <item quantity="one">%d atgādinājums ir iestatīts.</item>
+        <item quantity="other">%d atgādinājumi ir iestatīti.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="zero">%1$s • %2$d gadadiena</item>
+        <item quantity="one">%1$s • %2$d gadadiena</item>
+        <item quantity="other">%1$s • %2$d gadadiena</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="zero">Līdz %1$s %2$d gadadienai</item>
+        <item quantity="one">Līdz %1$s %2$d gadadienai</item>
+        <item quantity="other">Līdz %1$s %2$d gadadienai</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="zero">%1$s • %2$d. gadadiena</item>
+        <item quantity="one">%1$s • %2$d. gadadiena</item>
+        <item quantity="other">%1$s • %2$d. gadadiena</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="zero">"%1$s • %2$d gada gadadiena
+Dienas no šī brīža"</item>
+        <item quantity="one">"%1$s • %2$d. gadadiena
+Dienas no šī brīža"</item>
+        <item quantity="other">"%1$s • %2$d gada gadadiena
+Dienas no šī brīža"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="zero">Lietotāja %1$s dzimšanas diena • Pēc %2$d dienām</item>
+        <item quantity="one">Lietotāja %1$s dzimšanas diena • Pēc %2$d dienas</item>
+        <item quantity="other">Lietotāja %1$s dzimšanas diena • Pēc %2$d dienām</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="zero">%1$s paliek %2$d</item>
+        <item quantity="one">%1$s paliek %2$d</item>
+        <item quantity="other">%1$s paliek %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="zero">%1$s paliek %2$d</item>
+        <item quantity="one">%1$s paliek %2$d</item>
+        <item quantity="other">%1$s paliek %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="zero">"%1$s paliek %2$d
+Dienas no šī brīža"</item>
+        <item quantity="one">"%1$s paliek %2$d
+Dienas no šī brīža"</item>
+        <item quantity="other">"%1$s paliek %2$d
+Dienas no šī brīža"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="zero">%1$s paliek %2$d</item>
+        <item quantity="one">%1$s paliek %2$d</item>
+        <item quantity="other">%1$s paliek %2$d</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="zero">%1$s uzdevumi tiks neatgriezeniski izdzēsti no šīs ierīces, mākoņa un citām sinhronizētajām ierīcēm.</item>
+        <item quantity="one">%1$s uzdevums tiks neatgriezeniski izdzēsts no šīs ierīces, mākoņa un citām sinhronizētajām ierīcēm.</item>
+        <item quantity="other">%1$s uzdevumi tiks neatgriezeniski izdzēsti no šīs ierīces, mākoņa un citām sinhronizētajām ierīcēm.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="zero">Vai izdzēst %1$s uzdevumus?</item>
+        <item quantity="one">Vai izdzēst %1$s uzdevumu?</item>
+        <item quantity="other">Vai izdzēst %1$s uzdevumus?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="zero">%1$s</item>
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="zero">%1$s</item>
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

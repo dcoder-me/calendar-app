@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/root_view" android:background="@color/color_background" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@android:id/list_container" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/coui_floating_scrolling_view_behavior" />
+    <TextView android:gravity="center" android:id="@android:id/empty" android:padding="8.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.google.android.material.appbar.COUIDividerAppBarLayout android:id="@id/appBarLayout" android:fitsSystemWindows="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp">
+        <View android:id="@id/v_space" android:layout_width="match_parent" android:layout_height="@dimen/dp_32" />
+        <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar" android:layout_width="match_parent" app:supportTitleTextAppearance="@style/textAppearanceSecondTitle" style="@style/TransparentToolbarTheme" />
+    </com.google.android.material.appbar.COUIDividerAppBarLayout>
+    <com.coui.appcompat.bottomfloatingedittoolbar.COUIBottomFloatingEditToolbar android:layout_gravity="bottom" android:id="@id/navigation_tool" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:couiEditToolbarMenu="@menu/event_info_only_delete_title_bar" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

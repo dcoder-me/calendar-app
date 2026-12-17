@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="20.0dp" android:width="20.0dp" android:viewportWidth="20.0" android:viewportHeight="20.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#00000000" android:pathData="M2.334,16.3341H17.6673M6.6673,7.6675H13.334C14.8067,7.6675 16.0007,8.8614 16.0007,10.3341V16.3341H4.0006V10.3341C4.0006,8.8614 5.1946,7.6675 6.6673,7.6675ZM9.9906,4.1675V7.6675V4.1675ZM6.334,4.6675V7.6675V4.6675ZM13.6673,4.6675V7.6675V4.6675Z" android:strokeColor="@color/calendar_edit_agenda_event_type_text_select_color" android:strokeWidth="1.33333" />
+    <path android:fillColor="@color/calendar_edit_agenda_event_type_text_select_color" android:pathData="M6.3329,4.0003C6.7013,4.0003 6.9999,3.7018 6.9999,3.3334C6.9999,2.9651 6.7013,2.6665 6.3329,2.6665C5.9646,2.6665 5.666,2.9651 5.666,3.3334C5.666,3.7018 5.9646,4.0003 6.3329,4.0003Z" />
+    <path android:fillColor="@color/calendar_edit_agenda_event_type_text_select_color" android:pathData="M13.6669,4.0006C14.0352,4.0006 14.3338,3.702 14.3338,3.3337C14.3338,2.9653 14.0352,2.6667 13.6669,2.6667C13.2986,2.6667 13,2.9653 13,3.3337C13,3.702 13.2986,4.0006 13.6669,4.0006Z" />
+    <path android:fillColor="#00000000" android:pathData="M3.999,11.5922C4.3545,12.5671 4.8744,13.0545 5.5586,13.0545C6.5849,13.0545 6.6372,11.3306 7.7864,11.3306C8.9357,11.3306 8.9357,13.0545 9.999,13.0545C11.0624,13.0545 11.1127,11.3306 12.2338,11.3306C13.3549,11.3306 13.4583,13.0545 14.4413,13.0545C15.0967,13.0545 15.6159,12.5671 15.999,11.5922" android:strokeColor="@color/calendar_edit_agenda_event_type_text_select_color" android:strokeWidth="1.33333" />
+</vector>

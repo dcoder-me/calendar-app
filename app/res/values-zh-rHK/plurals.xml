@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">%s 天後</item>
+        <item quantity="other">%s 天後</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s 天前</item>
+        <item quantity="other">%s 天前</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">%d 次後日程結束</item>
+        <item quantity="other">%d 次後日程結束</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">%s 次後待辦事項結束</item>
+        <item quantity="other">%s 次後待辦事項結束</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">最多可選 %1$s 個</item>
+        <item quantity="other">最多可選 %1$s 個</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">已選擇 %1$s 個</item>
+        <item quantity="other">已選擇 %1$s 個</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">刪除 %d 個訊息</item>
+        <item quantity="other">刪除此 %d 項</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">已選擇 %s 位聯絡人</item>
+        <item quantity="other">已選擇 %d 位聯絡人</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d 個月</item>
+        <item quantity="other">%1$s ‧ %2$d 個月</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d 周年</item>
+        <item quantity="other">%1$s ‧ %2$d 周年</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s 週年</item>
+        <item quantity="other">%s 週年</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d 歲</item>
+        <item quantity="other">%1$s ‧ %2$d 歲</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d 週歲</item>
+        <item quantity="other">%1$s ‧ %2$d 週歲</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d 週年</item>
+        <item quantity="other">%1$s ‧ %2$d 週年</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">天前</item>
+        <item quantity="other">天前</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s 天</item>
+        <item quantity="other">%s 天</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">第 %1$d 頁，共 %2$d 頁</item>
+        <item quantity="other">第 %1$d 頁，共 %2$d 頁</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ %2$d 天後</item>
+        <item quantity="other">%1$s ‧ %2$d 天後</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">日</item>
+        <item quantity="other">天</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d 日</item>
+        <item quantity="other">%d 天</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d 項日程將徹底刪除</item>
+        <item quantity="other">%d 項日程將徹底刪除</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">要刪除 %1$s 個待辦事項？</item>
+        <item quantity="other">要刪除 %1$s 個待辦事項？</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s 個待辦事項將徹底刪除</item>
+        <item quantity="other">%1$s 個待辦事項將徹底刪除</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">%d 次後日程結束</item>
+        <item quantity="other">%d 次後日程結束</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">重複 %d 次</item>
+        <item quantity="other">重複 %d 次</item>
+    </plurals>
+    <plurals name="events_widget_unit_events">
+        <item quantity="one"></item>
+        <item quantity="other">%s 個日程</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">已邀請 %d 名成員</item>
+        <item quantity="other">已邀請 %d 名成員</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d 小時</item>
+        <item quantity="other">%d 小時</item>
+    </plurals>
+    <plurals name="image_size_not_supported_over_n_mb">
+        <item quantity="one">暫不支援大於 %dMB 的圖片</item>
+        <item quantity="other">暫不支援大於 %dMB 的圖片</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">已選擇 %d 項</item>
+        <item quantity="other">已選擇 %d 項</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">已選擇 %d 名成員</item>
+        <item quantity="other">已選擇 %d 名成員</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d 人</item>
+        <item quantity="other">%d 人</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d 分</item>
+        <item quantity="other">%d 分</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d 個新通知</item>
+        <item quantity="other">%d 個新通知</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d 項待辦</item>
+        <item quantity="other">%1$d 項待辦</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">%d 天內無日程</item>
+        <item quantity="other">%d 天內無日程</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d 部</item>
+        <item quantity="other">%d 部</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d 次</item>
+        <item quantity="other">%d 次</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s 週歲</item>
+        <item quantity="other">%s 週歲</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">僅展示 %d 天內的日程</item>
+        <item quantity="other">僅展示 %d 天內的日程</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d 日前</item>
+        <item quantity="other">%d 日前</item>
+    </plurals>
+    <plurals name="recognized_event_count">
+        <item quantity="one">識別到 %d 個日程</item>
+        <item quantity="other">識別到 %d 個日程</item>
+    </plurals>
+    <plurals name="recognized_todo_count">
+        <item quantity="one">識別到 %d 個待辦事項</item>
+        <item quantity="other">識別到 %d 個待辦事項</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">有 %d 個新通知</item>
+        <item quantity="other">有 %d 個新通知</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">日程將每日重複</item>
+        <item quantity="other">日程將每 %d 日重複</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">日程將每月重複</item>
+        <item quantity="other">日程將每 %d 個月重複</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">日程將每星期重複</item>
+        <item quantity="other">日程將每 %d 星期重複</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">日程將每年重複</item>
+        <item quantity="other">日程將每 %d 年重複</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">每日重複</item>
+        <item quantity="other">每 %d 日重複</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">日程將每日重複</item>
+        <item quantity="other">日程將每 %d 日重複一次</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">待辦事項將每 %s 日重複一次</item>
+        <item quantity="other">待辦事項將每 %s 日重複一次</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">每 %2$s 個月在 %1$s 重複</item>
+        <item quantity="other">每 %2$s 個月在 %1$s 重複</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">每 %2$s 週在 %1$s 重複</item>
+        <item quantity="other">每 %2$s 週在 %1$s 重複</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">每月重複</item>
+        <item quantity="other">每 %d 個月重複</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">日程將在每月 %1$s重複</item>
+        <item quantity="other">日程將每 %2$d 個月在%1$s重複</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">待辦事項將每 %2$s 個月在%1$s重複</item>
+        <item quantity="other">待辦事項將每 %2$s 個月在%1$s重複</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">每星期重複</item>
+        <item quantity="other">每 %d 星期重複</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">日程將在每%1$s重複</item>
+        <item quantity="other">日程將每 %2$d 周在%1$s重複</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">待辦事項將每 %2$s 週在 %1$s 重複</item>
+        <item quantity="other">待辦事項將每 %2$s 週在 %1$s 重複</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">每年重複</item>
+        <item quantity="other">每 %d 年重複</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">日程將每年重複</item>
+        <item quantity="other">日程將每 %d 年重複一次</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">待辦事項將於每 %s 年重複一次</item>
+        <item quantity="other">待辦事項將於每 %s 年重複一次</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">%1$s - %2$s 已有 %3$d 項日程安排</item>
+        <item quantity="other">%1$s - %2$s 已有 %3$d 項日程安排</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">%1$s %2$s - %3$s %4$s 已有 %5$d 項日程安排</item>
+        <item quantity="other">%1$s %2$s - %3$s %4$s 已有 %5$d 項日程安排</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">此時間段已有 %1$d 項日程安排</item>
+        <item quantity="other">此時間段已有 %1$d 項日程安排</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s %2$d 天後</item>
+        <item quantity="other">%1$s %2$d 天後</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s %2$d 天前</item>
+        <item quantity="other">%1$s %2$d 天前</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">過去一周完成了 %d 項待辦事項</item>
+        <item quantity="other">過去一周完成了 %d 項待辦事項</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">這是你完成的第 %d 項待辦事項</item>
+        <item quantity="other">這是你完成的第 %d 項待辦事項</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 天前</item>
+        <item quantity="other">%d 天前</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 小時前</item>
+        <item quantity="other">%d 小時前</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 分鐘前</item>
+        <item quantity="other">%d 分鐘前</item>
+    </plurals>
+    <plurals name="similar_agenda_num_tips">
+        <item quantity="one"></item>
+        <item quantity="other">%d 個相同日程</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d 個建議事項</item>
+        <item quantity="other">%1$d 個建議事項</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">今日 %1$d 則建議事項</item>
+        <item quantity="other">今日 %1$d 則建議事項</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d 個建議待辦事項</item>
+        <item quantity="other">%1$d 個建議待辦事項</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">今日 %1$d 則建議待辦事項</item>
+        <item quantity="other">今日 %1$d 則建議待辦事項</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">要刪除 %d 項日程？</item>
+        <item quantity="other">要刪除 %d 項日程？</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">已設定 %d 個提醒</item>
+        <item quantity="other">已設定 %d 個提醒</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s %2$d 週年</item>
+        <item quantity="other">%1$s %2$d 週年</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">距離%1$s %2$d 週年還有</item>
+        <item quantity="other">距離%1$s %2$d 週年還有</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">距離 %1$s %2$d 週年</item>
+        <item quantity="other">距離 %1$s %2$d 週年</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"距離 %1$s %2$d 週年
+還有"</item>
+        <item quantity="other">"距離 %1$s %2$d 週年
+還有"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">%1$s·生日·%2$d 日後</item>
+        <item quantity="other">%1$s·生日·%2$d 日後</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">距離%1$s %2$d 歲還有</item>
+        <item quantity="other">距離%1$s %2$d 歲還有</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">距離 %1$s %2$d 周歲</item>
+        <item quantity="other">距離 %1$s %2$d 周歲</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"距離 %1$s %2$d 周歲
+還有"</item>
+        <item quantity="other">"距離 %1$s %2$d 周歲
+還有"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s %2$d 歲</item>
+        <item quantity="other">%1$s %2$d 歲</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s 個待辦事項將從本裝置、雲端和其他同步裝置中徹底刪除</item>
+        <item quantity="other">%1$s 個待辦事項將從本裝置、雲端和其他同步裝置中徹底刪除</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">要刪除 %1$s 個待辦事項？</item>
+        <item quantity="other">要刪除 %1$s 個待辦事項？</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s 項</item>
+        <item quantity="other">%1$s 項</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">共 %1$s 個</item>
+        <item quantity="other">共 %1$s 個</item>
+    </plurals>
+    <plurals name="total_week">
+        <item quantity="one">共 %1$d 週</item>
+        <item quantity="other">共 %1$d 週</item>
+    </plurals>
+</resources>

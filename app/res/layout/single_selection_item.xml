@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:background="@drawable/calendar_common_list_item_bg" android:layout_width="match_parent" android:layout_height="@dimen/dp_52" android:paddingStart="@dimen/oplus_padding_start"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/sp_16" android:textColor="@color/coui_preference_title_color" android:ellipsize="marquee" android:gravity="center_vertical" android:id="@id/list_title" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" style="@style/ListItem_Title" />
+            <TextView android:textColor="@color/coui_preference_secondary_text_color" android:ellipsize="marquee" android:id="@id/bottom_summary" android:visibility="gone" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" style="@style/ListItem_Summary" />
+        </LinearLayout>
+        <RadioButton android:id="@id/single_selection_btn" android:paddingBottom="@dimen/dp_12" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="@dimen/dp_20" />
+    </LinearLayout>
+    <ImageView android:id="@id/item_divider" android:background="@drawable/coui_divider_horizontal_without_padding" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:contentDescription="@string/empty_des" />
+</LinearLayout>

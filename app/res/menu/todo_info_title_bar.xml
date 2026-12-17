@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_edit" android:id="@id/info_action_edit" android:visible="true" android:title="@string/edit_label" />
+    <item android:icon="@drawable/ic_delete" android:id="@id/info_action_delete" android:visible="true" android:title="@string/delete_label" />
+</menu>

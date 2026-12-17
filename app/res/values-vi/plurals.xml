@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">Sau %s ngày</item>
+        <item quantity="other">Sau %s ngày</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s ngày trước</item>
+        <item quantity="other">%s ngày trước</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">Kết thúc sau %d lần diễn ra</item>
+        <item quantity="other">Kết thúc sau %d lần diễn ra</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">Sau %s lần</item>
+        <item quantity="other">Sau %s lần</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Chỉ có thể chọn tối đa %1$s mục cùng lúc</item>
+        <item quantity="other">Chỉ có thể chọn tối đa %1$s mục cùng lúc</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">Đã chọn %1$s</item>
+        <item quantity="other">Đã chọn %1$s</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">Xóa %d tin nhắn</item>
+        <item quantity="other">Xóa %d tin nhắn</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">Đã chọn %s liên hệ</item>
+        <item quantity="other">Đã chọn %d liên hệ</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d tháng</item>
+        <item quantity="other">%1$s ‧ %2$d tháng</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d năm</item>
+        <item quantity="other">%1$s ‧ %2$d năm</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">Ngày kỷ niệm lần %s</item>
+        <item quantity="other">Ngày kỷ niệm lần thứ %s</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d tuổi</item>
+        <item quantity="other">%1$s ‧ %2$d tuổi</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ Sinh nhật %2$d</item>
+        <item quantity="other">%1$s ‧ Sinh nhật lần thứ %2$d</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ Ngày kỷ niệm lần %2$d</item>
+        <item quantity="other">%1$s ‧ Ngày kỷ niệm lần thứ %2$d</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">ngày trước</item>
+        <item quantity="other">ngày trước</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s ngày</item>
+        <item quantity="other">%s ngày</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Trang %1$d/%2$d</item>
+        <item quantity="other">Trang %1$d/%2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ Sau %2$d ngày</item>
+        <item quantity="other">%1$s ‧ Trong %2$d ngày</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">ngày</item>
+        <item quantity="other">ngày</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d ngày</item>
+        <item quantity="other">%d ngày</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d sự kiện sẽ bị xóa vĩnh viễn.</item>
+        <item quantity="other">%d sự kiện sẽ bị xóa vĩnh viễn.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">Xóa %1$s việc cần làm?</item>
+        <item quantity="other">Xóa %1$s việc cần làm?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s việc cần làm sẽ bị xóa vĩnh viễn.</item>
+        <item quantity="other">%1$s việc cần làm sẽ bị xóa vĩnh viễn.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">Sau %d lần</item>
+        <item quantity="other">Sau %d lần</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d lần</item>
+        <item quantity="other">%d lần</item>
+    </plurals>
+    <plurals name="events_widget_unit_events">
+        <item quantity="one"></item>
+        <item quantity="other">%s sự kiện</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">Đã mời %d người</item>
+        <item quantity="other">Đã mời %d người</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d giờ</item>
+        <item quantity="other">%d giờ</item>
+    </plurals>
+    <plurals name="image_size_not_supported_over_n_mb">
+        <item quantity="one">Không hỗ trợ hình ảnh trên %d MB</item>
+        <item quantity="other">Không hỗ trợ hình ảnh trên %d MB</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">Đã chọn %d</item>
+        <item quantity="other">Đã chọn %d</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">Đã chọn %d</item>
+        <item quantity="other">Đã chọn %d</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d người</item>
+        <item quantity="other">%d người</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d phút</item>
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d việc cần làm</item>
+        <item quantity="other">%1$d việc cần làm</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">Không có sự kiện trong %d ngày tới</item>
+        <item quantity="other">Không có sự kiện trong %d ngày tới</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d lần diễn ra</item>
+        <item quantity="other">%d lần diễn ra</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">Sinh nhật lần %s</item>
+        <item quantity="other">Sinh nhật lần thứ %s</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">Đang hiển thị sự kiện trong %d ngày tới</item>
+        <item quantity="other">Đang hiển thị sự kiện trong %d ngày tới</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d ngày trước lúc</item>
+        <item quantity="other">%d ngày trước lúc</item>
+    </plurals>
+    <plurals name="recognized_event_count">
+        <item quantity="one">Tìm thấy %d sự kiện</item>
+        <item quantity="other">Tìm thấy %d sự kiện</item>
+    </plurals>
+    <plurals name="recognized_todo_count">
+        <item quantity="one">Tìm thấy %d việc cần làm</item>
+        <item quantity="other">Tìm thấy %d việc cần làm</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Mỗi ngày</item>
+        <item quantity="other">Mỗi %d ngày</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Mỗi tháng</item>
+        <item quantity="other">Mỗi %d tháng</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Mỗi tuần</item>
+        <item quantity="other">Mỗi %d tuần</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Mỗi năm</item>
+        <item quantity="other">Mỗi %d năm</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Mỗi ngày</item>
+        <item quantity="other">Mỗi %d ngày</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Lặp lại hằng ngày</item>
+        <item quantity="other">Lặp lại %d ngày một lần</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">%s ngày một lần</item>
+        <item quantity="other">%s ngày một lần</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">Mỗi %2$s tháng vào %1$s</item>
+        <item quantity="other">Mỗi %2$s tháng vào %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">Mỗi %2$s tuần vào %1$s</item>
+        <item quantity="other">Mỗi %2$s tuần vào %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Mỗi tháng</item>
+        <item quantity="other">Mỗi %d tháng</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Lặp lại hằng tháng vào %1$s</item>
+        <item quantity="other">Lặp lại %2$d tháng một lần vào %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">Mỗi %2$s tháng vào %1$s</item>
+        <item quantity="other">Mỗi %2$s tháng vào %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Mỗi tuần</item>
+        <item quantity="other">Mỗi %d tuần</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Lặp lại vào %1$s hằng tuần</item>
+        <item quantity="other">Lặp lại %2$d tuần một lần vào %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">Mỗi %2$s tuần vào %1$s</item>
+        <item quantity="other">Mỗi %2$s tuần vào %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Mỗi năm</item>
+        <item quantity="other">Mỗi %d năm</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Lặp lại hằng năm</item>
+        <item quantity="other">Lặp lại %d năm một lần</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">Mỗi %s năm</item>
+        <item quantity="other">Mỗi %s năm</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">Bạn có %3$d sự kiện khác trong khoảng thời gian từ %1$s đến %2$s.</item>
+        <item quantity="other">Bạn có %3$d sự kiện khác trong khoảng thời gian từ %1$s đến %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">Bạn có %5$d sự kiện khác trong khoảng thời gian từ %2$s %1$s đến %4$s %3$s.</item>
+        <item quantity="other">Bạn có %5$d sự kiện khác trong khoảng thời gian từ %2$s %1$s đến %4$s %3$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">%1$d sự kiện khác trong giai đoạn này</item>
+        <item quantity="other">%1$d sự kiện khác trong giai đoạn này</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • Sau %2$d ngày</item>
+        <item quantity="other">%1$s • Sau %2$d ngày</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • %2$d ngày trước</item>
+        <item quantity="other">%1$s • %2$d ngày trước</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">Tuần này, bạn đã hoàn tất %d việc cần làm.</item>
+        <item quantity="other">Tuần này, bạn đã hoàn tất %d việc cần làm.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">Đến nay, bạn đã hoàn tất %d việc cần làm.</item>
+        <item quantity="other">Đến nay, bạn đã hoàn tất %d việc cần làm.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">Trước 1 ngày</item>
+        <item quantity="other">Trước %d ngày</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">Trước 1 giờ</item>
+        <item quantity="other">Trước %d giờ</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">Trước 1 phút</item>
+        <item quantity="other">Trước %d phút</item>
+    </plurals>
+    <plurals name="similar_agenda_num_tips">
+        <item quantity="one"></item>
+        <item quantity="other">%d sự kiện trùng lặp</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d sự kiện được đề xuất</item>
+        <item quantity="other">%1$d sự kiện được đề xuất</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d sự kiện được đề xuất hôm nay</item>
+        <item quantity="other">%1$d sự kiện được đề xuất hôm nay</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d việc cần làm đề xuất</item>
+        <item quantity="other">%1$d việc cần làm đề xuất</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d việc cần làm được đề xuất hôm nay</item>
+        <item quantity="other">%1$d việc cần làm được đề xuất hôm nay</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">Xóa %d sự kiện?</item>
+        <item quantity="other">Xóa %d sự kiện?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">%d lời nhắc đã được thiết lập.</item>
+        <item quantity="other">%d lời nhắc đã được thiết lập.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • Ngày kỷ niệm lần thứ %2$d</item>
+        <item quantity="other">%1$s • Ngày kỷ niệm lần thứ %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">Đến dịp kỷ niệm %1$s lần thứ %2$d</item>
+        <item quantity="other">Đến dịp kỷ niệm %1$s lần thứ %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • Lễ kỷ niệm %2$d năm</item>
+        <item quantity="other">%1$s • Lễ kỷ niệm %2$d năm</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • Lễ kỷ niệm %2$d năm
+ngày nữa"</item>
+        <item quantity="other">"%1$s • Lễ kỷ niệm %2$d năm
+ngày nữa"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">Sinh nhật của %1$s • Sau %2$d ngày</item>
+        <item quantity="other">Sinh nhật của %1$s • Sau %2$d ngày</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s bước sang tuổi %2$d</item>
+        <item quantity="other">%1$s bước sang tuổi %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s bước sang tuổi %2$d</item>
+        <item quantity="other">%1$s bước sang tuổi %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s bước sang tuổi %2$d
+ngày nữa"</item>
+        <item quantity="other">"%1$s bước sang tuổi %2$d
+ngày nữa"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s bước sang tuổi %2$d</item>
+        <item quantity="other">%1$s bước sang tuổi %2$d</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s việc cần làm sẽ bị xóa vĩnh viễn khỏi thiết bị này, đám mây và các thiết bị được đồng bộ hóa khác.</item>
+        <item quantity="other">%1$s việc cần làm sẽ bị xóa vĩnh viễn khỏi thiết bị này, đám mây và các thiết bị được đồng bộ hóa khác.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">Xóa %1$s việc cần làm?</item>
+        <item quantity="other">Xóa %1$s việc cần làm?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="total_week">
+        <item quantity="one">%1$d tuần</item>
+        <item quantity="other">%1$d tuần</item>
+    </plurals>
+</resources>

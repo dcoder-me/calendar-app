@@ -1,0 +1,14 @@
+.class public interface abstract Lch/k$c;
+.super Ljava/lang/Object;
+.source "Settings.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lch/k;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "c"
+.end annotation

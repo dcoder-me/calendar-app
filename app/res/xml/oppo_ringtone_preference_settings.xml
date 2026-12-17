@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.preference.Preference android:layout="@layout/color_layout_preference_header" android:selectable="false" android:key="ringtone_setting_first_item" />
+    <com.android.calendar.oppo.alertsettings.ringtoneselect.OppoRadioPreferencesGroup android:title="@string/ringtone_default" android:key="ringtone_default_category_key" />
+    <com.android.calendar.oppo.alertsettings.ringtoneselect.SettingsColorPreferenceCategory android:title="@string/ringtone_custom_title" android:key="ringtone_custom_category_key">
+        <com.coui.appcompat.preference.COUIJumpPreference android:key="from_filemanager" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:key="from_network" />
+    </com.android.calendar.oppo.alertsettings.ringtoneselect.SettingsColorPreferenceCategory>
+</androidx.preference.PreferenceScreen>

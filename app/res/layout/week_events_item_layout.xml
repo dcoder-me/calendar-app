@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/month_widget_item_bg" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="@dimen/sp_7" android:textStyle="bold" android:textColor="@color/calendar_color_5" android:gravity="center" android:id="@id/tv_month_widget_item_holiday" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_6" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" />
+        <TextView android:textSize="@dimen/dp_16" android:typeface="normal" android:textColor="@color/month_widget_week_day_color" android:gravity="center" android:id="@id/tv_month_widget_item_day_time" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_marginTop="@dimen/dp_6" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="@dimen/dp_10" android:typeface="sans" android:textColor="@color/calendar_day_lunar_text_color" android:ellipsize="end" android:gravity="center" android:id="@id/tv_month_widget_item_lunar_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/dp_12" android:singleLine="true" android:layout_below="@id/tv_month_widget_item_day_time" android:layout_centerHorizontal="true" android:fontFamily="sans-serif-regular" />
+    </RelativeLayout>
+</FrameLayout>

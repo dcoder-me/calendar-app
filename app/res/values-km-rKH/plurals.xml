@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="other">ក្នុងរយៈពេល %s ថ្ងៃ</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="other">%s ថ្ងៃមុន</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="other">បញ្ចប់បន្ទាប់ពីការកើតឡើង %d ដង</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="other">បន្ទាប់ពីការកើតឡើង %s</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="other">អាចជ្រើសរើសបានមិនលើសពី %1$s ធាតុនោះទេក្នុងពេលម្ដង</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="other">បានជ្រើសរើស %1$s</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="other">លុបសារ %d</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="other">បានជ្រើសរើសទំនាក់ទំនង %d</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="other">%1$s ‧ %2$d ខែ</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="other">%1$s ‧ %2$d ឆ្នាំ</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="other">គម្រប់ខួប %s ឆ្នាំ</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="other">%1$s ‧ %2$d ឆ្នាំ</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="other">%1$s ‧ ខួបកំណើត %2$d ឆ្នាំ</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="other">%1$s ‧ គម្រប់ខួប %2$d ឆ្នាំ</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="other">ថ្ងៃមុន</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="other">%s ថ្ងៃ</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="other">ទំព័រទី %1$d នៃ %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="other">%1$s ‧ ក្នុងរយៈពេល %2$d ថ្ងៃ</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="other">ថ្ងៃ</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="other">%d ថ្ងៃ</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="other">ព្រឹត្តិការណ៍ %d នឹងត្រូវបានលុបជាអចិន្ត្រៃយ៍។</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="other">លុបកិច្ចការ %1$s ឬ?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="other">កិច្ចការ %1$s នឹងត្រូវបានលុបជាអចិន្ត្រៃយ៍។</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="other">បន្ទាប់ពីការកើតឡើង %d</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="other">រយៈពេល %d ដង</item>
+    </plurals>
+    <plurals name="events_widget_unit_events">
+        <item quantity="other">ព្រឹត្តិការណ៍ %s</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="other">បានអញ្ជើញ %d</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="other">%d ម៉ោង</item>
+    </plurals>
+    <plurals name="image_size_not_supported_over_n_mb">
+        <item quantity="other">មិនគាំទ្ររូបភាពដែលមានទំហំលើសពី %d MB ទេ</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="other">បានជ្រើស%d</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="other">បានជ្រើស%d</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="other">មនុស្ស %d នាក់</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="other">%d នាទី</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="other">កិច្ចការ %1$d</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="other">គ្មានព្រឹត្តិការណ៍ក្នុងរយៈពេល %d ថ្ងៃទេ</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="other">ការកើតឡើងវិញ %d</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="other">ខួបកំណើត %s ឆ្នាំ</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="other">កំពុងបង្ហាញ %d ថ្ងៃ</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="other">%d ថ្ងៃមុននៅ</item>
+    </plurals>
+    <plurals name="recognized_event_count">
+        <item quantity="other">បានរកឃើញព្រឹត្តិការណ៍ចំនួន %d</item>
+    </plurals>
+    <plurals name="recognized_todo_count">
+        <item quantity="other">បានរកឃើញកិច្ចការចំនួន %d</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="other">ការជូនដំណឹងថ្មីៗ %d</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="other">រៀងរាល់ %d ថ្ងៃ</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="other">រៀងរាល់ %d ខែ</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="other">រៀងរាល់ %d សប្ដាហ៍</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="other">រៀងរាល់ %d ឆ្នាំ</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="other">រៀងរាល់ %d ថ្ងៃ</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="other">បង្ហាញឡើងវិញរៀងរាល់ %d ថ្ងៃម្ដង</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="other">រៀងរាល់ %s ថ្ងៃ</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="other">រៀងរាល់ %2$s ខែម្ដងនៅ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="other">រៀងរាល់ %2$s សប្ដាហ៍ម្ដងនៅ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="other">រៀងរាល់ %d ខែ</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="other">បង្ហាញឡើងវិញរៀងរាល់ %2$d ខែម្ដងនៅ%1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="other">រៀងរាល់ %2$s ខែម្ដងនៅ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="other">រៀងរាល់ %d សប្ដាហ៍</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="other">បង្ហាញឡើងវិញរៀងរាល់ %2$d សប្ដាហ៍ម្ដងនៅថ្ងៃ%1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="other">រៀងរាល់ %2$s សប្ដាហ៍ម្ដងនៅ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="other">រៀងរាល់ %d ឆ្នាំ</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="other">បង្ហាញឡើងវិញរៀងរាល់ %d ឆ្នាំម្ដង</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="other">រៀងរាល់ %s ឆ្នាំម្ដង</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="other">អ្នកមានព្រឹត្តិការណ៍ %3$d ផ្សេងទៀតចន្លោះ %1$s និង %2$s។</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="other">អ្នកមានព្រឹត្តិការណ៍ %5$d ផ្សេងទៀតចន្លោះ %1$s %2$s និង %3$s %4$s។</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="other">ព្រឹត្តិការណ៍ %1$d ផ្សេងទៀត អំឡុងពេលនេះ</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="other">%1$s • ក្នុងរយៈពេល %2$d ថ្ងៃ</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="other">%1$s • %2$d ថ្ងៃមុន</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="other">អ្នកបានបញ្ចប់កិច្ចការ %d កាលពីសប្ដាហ៍មុន។</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="other">អ្នកបានបញ្ចប់កិច្ចការ %d រហូតដល់ពេលនេះ។</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="other">មុន %d ថ្ងៃ</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="other">មុន %d ម៉ោង</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="other">មុន %d នាទី</item>
+    </plurals>
+    <plurals name="similar_agenda_num_tips">
+        <item quantity="other">ព្រឹត្តិការណ៍ស្ទួន %d</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="other">ព្រឹត្តិការណ៍ដែលបានណែនាំ %1$d</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="other">បានណែនាំព្រឹត្តិការណ៍ %1$d នៅថ្ងៃនេះ</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="other">បានណែនាំ %1$d កិច្ចការត្រូវធ្វើ</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="other">កិច្ចការដែលបានណែនាំ %1$d នៅថ្ងៃនេះ</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="other">លុបព្រឹត្តិការណ៍ %d ឬ?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="other">កម្មវិធីរំលឹក %d ត្រូវបានរៀបចំឡើង។</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="other">%1$s • ខួបគម្រប់ %2$d ឆ្នាំ</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="other">រហូតដល់គម្រប់ខួប %2$d ឆ្នាំនៃ %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="other">ខួបគម្រប់ %1$s • %2$d ឆ្នាំ</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="other">"ខួបគម្រប់ %1$s • %2$d ឆ្នាំ
+ប៉ុន្មានថ្ងៃពីពេលនេះ"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="other">ថ្ងៃកំណើតរបស់ %1$s • ក្នុងរយៈពេល %2$d ថ្ងៃ</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="other">%1$s ទើបមានអាយុ %2$d ឆ្នាំ</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="other">%1$s ទើបមានអាយុ %2$d ឆ្នាំ</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="other">"%1$s ទើបមានអាយុ %2$d ឆ្នាំ
+ប៉ុន្មានថ្ងៃពីពេលនេះ"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="other">%1$s ទើបមានអាយុ %2$d ឆ្នាំ</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="other">កិច្ចការ %1$s នឹងត្រូវបានលុបជាអចិន្ត្រៃយ៍ចេញពីឧបករណ៍នេះ ក្លោដ និងឧបករណ៍ដែលបានធ្វើសមកាលកម្មផ្សេងទៀត។</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="other">លុបកិច្ចការ %1$s ឬ?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="total_week">
+        <item quantity="other">%1$d សប្តាហ៍</item>
+    </plurals>
+</resources>

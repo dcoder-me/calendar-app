@@ -1,0 +1,757 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="zero">بعد %s يوم</item>
+        <item quantity="one">بعد يوم واحد</item>
+        <item quantity="two">بعد يومين</item>
+        <item quantity="few">بعد %s أيام</item>
+        <item quantity="many">بعد %s يومًا</item>
+        <item quantity="other">بعد %s يوم</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="zero">منذ %s يوم</item>
+        <item quantity="one">منذ يوم واحد</item>
+        <item quantity="two">منذ يومين</item>
+        <item quantity="few">منذ %s أيام</item>
+        <item quantity="many">منذ %s يومًا</item>
+        <item quantity="other">منذ %s يوم</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="zero">إنهاء بعد %d مرة</item>
+        <item quantity="one">إنهاء بعد مرة واحدة</item>
+        <item quantity="two">إنهاء بعد مرتين</item>
+        <item quantity="few">إنهاء بعد %d مرات</item>
+        <item quantity="many">إنهاء بعد %d مرة</item>
+        <item quantity="other">إنهاء بعد %d مرة</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="zero">بعد %s من مرات الحدوث</item>
+        <item quantity="one">بعد %s من المرات</item>
+        <item quantity="two">بعد %s من مرات الحدوث</item>
+        <item quantity="few">بعد %s من مرات الحدوث</item>
+        <item quantity="many">بعد %s من مرات الحدوث</item>
+        <item quantity="other">بعد %s من مرات الحدوث</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="zero">لا يمكن تحديد أكثر من %1$s من العناصر في المرة الواحدة</item>
+        <item quantity="one">لا يمكن تحديد أكثر من %1$s عنصر في المرة الواحدة</item>
+        <item quantity="two">لا يمكن تحديد أكثر من %1$s من العناصر في المرة الواحدة</item>
+        <item quantity="few">لا يمكن تحديد أكثر من %1$s من العناصر في المرة الواحدة</item>
+        <item quantity="many">لا يمكن تحديد أكثر من %1$s من العناصر في المرة الواحدة</item>
+        <item quantity="other">لا يمكن تحديد أكثر من %1$s من العناصر في المرة الواحدة</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="zero">تم تحديد %1$s</item>
+        <item quantity="one">تم تحديد %1$s</item>
+        <item quantity="two">تم تحديد %1$s</item>
+        <item quantity="few">تم تحديد %1$s</item>
+        <item quantity="many">تم تحديد %1$s</item>
+        <item quantity="other">تم تحديد %1$s</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="zero">حذف %d رسالة</item>
+        <item quantity="one">حذف رسالة واحدة</item>
+        <item quantity="two">حذف رسالتين</item>
+        <item quantity="few">حذف %d رسائل</item>
+        <item quantity="many">حذف %d رسالة</item>
+        <item quantity="other">حذف %d من الرسائل</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="zero">تم تحديد %d جهة اتصال</item>
+        <item quantity="one">تم تحديد جهة اتصال واحدة</item>
+        <item quantity="two">تم تحديد جهتي اتصال</item>
+        <item quantity="few">تم تحديد %d جهات اتصال</item>
+        <item quantity="many">تم تحديد %d جهة اتصال</item>
+        <item quantity="other">تم تحديد %d من جهات الاتصال</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="zero">%1$s ‧ %2$d شهر</item>
+        <item quantity="one">%1$s ‧ شهر واحد</item>
+        <item quantity="two">%1$s ‧ شهران</item>
+        <item quantity="few">%1$s ‧ %2$d أشهر</item>
+        <item quantity="many">%1$s ‧ %2$d شهرًا</item>
+        <item quantity="other">%1$s ‧ %2$d من الشهور</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="zero">%1$s ‧ %2$d</item>
+        <item quantity="one">%1$s ‧ %2$d من السنوات</item>
+        <item quantity="two">%1$s ‧ سنتان</item>
+        <item quantity="few">%1$s ‧ %2$d سنوات</item>
+        <item quantity="many">%1$s ‧ %2$d سنة</item>
+        <item quantity="other">%1$s ‧ %2$d من السنوات</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="zero">الذكرى السنوية %s</item>
+        <item quantity="one">الذكرى السنوية %s</item>
+        <item quantity="two">الذكرى السنوية %s</item>
+        <item quantity="few">الذكرى السنوية %s</item>
+        <item quantity="many">الذكرى السنوية %s</item>
+        <item quantity="other">الذكرى السنوية %s</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="zero">%1$s ‧ %2$d سنة</item>
+        <item quantity="one">%1$s ‧ %2$d من السنوات</item>
+        <item quantity="two">%1$s ‧ سنتان</item>
+        <item quantity="few">%1$s ‧ %2$d سنوات</item>
+        <item quantity="many">%1$s ‧ %2$d سنة</item>
+        <item quantity="other">%1$s ‧ %2$d من السنوات</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="zero">عيد الميلاد ‪‎ ‧ %1$s%2$d‬</item>
+        <item quantity="one">عيد الميلاد ‪‎%1$s%2$ds ‧ ‬</item>
+        <item quantity="two">عيد الميلاد ‪‎ ‧ %1$s%2$d‬</item>
+        <item quantity="few">عيد الميلاد‪‎%1$s%2$d ‧ ‬</item>
+        <item quantity="many">عيد الميلاد ‪‎%1$s%2$ds ‧ ‬</item>
+        <item quantity="other">عيد الميلاد %1$s ‧ %2$d</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="zero">الذكرى السنوية ‪‎ ‧ %1$s%2$d‬</item>
+        <item quantity="one">الذكرى السنوية ‪‎ ‧ %1$s%2$d‬</item>
+        <item quantity="two">الذكرى السنوية ‪‎ ‧ %1$s%2$d‬</item>
+        <item quantity="few">الذكرى السنوية ‪‎ ‧ %1$s%2$d‬</item>
+        <item quantity="many">الذكرى السنوية ‪‎ ‧ %1$s%2$d‬</item>
+        <item quantity="other">الذكرى السنوية %1$s ‧ %2$d</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="zero">منذ يوم</item>
+        <item quantity="one">منذ يوم واحد</item>
+        <item quantity="two">منذ يومين</item>
+        <item quantity="few">منذ أيام</item>
+        <item quantity="many">منذ يومًا</item>
+        <item quantity="other">أيام مضت</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="zero">%sيوم</item>
+        <item quantity="one">يوم واحد</item>
+        <item quantity="two">يومان</item>
+        <item quantity="few">%sأيام</item>
+        <item quantity="many">%sيومًا</item>
+        <item quantity="other">%s يوم</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="zero">صفحة %1$d من %2$d</item>
+        <item quantity="one">صفحة %1$d من %2$d</item>
+        <item quantity="two">صفحة %1$d من %2$d</item>
+        <item quantity="few">صفحة %1$d من %2$d</item>
+        <item quantity="many">صفحة %1$d من %2$d</item>
+        <item quantity="other">صفحة %1$d من %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="zero">%1$s ‧ بعد %2$d يوم</item>
+        <item quantity="one">%1$s ‧ بعد يوم واحد</item>
+        <item quantity="two">%1$s ‧ بعد يومين</item>
+        <item quantity="few">%1$s ‧ بعد %2$d أيام</item>
+        <item quantity="many">%1$s ‧ بعد %2$d يومًا</item>
+        <item quantity="other">%1$s ‧ في %2$d من الأيام</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="zero">يوم</item>
+        <item quantity="one">يوم</item>
+        <item quantity="two">يومان</item>
+        <item quantity="few">أيام</item>
+        <item quantity="many">يومًا</item>
+        <item quantity="other">يوم</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="zero">%d من الأيام</item>
+        <item quantity="one">%d يوم</item>
+        <item quantity="two">%d من الأيام</item>
+        <item quantity="few">%d من الأيام</item>
+        <item quantity="many">%d من الأيام</item>
+        <item quantity="other">%d من الأيام</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="zero">سيتم حذف %d حدث نهائيًا.</item>
+        <item quantity="one">سيتم حذف حدث واحد نهائيًا.</item>
+        <item quantity="two">سيتم حذف حدثين نهائيًا.</item>
+        <item quantity="few">سيتم حذف %d أحداث نهائيًا.</item>
+        <item quantity="many">سيتم حذف %d حدثًا نهائيًا.</item>
+        <item quantity="other">سيتم حذف %d حدث نهائيًا.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="zero">هل تريد حذف %1$s من المهمات؟</item>
+        <item quantity="one">هل تريد حذف %1$s مهمة؟</item>
+        <item quantity="two">هل تريد حذف %1$s من المهمات؟</item>
+        <item quantity="few">هل تريد حذف %1$s من المهمات؟</item>
+        <item quantity="many">هل تريد حذف %1$s من المهمات؟</item>
+        <item quantity="other">هل تريد حذف %1$s من المهمات؟</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="zero">%1$s مهام سيتم حذفها بشكل دائم.</item>
+        <item quantity="one">%1$s مهمة سيتم حذفها بشكل دائم.</item>
+        <item quantity="two">%1$s مهام سيتم حذفها بشكل دائم.</item>
+        <item quantity="few">%1$s مهام سيتم حذفها بشكل دائم.</item>
+        <item quantity="many">%1$s مهام سيتم حذفها بشكل دائم.</item>
+        <item quantity="other">%1$s من المهام سيتم حذفها بشكل دائم.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="zero">بعد %d مرة من الحدوث</item>
+        <item quantity="one">بعد مرة واحدة من الحدوث</item>
+        <item quantity="two">بعد مرتين من الحدوث</item>
+        <item quantity="few">بعد %d مرات من الحدوث</item>
+        <item quantity="many">بعد %d مرة من الحدوث</item>
+        <item quantity="other">بعد %d مرة من الحدوث</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="zero">%d مرة</item>
+        <item quantity="one">مرة واحدة</item>
+        <item quantity="two">مرتان</item>
+        <item quantity="few">%d مرات</item>
+        <item quantity="many">%d مرة</item>
+        <item quantity="other">%d مرة</item>
+    </plurals>
+    <plurals name="events_widget_unit_events">
+        <item quantity="zero">%s حدث</item>
+        <item quantity="one">%s حدث</item>
+        <item quantity="two">حدثان</item>
+        <item quantity="few">%s أحداث</item>
+        <item quantity="many">%s حدثًا</item>
+        <item quantity="other">%s من الأحداث</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="zero">تمت دعوة %d</item>
+        <item quantity="one">%d من المدعوين</item>
+        <item quantity="two">تمت دعوة %d</item>
+        <item quantity="few">تمت دعوة %d</item>
+        <item quantity="many">تمت دعوة %d</item>
+        <item quantity="other">%d من المدعوين</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="zero">%d من الساعات</item>
+        <item quantity="one">%d ساعة</item>
+        <item quantity="two">%d من الساعات</item>
+        <item quantity="few">%d من الساعات</item>
+        <item quantity="many">%d من الساعات</item>
+        <item quantity="other">%d من الساعات</item>
+    </plurals>
+    <plurals name="image_size_not_supported_over_n_mb">
+        <item quantity="zero">الصور التي يزيد حجمها على %d ميجابايت غير مدعومة</item>
+        <item quantity="one">الصور التي يزيد حجمها على %d ميجابايت غير مدعومة</item>
+        <item quantity="two">الصور التي يزيد حجمها على %d ميجابايت غير مدعومة</item>
+        <item quantity="few">الصور التي يزيد حجمها على %d ميجابايت غير مدعومة</item>
+        <item quantity="many">الصور التي يزيد حجمها على %d ميجابايت غير مدعومة</item>
+        <item quantity="other">الصور التي يزيد حجمها على %d ميجابايت غير مدعومة</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="zero">تم تحديد %d</item>
+        <item quantity="one">تم تحديد %d</item>
+        <item quantity="two">تم تحديد %d</item>
+        <item quantity="few">تم تحديد %d</item>
+        <item quantity="many">تم تحديد %d</item>
+        <item quantity="other">تم تحديد %d</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">تم تحديد %d</item>
+        <item quantity="two">تم تحديد %d</item>
+        <item quantity="few">تم تحديد %d</item>
+        <item quantity="other">تم تحديد %d</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="zero">%d شخص</item>
+        <item quantity="one">%d من الأشخاص</item>
+        <item quantity="two">شخصان</item>
+        <item quantity="few">%d أشخاص</item>
+        <item quantity="many">%d شخصًا</item>
+        <item quantity="other">%d من الأشخاص</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="zero">%d من الدقائق</item>
+        <item quantity="one">%d دقيقة</item>
+        <item quantity="two">%d من الدقائق</item>
+        <item quantity="few">%d من الدقائق</item>
+        <item quantity="many">%d من الدقائق</item>
+        <item quantity="other">%d من الدقائق</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="zero">%d إشعار جديد</item>
+        <item quantity="one">إشعار جديد واحد (%d)</item>
+        <item quantity="two">إشعاران جديدان (%d)</item>
+        <item quantity="few">%d إشعارات جديدة</item>
+        <item quantity="many">%d إشعارًا جديدًا</item>
+        <item quantity="other">%d إشعار جديد</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="zero">%1$d مهام</item>
+        <item quantity="one">%1$d مهمة</item>
+        <item quantity="two">%1$d مهام</item>
+        <item quantity="few">%1$d مهام</item>
+        <item quantity="many">%1$d مهام</item>
+        <item quantity="other">%1$d قائمة مهام</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="zero">لا توجد أحداث في غضون %d يوم</item>
+        <item quantity="one">لا توجد أحداث في غضون يوم واحد</item>
+        <item quantity="two">لا توجد أحداث في غضون يومين</item>
+        <item quantity="few">لا توجد أحداث في غضون %d أيام</item>
+        <item quantity="many">لا توجد أحداث في غضون %d يومًا</item>
+        <item quantity="other">لا توجد أحداث في غضون %d يوم</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="zero">%d</item>
+        <item quantity="one">%d</item>
+        <item quantity="two">%d</item>
+        <item quantity="few">%d</item>
+        <item quantity="many">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="zero">%d مرة حدوث</item>
+        <item quantity="one">%d من مرات الحدوث</item>
+        <item quantity="two">مرتا حدوث</item>
+        <item quantity="few">%d مرات حدوث</item>
+        <item quantity="many">%d مرة حدوث</item>
+        <item quantity="other">%d من مرات الحدوث</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="zero">عيد الميلاد %s</item>
+        <item quantity="one">عيد الميلاد %s</item>
+        <item quantity="two">عيد الميلاد %s</item>
+        <item quantity="few">عيد الميلاد %s</item>
+        <item quantity="many">عيد الميلاد %s</item>
+        <item quantity="other">عيد الميلاد %s</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="zero">جارٍ إظهار %d يوم</item>
+        <item quantity="one">جارٍ إظهار يوم واحد</item>
+        <item quantity="two">جارٍ إظهار يومين</item>
+        <item quantity="few">جارٍ إظهار %d أيام</item>
+        <item quantity="many">جارٍ إظهار %d يومًا</item>
+        <item quantity="other">جارٍ إظهار %d يوم</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="zero">قبل %d يوم عند الساعة</item>
+        <item quantity="one">قبل %d يوم عند الساعة</item>
+        <item quantity="two">قبل %d يوم عند الساعة</item>
+        <item quantity="few">قبل %d يوم عند الساعة</item>
+        <item quantity="many">قبل %d يوم عند الساعة</item>
+        <item quantity="other">قبل %d يوم عند الساعة</item>
+    </plurals>
+    <plurals name="recognized_event_count">
+        <item quantity="zero">تم العثور على %d حدث</item>
+        <item quantity="one">تم العثور على %d حدث</item>
+        <item quantity="two">تم العثور على %d حدثين</item>
+        <item quantity="few">تم العثور على %d أحداث</item>
+        <item quantity="many">تم العثور على %d حدثًا</item>
+        <item quantity="other">تم العثور على %d حدثين</item>
+    </plurals>
+    <plurals name="recognized_todo_count">
+        <item quantity="zero">تم العثور على %d مهمة</item>
+        <item quantity="one">تم العثور على %d مهمة</item>
+        <item quantity="two">تم العثور على %d مهمتين</item>
+        <item quantity="few">تم العثور على %d مهمات</item>
+        <item quantity="many">تم العثور على %d مهمةً</item>
+        <item quantity="other">تم العثور على %d مهمتين</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="zero">%d من الإشعارات الجديدة</item>
+        <item quantity="one">إشعار جديد %d</item>
+        <item quantity="two">%d من الإشعارات الجديدة</item>
+        <item quantity="few">%d من الإشعارات الجديدة</item>
+        <item quantity="many">%d من الإشعارات الجديدة</item>
+        <item quantity="other">%d من الإشعارات الجديدة</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="zero">كل %d يوم</item>
+        <item quantity="one">كل يوم</item>
+        <item quantity="two">كل يومين</item>
+        <item quantity="few">كل %d أيام</item>
+        <item quantity="many">كل %d يومًا</item>
+        <item quantity="other">كل %d من الأيام</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="zero">كل %d شهر</item>
+        <item quantity="one">كل شهر</item>
+        <item quantity="two">كل شهرين</item>
+        <item quantity="few">كل %d أشهر</item>
+        <item quantity="many">كل %d شهرًا</item>
+        <item quantity="other">كل %d من الأشهر</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="zero">كل %d أسبوع</item>
+        <item quantity="one">كل أسبوع</item>
+        <item quantity="two">كل أسبوعين</item>
+        <item quantity="few">كل %d أسابيع</item>
+        <item quantity="many">كل %d أسبوعًا</item>
+        <item quantity="other">كل %d من الأسابيع</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="zero">كل %d عام</item>
+        <item quantity="one">كل عام</item>
+        <item quantity="two">كل عامين</item>
+        <item quantity="few">كل %d أعوام</item>
+        <item quantity="many">كل %d عامًا</item>
+        <item quantity="other">كل %d من الأعوام</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="zero">كل %d يوم</item>
+        <item quantity="one">كل يوم</item>
+        <item quantity="two">كل يومين</item>
+        <item quantity="few">كل %d أيام</item>
+        <item quantity="many">كل %d يومًا</item>
+        <item quantity="other">كل %d من الأيام</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="zero">تكرار كل %d يوم</item>
+        <item quantity="one">تكرار كل يوم</item>
+        <item quantity="two">تكرار كل يومين</item>
+        <item quantity="few">تكرار كل %d أيام</item>
+        <item quantity="many">تكرار كل %d يومًا</item>
+        <item quantity="other">تكرار كل %d يوم</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="zero">كل %s أيام</item>
+        <item quantity="one">كل %s يوم</item>
+        <item quantity="two">كل %s أيام</item>
+        <item quantity="few">كل %s أيام</item>
+        <item quantity="many">كل %s أيام</item>
+        <item quantity="other">كل %s أيام</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="zero">كل %2$s أشهر في %1$s</item>
+        <item quantity="one">كل %2$s شهر في %1$s</item>
+        <item quantity="two">كل %2$s أشهر في %1$s</item>
+        <item quantity="few">كل %2$s أشهر في %1$s</item>
+        <item quantity="many">كل %2$s أشهر في %1$s</item>
+        <item quantity="other">كل %2$s أشهر في %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="zero">كل %2$s أسابيع في %1$s</item>
+        <item quantity="one">كل %2$s أسبوع في %1$s</item>
+        <item quantity="two">كل %2$s أسابيع في %1$s</item>
+        <item quantity="few">كل %2$s أسابيع في %1$s</item>
+        <item quantity="many">كل %2$s أسابيع في %1$s</item>
+        <item quantity="other">كل %2$s أسابيع في %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="zero">كل %d شهر</item>
+        <item quantity="one">كل شهر</item>
+        <item quantity="two">كل شهرين</item>
+        <item quantity="few">كل %d أشهر</item>
+        <item quantity="many">كل %d شهرًا</item>
+        <item quantity="other">كل %d من الأشهر</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="zero">تكرار كل %2$d شهر في %1$s</item>
+        <item quantity="one">تكرار كل شهر في %1$s</item>
+        <item quantity="two">تكرار كل شهرين في %1$s</item>
+        <item quantity="few">تكرار كل %2$d أشهر في %1$s</item>
+        <item quantity="many">تكرار كل %2$d شهرًا في %1$s</item>
+        <item quantity="other">تكرار كل %2$d شهر في %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="zero">كل %2$s أشهر في %1$s</item>
+        <item quantity="one">كل %2$s شهر في %1$s</item>
+        <item quantity="two">كل %2$s أشهر في %1$s</item>
+        <item quantity="few">كل %2$s أشهر في %1$s</item>
+        <item quantity="many">كل %2$s أشهر في %1$s</item>
+        <item quantity="other">كل %2$s أشهر في %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="zero">كل %d أسبوع</item>
+        <item quantity="one">كل أسبوع</item>
+        <item quantity="two">كل أسبوعين</item>
+        <item quantity="few">كل %d أسابيع</item>
+        <item quantity="many">كل %d أسبوعًا</item>
+        <item quantity="other">كل %d من الأسابيع</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="zero">تكرار كل %2$d أسبوع في %1$s</item>
+        <item quantity="one">تكرار كل %1$s</item>
+        <item quantity="two">تكرار كل أسبوعين في %1$s</item>
+        <item quantity="few">تكرار كل %2$d أسابيع في %1$s</item>
+        <item quantity="many">تكرار كل %2$d أسبوعًا في %1$s</item>
+        <item quantity="other">تكرار كل %2$d أسبوع في %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="zero">كل %2$s أسابيع في %1$s</item>
+        <item quantity="one">كل %2$s أسبوع في %1$s</item>
+        <item quantity="two">كل %2$s أسابيع في %1$s</item>
+        <item quantity="few">كل %2$s أسابيع في %1$s</item>
+        <item quantity="many">كل %2$s أسابيع في %1$s</item>
+        <item quantity="other">كل %2$s أسابيع في %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="zero">كل %d عام</item>
+        <item quantity="one">كل عام</item>
+        <item quantity="two">كل عامين</item>
+        <item quantity="few">كل %d أعوام</item>
+        <item quantity="many">كل %d عامًا</item>
+        <item quantity="other">كل %d من الأعوام</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="zero">تكرار كل %d عام</item>
+        <item quantity="one">تكرار كل عام</item>
+        <item quantity="two">تكرار كل عامين</item>
+        <item quantity="few">تكرار كل %d أعوام</item>
+        <item quantity="many">تكرار كل %d عامًا</item>
+        <item quantity="other">تكرار كل %d عام</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="zero">كل %s سنوات</item>
+        <item quantity="one">كل %s سنة</item>
+        <item quantity="two">كل %s سنوات</item>
+        <item quantity="few">كل %s سنوات</item>
+        <item quantity="many">كل %s سنوات</item>
+        <item quantity="other">كل %s سنوات</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="zero">لديك %3$d حدث آخر بين %1$s و%2$s.</item>
+        <item quantity="one">لديك حدث واحد آخر بين %1$s و%2$s.</item>
+        <item quantity="two">لديك حدثان آخران بين %1$s و%2$s.</item>
+        <item quantity="few">لديك %3$d أحداث أخرى بين %1$s و%2$s.</item>
+        <item quantity="many">لديك %3$d حدثًا آخر بين %1$s و%2$s.</item>
+        <item quantity="other">لديك %3$d حدث آخر بين %1$s و%2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="zero">لديك %5$d حدث آخر بين %1$s %2$s و%3$s %4$s.</item>
+        <item quantity="one">لديك حدث واحد آخر بين %1$s %2$s و%3$s %4$s.</item>
+        <item quantity="two">لديك حدثان آخران بين %1$s %2$s و%3$s %4$s.</item>
+        <item quantity="few">لديك %5$d أحداث أخرى بين %1$s %2$s و%3$s %4$s.</item>
+        <item quantity="many">لديك %5$d حدثًا آخر بين %1$s %2$s و%3$s %4$s.</item>
+        <item quantity="other">لديك %5$d حدث آخر بين %1$s %2$s و%3$s %4$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="zero">%1$d حدث آخر خلال هذه الفترة</item>
+        <item quantity="one">حدث واحد آخر خلال هذه الفترة</item>
+        <item quantity="two">حدثان آخران خلال هذه الفترة</item>
+        <item quantity="few">%1$d أحداث أخرى خلال هذه الفترة</item>
+        <item quantity="many">%1$d حدثًا آخر خلال هذه الفترة</item>
+        <item quantity="other">%1$d حدث آخر خلال هذه الفترة</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="zero">%1$s • بعد %2$d يوم</item>
+        <item quantity="one">%1$s • بعد يوم واحد</item>
+        <item quantity="two">%1$s • بعد يومين</item>
+        <item quantity="few">%1$s • بعد %2$d أيام</item>
+        <item quantity="many">%1$s • بعد %2$d يومًا</item>
+        <item quantity="other">%1$s • بعد %2$d يوم</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="zero">%1$s • منذ %2$d يوم</item>
+        <item quantity="one">%1$s • منذ يوم واحد</item>
+        <item quantity="two">%1$s • منذ يومين</item>
+        <item quantity="few">%1$s • منذ %2$d أيام</item>
+        <item quantity="many">%1$s • منذ %2$d يومًا</item>
+        <item quantity="other">%1$s • منذ %2$d يوم</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="zero">لقد أكملت %d مهمة الأسبوع الماضي.</item>
+        <item quantity="one">لقد أكملت مهمة واحدة الأسبوع الماضي.</item>
+        <item quantity="two">لقد أكملت مهمتين الأسبوع الماضي.</item>
+        <item quantity="few">لقد أكملت %d مهام الأسبوع الماضي.</item>
+        <item quantity="many">لقد أكملت %d مهمة الأسبوع الماضي.</item>
+        <item quantity="other">لقد أكملت %d مهمة الأسبوع الماضي.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="zero">لقد أكملت %d مهمة حتى الآن.</item>
+        <item quantity="one">لقد أكملت مهمة واحدة حتى الآن.</item>
+        <item quantity="two">لقد أكملت مهمتين حتى الآن.</item>
+        <item quantity="few">لقد أكملت %d مهام حتى الآن.</item>
+        <item quantity="many">لقد أكملت %d مهمة حتى الآن.</item>
+        <item quantity="other">لقد أكملت %d مهمة حتى الآن.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="zero">قبل %d يوم</item>
+        <item quantity="one">قبل يوم</item>
+        <item quantity="two">قبل يومين</item>
+        <item quantity="few">قبل %d أيام</item>
+        <item quantity="many">قبل %d يومًا</item>
+        <item quantity="other">قبل %d من الأيام</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="zero">قبل %d ساعة</item>
+        <item quantity="one">قبل ساعة</item>
+        <item quantity="two">قبل ساعتين</item>
+        <item quantity="few">قبل %d ساعات</item>
+        <item quantity="many">قبل %d ساعة</item>
+        <item quantity="other">قبل %d من الساعات</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="zero">قبل %d دقيقة</item>
+        <item quantity="one">قبل دقيقة واحدة</item>
+        <item quantity="two">قبل دقيقتين</item>
+        <item quantity="few">قبل %d دقائق</item>
+        <item quantity="many">قبل %d دقيقة</item>
+        <item quantity="other">قبل %d من الدقائق</item>
+    </plurals>
+    <plurals name="similar_agenda_num_tips">
+        <item quantity="zero">%d حدث مكرر</item>
+        <item quantity="one">%d من الأحداث المكررة</item>
+        <item quantity="two">حدثان مكرران</item>
+        <item quantity="few">%d أحداث مكررة</item>
+        <item quantity="many">%d حدثًا مكررًا</item>
+        <item quantity="other">%d من الأحداث المكررة</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="zero">%1$d من الأحداث المقترحة</item>
+        <item quantity="one">%1$d من الأحداث المقترحة</item>
+        <item quantity="two">%1$d من الأحداث المقترحة</item>
+        <item quantity="few">%1$d من الأحداث المقترحة</item>
+        <item quantity="many">%1$d من الأحداث المقترحة</item>
+        <item quantity="other">%1$d من الأحداث المقترحة</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="zero">%1$d الأحداث المقترحة اليوم</item>
+        <item quantity="one">%1$d الحدث المقترح اليوم</item>
+        <item quantity="two">%1$d الأحداث المقترحة اليوم</item>
+        <item quantity="few">%1$d الأحداث المقترحة اليوم</item>
+        <item quantity="many">%1$d الأحداث المقترحة اليوم</item>
+        <item quantity="other">%1$d الأحداث المقترحة اليوم</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="zero">%1$d من المهام المقترحة</item>
+        <item quantity="one">%1$d مهمة مقترحة</item>
+        <item quantity="two">%1$d من المهام المقترحة</item>
+        <item quantity="few">%1$d من المهام المقترحة</item>
+        <item quantity="many">%1$d من المهام المقترحة</item>
+        <item quantity="other">%1$d من المهام المقترحة</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="zero">%1$d مهام مقترحة اليوم</item>
+        <item quantity="one">%1$d مهمة مقترحة اليوم</item>
+        <item quantity="two">%1$d مهام مقترحة اليوم</item>
+        <item quantity="few">%1$d مهام مقترحة اليوم</item>
+        <item quantity="many">%1$d مهام مقترحة اليوم</item>
+        <item quantity="other">%1$d مهام مقترحة اليوم</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="zero">هل تريد حذف %d حدث؟</item>
+        <item quantity="one">هل تريد حذف حدث واحد؟</item>
+        <item quantity="two">هل تريد حذف حدثين؟</item>
+        <item quantity="few">هل تريد حذف %d أحداث؟</item>
+        <item quantity="many">هل تريد حذف %d حدثًا؟</item>
+        <item quantity="other">هل تريد حذف %d حدث؟</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="zero">تم إعداد %d من التذكيرات.</item>
+        <item quantity="one">تم إعداد %d تذكير.</item>
+        <item quantity="two">تم إعداد %d من التذكيرات.</item>
+        <item quantity="few">تم إعداد %d من التذكيرات.</item>
+        <item quantity="many">تم إعداد %d من التذكيرات.</item>
+        <item quantity="other">تم إعداد %d من التذكيرات.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="zero">%1$s • الذكرى السنوية %2$d</item>
+        <item quantity="one">%1$s • الذكرى السنوية %2$d</item>
+        <item quantity="two">%1$s • الذكرى السنوية %2$d</item>
+        <item quantity="few">%1$s • الذكرى السنوية %2$d</item>
+        <item quantity="many">%1$s • الذكرى السنوية %2$d</item>
+        <item quantity="other">%1$s • الذكرى السنوية %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="zero">حتى الذكرى السنوية %2$d من %1$s</item>
+        <item quantity="one">حتى الذكرى السنوية %2$d من %1$s</item>
+        <item quantity="two">حتى الذكرى السنوية %2$d من %1$s</item>
+        <item quantity="few">حتى الذكرى السنوية %2$d من %1$s</item>
+        <item quantity="many">حتى الذكرى السنوية %2$d من %1$s</item>
+        <item quantity="other">حتى الذكرى السنوية %2$d من %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="zero">%1$s • الذكرى السنوية الـ %2$d</item>
+        <item quantity="one">%1$s • الذكرى السنوية الـ %2$d</item>
+        <item quantity="two">%1$s • الذكرى السنوية الـ %2$d</item>
+        <item quantity="few">%1$s • الذكرى السنوية الـ %2$d</item>
+        <item quantity="many">%1$s • الذكرى السنوية الـ %2$d</item>
+        <item quantity="other">%1$s • الذكرى السنوية الـ %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="zero">"%1$s • الذكرى السنوية الـ %2$d بعد 
+ من الأيام من الآن"</item>
+        <item quantity="one">"%1$s • الذكرى السنوية الـ %2$d بعد 
+ من الأيام من الآن"</item>
+        <item quantity="two">"%1$s • الذكرى السنوية الـ %2$d بعد 
+ من الأيام من الآن"</item>
+        <item quantity="few">"%1$s • الذكرى السنوية الـ %2$d بعد 
+ من الأيام من الآن"</item>
+        <item quantity="many">"%1$s • الذكرى السنوية الـ %2$d بعد 
+ من الأيام من الآن"</item>
+        <item quantity="other">"%1$s • الذكرى السنوية الـ %2$d بعد 
+ من الأيام من الآن"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="zero">عيد ميلاد %1$s • بعد %2$d أيام</item>
+        <item quantity="one">عيد ميلاد %1$s • بعد %2$d يوم</item>
+        <item quantity="two">عيد ميلاد %1$s • بعد %2$d أيام</item>
+        <item quantity="few">عيد ميلاد %1$s • بعد %2$d أيام</item>
+        <item quantity="many">عيد ميلاد %1$s • بعد %2$d أيام</item>
+        <item quantity="other">عيد ميلاد %1$s • بعد %2$d أيام</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="zero">%1$s سيكمل %2$d عام</item>
+        <item quantity="one">%1$s سيكمل عامًا واحدًا</item>
+        <item quantity="two">%1$s سيكمل عامين</item>
+        <item quantity="few">%1$s سيكمل %2$d أعوام</item>
+        <item quantity="many">%1$s سيكمل %2$d عامًا</item>
+        <item quantity="other">%1$s سيكمل %2$d عام</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="zero">%1$s يكمل %2$d</item>
+        <item quantity="one">%1$s يكمل %2$d</item>
+        <item quantity="two">%1$s يكمل %2$d</item>
+        <item quantity="few">%1$s يكمل %2$d</item>
+        <item quantity="many">%1$s يكمل %2$d</item>
+        <item quantity="other">%1$s يكمل %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="zero">"%1$s يكمل %2$d بعد 
+ من الأيام من الآن"</item>
+        <item quantity="one">"%1$s يكمل %2$d بعد 
+ من الأيام من الآن"</item>
+        <item quantity="two">"%1$s يكمل %2$d بعد 
+ من الأيام من الآن"</item>
+        <item quantity="few">"%1$s يكمل %2$d بعد 
+ من الأيام من الآن"</item>
+        <item quantity="many">"%1$s يكمل %2$d بعد 
+ من الأيام من الآن"</item>
+        <item quantity="other">"%1$s يكمل %2$d بعد 
+ من الأيام من الآن"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="zero">%1$s يكمل %2$d عام</item>
+        <item quantity="one">%1$s يكمل عامًا واحدًا</item>
+        <item quantity="two">%1$s يكمل عامين</item>
+        <item quantity="few">%1$s يكمل %2$d أعوام</item>
+        <item quantity="many">%1$s يكمل %2$d عامًا</item>
+        <item quantity="other">%1$s يكمل %2$d عام</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="zero">سيتم حذف %1$s من قوائم المهام نهائيًا من هذا الجهاز والسحابة والأجهزة المتزامنة الأخرى.</item>
+        <item quantity="one">سيتم حذف قائمة مهام واحدة (%1$s) نهائيًا من هذا الجهاز والسحابة والأجهزة المتزامنة الأخرى.</item>
+        <item quantity="two">سيتم حذف %1$s من قوائم المهام نهائيًا من هذا الجهاز والسحابة والأجهزة المتزامنة الأخرى.</item>
+        <item quantity="few">سيتم حذف %1$s من قوائم المهام نهائيًا من هذا الجهاز والسحابة والأجهزة المتزامنة الأخرى.</item>
+        <item quantity="many">سيتم حذف %1$s من قوائم المهام نهائيًا من هذا الجهاز والسحابة والأجهزة المتزامنة الأخرى.</item>
+        <item quantity="other">سيتم حذف %1$s من قوائم المهام نهائيًا من هذا الجهاز والسحابة والأجهزة المتزامنة الأخرى.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="zero">هل تريد حذف %1$s من المهمات؟</item>
+        <item quantity="one">هل تريد حذف مهمة واحدة (%1$s)؟</item>
+        <item quantity="two">هل تريد حذف %1$s من المهمات؟</item>
+        <item quantity="few">هل تريد حذف %1$s من المهمات؟</item>
+        <item quantity="many">هل تريد حذف %1$s من المهمات؟</item>
+        <item quantity="other">هل تريد حذف %1$s من المهمات؟</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="zero">%1$s</item>
+        <item quantity="one">%1$s</item>
+        <item quantity="two">%1$s</item>
+        <item quantity="few">%1$s</item>
+        <item quantity="many">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="zero">%1$s</item>
+        <item quantity="one">%1$s</item>
+        <item quantity="two">%1$s</item>
+        <item quantity="few">%1$s</item>
+        <item quantity="many">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="total_week">
+        <item quantity="zero">%1$d أسابيع</item>
+        <item quantity="one">%1$d أسبوع</item>
+        <item quantity="two">%1$d أسابيع</item>
+        <item quantity="few">%1$d أسابيع</item>
+        <item quantity="many">%1$d أسابيع</item>
+        <item quantity="other">%1$d أسابيع</item>
+    </plurals>
+</resources>

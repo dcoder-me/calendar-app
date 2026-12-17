@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="194.0dp" android:width="90.0dp" android:autoMirrored="true" android:viewportWidth="90.0" android:viewportHeight="194.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$calendar_normal_reminder__0" android:pathData="M13.5,1L76.5,1A12.5,12.5 0,0 1,89 13.5L89,180.5A12.5,12.5 0,0 1,76.5 193L13.5,193A12.5,12.5 0,0 1,1 180.5L1,13.5A12.5,12.5 0,0 1,13.5 1z" android:strokeColor="@drawable/$calendar_normal_reminder__1" android:strokeWidth="2.0" />
+    <path android:fillColor="#000000" android:pathData="M29,187.9C29,187.53 29.3,187.23 29.67,187.23H58.33C58.7,187.23 59,187.53 59,187.9C59,188.27 58.7,188.57 58.33,188.57H29.67C29.3,188.57 29,188.27 29,187.9Z" android:fillAlpha="0.12" />
+    <path android:fillColor="#000000" android:pathData="M13,14.21L77,14.21A5,5 0,0 1,82 19.21L82,31.21A5,5 0,0 1,77 36.21L13,36.21A5,5 0,0 1,8 31.21L8,19.21A5,5 0,0 1,13 14.21z" android:strokeAlpha="0.5" android:fillAlpha="0.5" />
+    <path android:fillColor="#ffffff" android:pathData="M17.61,20.84C17.61,20.29 18.06,19.84 18.61,19.84H30.94C31.49,19.84 31.94,20.29 31.94,20.84C31.94,21.39 31.49,21.84 30.94,21.84H18.61C18.06,21.84 17.61,21.39 17.61,20.84Z" android:strokeAlpha="0.9" android:fillAlpha="0.9" />
+    <path android:fillColor="#ffffff" android:pathData="M12,26.62C12,26.07 12.45,25.62 13,25.62H77C77.55,25.62 78,26.07 78,26.62C78,27.18 77.55,27.62 77,27.62H13C12.45,27.62 12,27.18 12,26.62Z" android:strokeAlpha="0.9" android:fillAlpha="0.9" />
+    <path android:fillColor="#ffffff" android:pathData="M12,30.58C12,30.03 12.45,29.58 13,29.58H51C51.55,29.58 52,30.03 52,30.58C52,31.13 51.55,31.58 51,31.58H13C12.45,31.58 12,31.13 12,30.58Z" android:strokeAlpha="0.9" android:fillAlpha="0.9" />
+    <path android:fillColor="#ffffff" android:pathData="M13,18.84L15,18.84A1,1 0,0 1,16 19.84L16,21.84A1,1 0,0 1,15 22.84L13,22.84A1,1 0,0 1,12 21.84L12,19.84A1,1 0,0 1,13 18.84z" />
+    <path android:fillColor="@drawable/$calendar_normal_reminder__2" android:pathData="M14,134L19,134A3,3 0,0 1,22 137L22,142A3,3 0,0 1,19 145L14,145A3,3 0,0 1,11 142L11,137A3,3 0,0 1,14 134z" />
+    <path android:fillColor="@drawable/$calendar_normal_reminder__3" android:pathData="M33,134L38,134A3,3 0,0 1,41 137L41,142A3,3 0,0 1,38 145L33,145A3,3 0,0 1,30 142L30,137A3,3 0,0 1,33 134z" />
+    <path android:fillColor="@drawable/$calendar_normal_reminder__4" android:pathData="M52,134L57,134A3,3 0,0 1,60 137L60,142A3,3 0,0 1,57 145L52,145A3,3 0,0 1,49 142L49,137A3,3 0,0 1,52 134z" />
+    <path android:fillColor="@drawable/$calendar_normal_reminder__5" android:pathData="M71,134L76,134A3,3 0,0 1,79 137L79,142A3,3 0,0 1,76 145L71,145A3,3 0,0 1,68 142L68,137A3,3 0,0 1,71 134z" />
+    <path android:fillColor="@drawable/$calendar_normal_reminder__6" android:pathData="M14,115L19,115A3,3 0,0 1,22 118L22,123A3,3 0,0 1,19 126L14,126A3,3 0,0 1,11 123L11,118A3,3 0,0 1,14 115z" />
+    <path android:fillColor="@drawable/$calendar_normal_reminder__7" android:pathData="M33,115L38,115A3,3 0,0 1,41 118L41,123A3,3 0,0 1,38 126L33,126A3,3 0,0 1,30 123L30,118A3,3 0,0 1,33 115z" />
+    <path android:fillColor="@drawable/$calendar_normal_reminder__8" android:pathData="M52,115L57,115A3,3 0,0 1,60 118L60,123A3,3 0,0 1,57 126L52,126A3,3 0,0 1,49 123L49,118A3,3 0,0 1,52 115z" />
+    <path android:fillColor="@drawable/$calendar_normal_reminder__9" android:pathData="M71,115L76,115A3,3 0,0 1,79 118L79,123A3,3 0,0 1,76 126L71,126A3,3 0,0 1,68 123L68,118A3,3 0,0 1,71 115z" />
+    <path android:fillColor="@drawable/$calendar_normal_reminder__10" android:pathData="M14,169L19,169A3,3 0,0 1,22 172L22,177A3,3 0,0 1,19 180L14,180A3,3 0,0 1,11 177L11,172A3,3 0,0 1,14 169z" />
+    <path android:fillColor="@drawable/$calendar_normal_reminder__11" android:pathData="M33,169L38,169A3,3 0,0 1,41 172L41,177A3,3 0,0 1,38 180L33,180A3,3 0,0 1,30 177L30,172A3,3 0,0 1,33 169z" />
+    <path android:fillColor="@drawable/$calendar_normal_reminder__12" android:pathData="M52,169L57,169A3,3 0,0 1,60 172L60,177A3,3 0,0 1,57 180L52,180A3,3 0,0 1,49 177L49,172A3,3 0,0 1,52 169z" />
+    <path android:fillColor="@drawable/$calendar_normal_reminder__13" android:pathData="M71,169L76,169A3,3 0,0 1,79 172L79,177A3,3 0,0 1,76 180L71,180A3,3 0,0 1,68 177L68,172A3,3 0,0 1,71 169z" />
+</vector>

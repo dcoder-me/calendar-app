@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:tint="?couiColorPressBackground"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <size android:height="@dimen/dp_week_events_widget_day_item_width" android:width="@dimen/dp_week_events_widget_day_item_width" />
+    <corners android:radius="@dimen/dp_week_events_widget_day_item_width" />
+    <solid android:color="@color/week_events_widget_weekend_day_color" />
+</shape>

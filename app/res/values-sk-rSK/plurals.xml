@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">O %s deň</item>
+        <item quantity="few">O %s d.</item>
+        <item quantity="many">O %s d.</item>
+        <item quantity="other">O %s d.</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">Pred %s dňom</item>
+        <item quantity="few">Pred %s d</item>
+        <item quantity="many">Pred %s d</item>
+        <item quantity="other">Pred %s d.</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">Ukončiť po %d opakovaní</item>
+        <item quantity="few">Ukončiť po %d opakovaniach</item>
+        <item quantity="many">Ukončiť po %d opakovaniach</item>
+        <item quantity="other">Ukončiť po %d opakovaniach</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">Po %s výskyte</item>
+        <item quantity="few">Po %s výskytoch</item>
+        <item quantity="many">Po %s výskytoch</item>
+        <item quantity="other">Po %s výskytoch</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Nemožno vybrať viac ako %1$s položku súčasne</item>
+        <item quantity="few">Nemožno vybrať viac ako %1$s položky súčasne</item>
+        <item quantity="many">Nemožno vybrať viac ako %1$s položiek súčasne</item>
+        <item quantity="other">Nemožno vybrať viac ako %1$s položiek súčasne</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">Počet vybratých: %1$s</item>
+        <item quantity="few">Počet vybratých: %1$s</item>
+        <item quantity="many">Počet vybratých: %1$s</item>
+        <item quantity="other">Počet vybratých: %1$s</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">Odstrániť %d správu?</item>
+        <item quantity="few">Odstrániť správy (%d)?</item>
+        <item quantity="many">Odstrániť správy (%d)?</item>
+        <item quantity="other">Odstrániť správy (%d)?</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">%s vybraný kontakt</item>
+        <item quantity="few">%d vybraných kontaktov</item>
+        <item quantity="many">%d vybraných kontaktov</item>
+        <item quantity="other">%d vybraných kontaktov</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s %2$d mesiac</item>
+        <item quantity="few">%1$s %2$d mes.</item>
+        <item quantity="many">%1$s %2$d mes.</item>
+        <item quantity="other">%1$s %2$d mes.</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d rok</item>
+        <item quantity="few">%1$s ‧ %2$d r.</item>
+        <item quantity="many">%1$s ‧ %2$d r.</item>
+        <item quantity="other">%1$s ‧ %2$d r.</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s výročie</item>
+        <item quantity="few">%s výročie</item>
+        <item quantity="many">%s výročie</item>
+        <item quantity="other">%s. výročie</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d rok</item>
+        <item quantity="few">%1$s %2$d rokov</item>
+        <item quantity="many">%1$s %2$d rokov</item>
+        <item quantity="other">%1$s %2$d rokov</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s %2$d narodeniny</item>
+        <item quantity="few">%1$s %2$d narodeniny</item>
+        <item quantity="many">%1$s %2$d narodeniny</item>
+        <item quantity="other">%1$s %2$d. narodeniny</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s %2$d výročie</item>
+        <item quantity="few">%1$s %2$d výročie</item>
+        <item quantity="many">%1$s %2$d výročie</item>
+        <item quantity="other">%1$s %2$d. výročie</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">deň dozadu</item>
+        <item quantity="few">dní dozadu</item>
+        <item quantity="many">dní dozadu</item>
+        <item quantity="other">dní dozadu</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s deň</item>
+        <item quantity="few">%s d</item>
+        <item quantity="many">%s d</item>
+        <item quantity="other">%s d.</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Strana %1$d z %2$d</item>
+        <item quantity="few">Strana %1$d z %2$d</item>
+        <item quantity="many">Strana %1$d z %2$d</item>
+        <item quantity="other">Strana %1$d z %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ O %2$d deň</item>
+        <item quantity="few">%1$s ‧ O %2$d d</item>
+        <item quantity="many">%1$s ‧ O %2$d d</item>
+        <item quantity="other">%1$s ‧ O %2$d d</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">deň</item>
+        <item quantity="few">d</item>
+        <item quantity="many">d</item>
+        <item quantity="other">d</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d d</item>
+        <item quantity="few">%d d</item>
+        <item quantity="many">%d d</item>
+        <item quantity="other">%d d</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d udalosť sa natrvalo odstráni.</item>
+        <item quantity="few">%d udalosti sa natrvalo odstránia.</item>
+        <item quantity="many">%d udalostí sa natrvalo odstráni.</item>
+        <item quantity="other">%d udalostí sa natrvalo odstráni.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">Odstrániť %1$s úlohu?</item>
+        <item quantity="few">Odstrániť %1$s úlohy?</item>
+        <item quantity="many">Odstrániť %1$s úloh?</item>
+        <item quantity="other">Odstrániť úlohy v počte %1$s?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s úloha sa natrvalo odstráni.</item>
+        <item quantity="few">%1$s úlohy sa natrvalo odstránia.</item>
+        <item quantity="many">%1$s úloh sa natrvalo odstráni.</item>
+        <item quantity="other">Natrvalo sa odstránia úlohy v počte %1$s.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">Po %d výskyte</item>
+        <item quantity="few">Po %d výskytoch</item>
+        <item quantity="many">Po %d výskytoch</item>
+        <item quantity="other">Po %d výskytoch</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d-krát</item>
+        <item quantity="few">%d-krát</item>
+        <item quantity="many">%d-krát</item>
+        <item quantity="other">%d-krát</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">Pozvaní: %d</item>
+        <item quantity="few">Pozvaní: %d</item>
+        <item quantity="many">Pozvaní: %d</item>
+        <item quantity="other">Pozvaní: %d</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d h</item>
+        <item quantity="few">%d h</item>
+        <item quantity="many">%d h</item>
+        <item quantity="other">%d h</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">Vybraných: %d</item>
+        <item quantity="few">Vybraných: %d</item>
+        <item quantity="many">Vybraných: %d</item>
+        <item quantity="other">Vybraných: %d</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d osoba</item>
+        <item quantity="few">%d ľudí</item>
+        <item quantity="many">%d ľudí</item>
+        <item quantity="other">%d ľudí</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d min</item>
+        <item quantity="few">%d min</item>
+        <item quantity="many">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d úloha</item>
+        <item quantity="few">%1$d úlohy</item>
+        <item quantity="many">%1$d úloh</item>
+        <item quantity="other">Úlohy (%1$d)</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">Žiadne udalosti počas %d d.</item>
+        <item quantity="few">Žiadne udalosti za %d d.</item>
+        <item quantity="many">Žiadne udalosti za %d d.</item>
+        <item quantity="other">Žiadne udalosti za %d d.</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="few">%d</item>
+        <item quantity="many">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d výskyt</item>
+        <item quantity="few">%d výskyty</item>
+        <item quantity="many">%d výskytov</item>
+        <item quantity="other">%d výskyty</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s narodeniny</item>
+        <item quantity="few">%s narodeniny</item>
+        <item quantity="many">%s narodeniny</item>
+        <item quantity="other">%s. narodeniny</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">Zobrazuje sa %d deň</item>
+        <item quantity="few">Zobrazuje sa %d dní</item>
+        <item quantity="many">Zobrazuje sa %d dní</item>
+        <item quantity="other">Zobrazuje sa %d dní</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">Pred %d d o</item>
+        <item quantity="few">Pred %d d o</item>
+        <item quantity="many">Pred %d d o</item>
+        <item quantity="other">Pred %d d o</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d nové oznámenie</item>
+        <item quantity="few">%d nové oznámenia</item>
+        <item quantity="many">%d nových oznámení</item>
+        <item quantity="other">%d nové oznámenia/-í</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Každý deň</item>
+        <item quantity="few">Každé %d dni</item>
+        <item quantity="many">Každých %d dní</item>
+        <item quantity="other">Každé %d dni/dní</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Každý mesiac</item>
+        <item quantity="few">Každé %d mesiace</item>
+        <item quantity="many">Každých %d mesiacov</item>
+        <item quantity="other">Každé %d mesiace/-ov</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Každý týždeň</item>
+        <item quantity="few">Každé %d týždne</item>
+        <item quantity="many">Každých %d týždňov</item>
+        <item quantity="other">Každé %d týždne/-ov</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Každý rok</item>
+        <item quantity="few">Každé %d roky</item>
+        <item quantity="many">Každých %d rokov</item>
+        <item quantity="other">Každé %d roky</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Každý deň</item>
+        <item quantity="few">Každé %d dni</item>
+        <item quantity="many">Každých %d dní</item>
+        <item quantity="other">Každé %d dni/dní</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Opakovať každý deň</item>
+        <item quantity="few">Opakovať každé %d dni</item>
+        <item quantity="many">Opakovať každých %d dní</item>
+        <item quantity="other">Opakovať každých %d dní</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">Každý %s deň</item>
+        <item quantity="few">Každé %s dni</item>
+        <item quantity="many">Každých %s dní</item>
+        <item quantity="other">Každých %s dní</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">Každý %2$s mesiac %1$s</item>
+        <item quantity="few">Každé %2$s mesiace %1$s</item>
+        <item quantity="many">Každých %2$s mesiacov %1$s</item>
+        <item quantity="other">Každých %2$s mesiacov %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">Každý %2$s týždeň v %1$s</item>
+        <item quantity="few">Každé %2$s týždne v %1$s</item>
+        <item quantity="many">Každých %2$s týždňov v %1$s</item>
+        <item quantity="other">Každých %2$s týždňov v %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Každý mesiac</item>
+        <item quantity="few">Každé %d mesiace</item>
+        <item quantity="many">Každých %d mesiacov</item>
+        <item quantity="other">Každé %d mesiace/-ov</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Opakovať každý mesiac %1$s</item>
+        <item quantity="few">Opakovať každé %2$d mesiace %1$s</item>
+        <item quantity="many">Opakovať každých %2$d mesiacov %1$s</item>
+        <item quantity="other">Opakovať každých %2$d mesiacov %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">Každý %2$s mesiac %1$s</item>
+        <item quantity="few">Každé %2$s mesiace %1$s</item>
+        <item quantity="many">Každých %2$s mesiacov %1$s</item>
+        <item quantity="other">Každých %2$s mesiacov %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Každý týždeň</item>
+        <item quantity="few">Každé %d týždne</item>
+        <item quantity="many">Každých %d týždňov</item>
+        <item quantity="other">Každé %d týždne/-ov</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Opakovať každý %1$s</item>
+        <item quantity="few">Opakovať každé %2$d týždne %1$s</item>
+        <item quantity="many">Opakovať každých %2$d týždňov %1$s</item>
+        <item quantity="other">Opakovať každých %2$d týždňov %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">Každý %2$s týždeň v %1$s</item>
+        <item quantity="few">Každé %2$s týždne v %1$s</item>
+        <item quantity="many">Každých %2$s týždňov v %1$s</item>
+        <item quantity="other">Každých %2$s týždňov v %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Každý rok</item>
+        <item quantity="few">Každé %d roky</item>
+        <item quantity="many">Každých %d rokov</item>
+        <item quantity="other">Každé %d roky</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Opakovať každý rok</item>
+        <item quantity="few">Opakovať každé %d roky</item>
+        <item quantity="many">Opakovať každých %d rokov</item>
+        <item quantity="other">Opakovať každých %d rokov</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">Každý %s rok</item>
+        <item quantity="few">Každé %s roky</item>
+        <item quantity="many">Každých %s rokov</item>
+        <item quantity="other">Každých %s rokov</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">Máte %3$d ďalších udalostí medzi %1$s a %2$s.</item>
+        <item quantity="few">Máte %3$d ďalších udalostí medzi %1$s a %2$s.</item>
+        <item quantity="many">Máte %3$d ďalších udalostí medzi %1$s a %2$s.</item>
+        <item quantity="other">Máte %3$d ďalších udalostí medzi %1$s a %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">Máte %5$d ďalších udalostí medzi %1$s %2$s a %3$s %4$s.</item>
+        <item quantity="few">Máte %5$d ďalších udalostí medzi %1$s %2$s a %3$s %4$s.</item>
+        <item quantity="many">Máte %5$d ďalších udalostí medzi %1$s %2$s a %3$s %4$s.</item>
+        <item quantity="other">Máte %5$d ďalších udalostí medzi %1$s %2$s a %3$s %4$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">%1$d ďalšia udalosť počas tohto obdobia</item>
+        <item quantity="few">%1$d ďalších udalostí počas tohto obdobia</item>
+        <item quantity="many">%1$d ďalších udalostí počas tohto obdobia</item>
+        <item quantity="other">%1$d ďalších udalostí počas tohto obdobia</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • O %2$d deň</item>
+        <item quantity="few">%1$s • O %2$d dní</item>
+        <item quantity="many">%1$s • O %2$d dní</item>
+        <item quantity="other">%1$s • O %2$d dní</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • Pred %2$d d.</item>
+        <item quantity="few">%1$s • Pred %2$d d.</item>
+        <item quantity="many">%1$s • Pred %2$d d.</item>
+        <item quantity="other">%1$s • Pred %2$d d.</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">Minulý týždeň ste splnili nasledujúci počet úloh: %d.</item>
+        <item quantity="few">Minulý týždeň ste splnili nasledujúci počet úloh: %d.</item>
+        <item quantity="many">Minulý týždeň ste splnili nasledujúci počet úloh: %d.</item>
+        <item quantity="other">Minulý týždeň ste splnili nasledujúci počet úloh: %d.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">Zatiaľ ste splnili %d úlohu.</item>
+        <item quantity="few">Zatiaľ ste splnili nasledujúci počet úloh: %d.</item>
+        <item quantity="many">Zatiaľ ste splnili nasledujúci počet úloh: %d.</item>
+        <item quantity="other">Zatiaľ ste splnili nasledujúci počet úloh: %d.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 deň vopred</item>
+        <item quantity="few">Pred %d d.</item>
+        <item quantity="many">Pred %d d.</item>
+        <item quantity="other">%d d. vopred</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 hodinu vopred</item>
+        <item quantity="few">%d hod. vopred</item>
+        <item quantity="many">%d hod. vopred</item>
+        <item quantity="other">%d hod. vopred</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 min. vopred</item>
+        <item quantity="few">%d min. vopred</item>
+        <item quantity="many">%d min. vopred</item>
+        <item quantity="other">%d min. vopred</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d navrhovaná udalosť</item>
+        <item quantity="few">%1$d navrhované udalosti</item>
+        <item quantity="many">%1$d navrhovaných udalostí</item>
+        <item quantity="other">%1$d navrhovaných udalostí</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d navrhnutá udalosť dnes</item>
+        <item quantity="few">%1$d navrhnuté udalosti dnes</item>
+        <item quantity="many">%1$d navrhnutých udalostí dnes</item>
+        <item quantity="other">%1$d navrhnutých udalostí dnes</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d odporúčaná úloha</item>
+        <item quantity="few">%1$d odporúčané úlohy</item>
+        <item quantity="many">%1$d odporúčaných úloh</item>
+        <item quantity="other">%1$d odporúčaných úloh</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d navrhovaná úloha na dnes</item>
+        <item quantity="few">%1$d navrhované úlohy na dnes</item>
+        <item quantity="many">%1$d navrhovaných úloh na dnes</item>
+        <item quantity="other">%1$d navrhovaných úloh na dnes</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">Odstrániť %d udalosť?</item>
+        <item quantity="few">Odstrániť %d udalosti?</item>
+        <item quantity="many">Odstrániť %d udalostí?</item>
+        <item quantity="other">Odstrániť %d udalostí?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">Bola nastavená %d pripomienka.</item>
+        <item quantity="few">Boli nastavené %d pripomienky.</item>
+        <item quantity="many">Bolo nastavených %d pripomienok.</item>
+        <item quantity="other">Nastavené pripomienky: %d.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d výročie</item>
+        <item quantity="few">%1$s • %2$d výročie</item>
+        <item quantity="many">%1$s • %2$d výročie</item>
+        <item quantity="other">%1$s • %2$d výročie</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">Do %2$d výročie %1$s</item>
+        <item quantity="few">Do %2$d výročie %1$s</item>
+        <item quantity="many">Do %2$d výročie %1$s</item>
+        <item quantity="other">Do %2$d výročie %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d-ročné výročie</item>
+        <item quantity="few">%1$s • %2$d-ročné výročie</item>
+        <item quantity="many">%1$s • %2$d-ročné výročie</item>
+        <item quantity="other">%1$s • %2$d-ročné výročie</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d-ročné výročie
+Dni/dní od dnes"</item>
+        <item quantity="few">"%1$s • %2$d-ročné výročie
+Dni/dní od dnes"</item>
+        <item quantity="many">"%1$s • %2$d-ročné výročie
+Dni/dní od dnes"</item>
+        <item quantity="other">"%1$s • %2$d-ročné výročie
+Dni/dní od dnes"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">Narodeniny používateľa %1$s • O %2$d deň</item>
+        <item quantity="few">Narodeniny používateľa %1$s • O %2$d dni</item>
+        <item quantity="many">Narodeniny používateľa %1$s • O %2$d dní</item>
+        <item quantity="other">Narodeniny používateľa %1$s • O %2$d dní</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s bude mať %2$d</item>
+        <item quantity="few">%1$s bude mať %2$d</item>
+        <item quantity="many">%1$s bude mať %2$d</item>
+        <item quantity="other">%1$s bude mať %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s bude mať %2$d</item>
+        <item quantity="few">%1$s bude mať %2$d</item>
+        <item quantity="many">%1$s bude mať %2$d</item>
+        <item quantity="other">%1$s bude mať %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s bude mať %2$d
+Dni/dní od dnes"</item>
+        <item quantity="few">"%1$s bude mať %2$d
+Dni/dní od dnes"</item>
+        <item quantity="many">"%1$s bude mať %2$d
+Dni/dní od dnes"</item>
+        <item quantity="other">"%1$s bude mať %2$d
+Dni/dní od dnes"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s bude mať %2$d</item>
+        <item quantity="few">%1$s bude mať %2$d</item>
+        <item quantity="many">%1$s bude mať %2$d</item>
+        <item quantity="other">%1$s bude mať %2$d</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s úloha sa natrvalo odstráni z tohto zariadenia, cloudu a ostatných synchronizovaných zariadení.</item>
+        <item quantity="few">%1$s úlohy sa natrvalo odstránia z tohto zariadenia, cloudu a ostatných synchronizovaných zariadení.</item>
+        <item quantity="many">%1$s úloh sa natrvalo odstráni z tohto zariadenia, cloudu a ostatných synchronizovaných zariadení.</item>
+        <item quantity="other">%1$s úloh sa natrvalo odstráni z tohto zariadenia, cloudu a ostatných synchronizovaných zariadení.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">Odstrániť %1$s úlohu?</item>
+        <item quantity="few">Odstrániť %1$s úlohy?</item>
+        <item quantity="many">Odstrániť %1$s úloh?</item>
+        <item quantity="other">Odstrániť %1$s úloh?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="few">%1$s</item>
+        <item quantity="many">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="few">%1$s</item>
+        <item quantity="many">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

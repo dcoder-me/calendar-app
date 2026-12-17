@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">Čez %s dan</item>
+        <item quantity="two">Čez %s dni</item>
+        <item quantity="few">Čez %s dni</item>
+        <item quantity="other">Čez %s dni</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">Pred %s dnevom</item>
+        <item quantity="two">Pred %s dnevoma</item>
+        <item quantity="few">Pred %s dnevi</item>
+        <item quantity="other">Pred %s dnevi</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">Končaj po %d primerku</item>
+        <item quantity="two">Končaj po %d pojavitvah</item>
+        <item quantity="few">Končaj po %d pojavitvah</item>
+        <item quantity="other">Končaj po %d pojavitvah</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">Po %s pojavitvi</item>
+        <item quantity="two">Po %s pojavitvah</item>
+        <item quantity="few">Po %s pojavitvah</item>
+        <item quantity="other">Po %s pojavitvah</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Naenkrat lahko izberete največ toliko elementov: %1$s</item>
+        <item quantity="two">Naenkrat lahko izberete največ toliko elementov: %1$s</item>
+        <item quantity="few">Naenkrat lahko izberete največ toliko elementov: %1$s</item>
+        <item quantity="other">Naenkrat lahko izberete največ toliko elementov: %1$s</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">Št. izbranih: %1$s</item>
+        <item quantity="two">Št. izbranih: %1$s</item>
+        <item quantity="few">Št. izbranih: %1$s</item>
+        <item quantity="other">Št. izbranih: %1$s</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">Ali želite izbrisati %d sporočilo</item>
+        <item quantity="two">Ali želite izbrisati %d sporočili</item>
+        <item quantity="few">Ali želite izbrisati %d sporočila</item>
+        <item quantity="other">Ali želite izbrisati %d sporočil</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">Izbran je %s stik</item>
+        <item quantity="two">Izbrana sta %d stika</item>
+        <item quantity="few">Izbrani so %d stiki</item>
+        <item quantity="other">Izbranih je %d stikov</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d mesec</item>
+        <item quantity="two">%1$s ‧ %2$d meseca</item>
+        <item quantity="few">%1$s ‧ %2$d mesece</item>
+        <item quantity="other">%1$s ‧ %2$d mesecev</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d leto</item>
+        <item quantity="two">%1$s ‧ %2$d leti</item>
+        <item quantity="few">%1$s ‧ %2$d leta</item>
+        <item quantity="other">%1$s ‧ %2$d let</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s. obletnica</item>
+        <item quantity="two">%s. obletnica</item>
+        <item quantity="few">%s. obletnica</item>
+        <item quantity="other">%s. obletnica</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d leto</item>
+        <item quantity="two">%1$s ‧ %2$d leti</item>
+        <item quantity="few">%1$s ‧ %2$d leta</item>
+        <item quantity="other">%1$s ‧ %2$d let</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d. rojstni dan</item>
+        <item quantity="two">%1$s ‧ %2$d. rojstni dan</item>
+        <item quantity="few">%1$s ‧ %2$d. rojstni dan</item>
+        <item quantity="other">%1$s ‧ %2$d. rojstni dan</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d. obletnica</item>
+        <item quantity="two">%1$s ‧ %2$d. obletnica</item>
+        <item quantity="few">%1$s ‧ %2$d. obletnica</item>
+        <item quantity="other">%1$s ‧ %2$d. obletnica</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">Pred dnevom</item>
+        <item quantity="two">Pred dnevoma</item>
+        <item quantity="few">Pred dnevi</item>
+        <item quantity="other">Pred dnevi</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s dan</item>
+        <item quantity="two">%s dni</item>
+        <item quantity="few">%s dni</item>
+        <item quantity="other">%s dni</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Stran %1$d od %2$d</item>
+        <item quantity="two">Stran %1$d od %2$d</item>
+        <item quantity="few">Stran %1$d od %2$d</item>
+        <item quantity="other">Stran %1$d od %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ In %2$d dan</item>
+        <item quantity="two">%1$s ‧ In %2$d dni</item>
+        <item quantity="few">%1$s ‧ In %2$d dni</item>
+        <item quantity="other">%1$s: čez %2$d dni</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">dan</item>
+        <item quantity="two">dni</item>
+        <item quantity="few">dni</item>
+        <item quantity="other">dni</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d dan</item>
+        <item quantity="two">%d dni</item>
+        <item quantity="few">%d dni</item>
+        <item quantity="other">%d dni</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d dogodek bo trajno izbrisan.</item>
+        <item quantity="two">%d dogodka bosta trajno izbrisana.</item>
+        <item quantity="few">%d dogodki bodo trajno izbrisani.</item>
+        <item quantity="other">%d dogodkov bo trajno izbrisanih.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">Želite izbrisati toliko opravil: %1$s?</item>
+        <item quantity="two">Želite izbrisati toliko opravil: %1$s?</item>
+        <item quantity="few">Želite izbrisati toliko opravil: %1$s?</item>
+        <item quantity="other">Želite izbrisati toliko opravil: %1$s?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">Toliko opravil bo trajno izbrisanih: %1$s.</item>
+        <item quantity="two">Toliko opravil bo trajno izbrisanih: %1$s.</item>
+        <item quantity="few">Toliko opravil bo trajno izbrisanih: %1$s.</item>
+        <item quantity="other">Toliko opravil bo trajno izbrisanih: %1$s.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">Po %d pojavitvi</item>
+        <item quantity="two">Po %d pojavitvah</item>
+        <item quantity="few">Po %d pojavitvah</item>
+        <item quantity="other">Po %d pojavitvah</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d-krat</item>
+        <item quantity="two">%d-krat</item>
+        <item quantity="few">%d-krat</item>
+        <item quantity="other">%d-krat</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">Povabljeni (%d)</item>
+        <item quantity="two">Povabljeni (%d)</item>
+        <item quantity="few">Povabljeni (%d)</item>
+        <item quantity="other">Povabljeni (%d)</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">Št. ur: %d</item>
+        <item quantity="two">Št. ur: %d</item>
+        <item quantity="few">Št. ur: %d</item>
+        <item quantity="other">Št. ur: %d</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d izbran</item>
+        <item quantity="two">%d izbrana</item>
+        <item quantity="few">%d izbrani</item>
+        <item quantity="other">%d izbranih</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d izbran</item>
+        <item quantity="two">%d izbrana</item>
+        <item quantity="few">%d izbrani</item>
+        <item quantity="other">%d izbranih</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d oseba</item>
+        <item quantity="two">%d osebi</item>
+        <item quantity="few">%d osebe</item>
+        <item quantity="other">%d oseb</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">Št. minut: %d</item>
+        <item quantity="two">Št. minut: %d</item>
+        <item quantity="few">Št. minut: %d</item>
+        <item quantity="other">Št. minut: %d</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">Opravil: %1$d</item>
+        <item quantity="two">Opravil: %1$d</item>
+        <item quantity="few">Opravil: %1$d</item>
+        <item quantity="other">%1$d opravil</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">Ni dogodkov v %d dnevu</item>
+        <item quantity="two">Ni dogodkov v %d dneh</item>
+        <item quantity="few">Ni dogodkov v %d dneh</item>
+        <item quantity="other">Ni dogodkov v %d dneh</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="two">%d</item>
+        <item quantity="few">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d Pojava</item>
+        <item quantity="two">%d ponovitvi</item>
+        <item quantity="few">%d ponovitve</item>
+        <item quantity="other">%d pojavov</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s. rojstni dan</item>
+        <item quantity="two">%s. rojstni dan</item>
+        <item quantity="few">%s. rojstni dan</item>
+        <item quantity="other">%s. rojstni dan</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">Prikazan je %d dan</item>
+        <item quantity="two">Prikazana sta %d dneva</item>
+        <item quantity="few">Prikazani so %d dnevi</item>
+        <item quantity="other">Prikazanih je %d dni</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d d prej ob</item>
+        <item quantity="two">%d d prej ob</item>
+        <item quantity="few">%d d prej ob</item>
+        <item quantity="other">%d d prej ob</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d novo obvestilo</item>
+        <item quantity="two">%d novi obvestili</item>
+        <item quantity="few">%d nova obvestila</item>
+        <item quantity="other">Št. novih obvestil: %d</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Vsak dan</item>
+        <item quantity="two">Vsake %d dni</item>
+        <item quantity="few">Vsake %d dni</item>
+        <item quantity="other">Vsakih %d dni</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Vsak mesec</item>
+        <item quantity="two">Vsake %d meseca</item>
+        <item quantity="few">Vsake %d mesece</item>
+        <item quantity="other">Vsakih %d mesecev</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Vsak teden</item>
+        <item quantity="two">Vsake %d tedna</item>
+        <item quantity="few">Vsake %d tedne</item>
+        <item quantity="other">Vsakih %d tednov</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Vsako leto</item>
+        <item quantity="two">Vsake %d leti</item>
+        <item quantity="few">Vsake %d leta</item>
+        <item quantity="other">Vsakih %d let</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Vsak dan</item>
+        <item quantity="two">Vsake %d dni</item>
+        <item quantity="few">Vsake %d dni</item>
+        <item quantity="other">Vsakih %d dni</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Ponovi vsak dan</item>
+        <item quantity="two">Ponovi vsaka %d dneva</item>
+        <item quantity="few">Ponovi vsake %d dni</item>
+        <item quantity="other">Ponovi vsakih %d dni</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">Vsakih toliko dni: %s</item>
+        <item quantity="two">Vsakih toliko dni: %s</item>
+        <item quantity="few">Vsakih toliko dni: %s</item>
+        <item quantity="other">Vsakih toliko dni: %s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">Vsak %2$s mesec na %1$s</item>
+        <item quantity="two">Vsaka %2$s meseca na %1$s</item>
+        <item quantity="few">Vsake %2$s mesece na %1$s</item>
+        <item quantity="other">Vsakih %2$s mesecev na %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">Vsak %2$s teden na %1$s</item>
+        <item quantity="two">Vsaka %2$s tedna na %1$s</item>
+        <item quantity="few">Vsake %2$s tedne na %1$s</item>
+        <item quantity="other">Vsakih %2$s tednov na %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Vsak mesec</item>
+        <item quantity="two">Vsake %d meseca</item>
+        <item quantity="few">Vsake %d mesece</item>
+        <item quantity="other">Vsakih %d mesecev</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Ponovni vsak mesec v %1$s</item>
+        <item quantity="two">Ponovi vsaka %2$d meseca v %1$s</item>
+        <item quantity="few">Ponovi vsake %2$d mesece v %1$s</item>
+        <item quantity="other">Ponovi vsakih %2$d mesecev v %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">Vsak %2$s mesec na. %1$s</item>
+        <item quantity="two">Vsaka %2$s meseca na %1$s</item>
+        <item quantity="few">Vsake %2$s mesece na %1$s</item>
+        <item quantity="other">Vsakih %2$s mesecev na %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Vsak teden</item>
+        <item quantity="two">Vsake %d tedna</item>
+        <item quantity="few">Vsake %d tedne</item>
+        <item quantity="other">Vsakih %d tednov</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Ponovi vsak %1$s</item>
+        <item quantity="two">Ponovi vsaka %2$d tedna v %1$s</item>
+        <item quantity="few">Ponovi vsake %2$d tedne v %1$s</item>
+        <item quantity="other">Ponovi vsakih %2$d tednov v %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">Vsak %2$s teden na %1$s</item>
+        <item quantity="two">Vsaka %2$s tedna na %1$s</item>
+        <item quantity="few">Vsake %2$s tedne na %1$s</item>
+        <item quantity="other">Vsakih %2$s tednov na %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Vsako leto</item>
+        <item quantity="two">Vsake %d leti</item>
+        <item quantity="few">Vsake %d leta</item>
+        <item quantity="other">Vsakih %d let</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Ponovi vsako leto</item>
+        <item quantity="two">Ponovi vsaki %d leti</item>
+        <item quantity="few">Ponovi vsake %d leta</item>
+        <item quantity="other">Ponovi vsake %d leta</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">Vsakih toliko let: %s</item>
+        <item quantity="two">Vsakih toliko let: %s</item>
+        <item quantity="few">Vsakih toliko let: %s</item>
+        <item quantity="other">Vsakih toliko let: %s</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">Imate %3$d drug dogodek med %1$s in %2$s.</item>
+        <item quantity="two">Imate %3$d druga dogodka med %1$s in %2$s.</item>
+        <item quantity="few">Imate %3$d druge dogodke med %1$s in %2$s.</item>
+        <item quantity="other">Imate %3$d drugih dogodkov med %1$s in %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">Imate %5$d drug dogodek med %1$s ob %2$s in %3$s ob %4$s.</item>
+        <item quantity="two">Imate %5$d druga dogodka med %1$s ob %2$s in %3$s ob %4$s.</item>
+        <item quantity="few">Imate %5$d druge dogodke med %1$s ob %2$s in %3$s ob %4$s.</item>
+        <item quantity="other">Imate %5$d drugih dogodkov med %1$s ob %2$s in %3$s ob %4$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">%1$d drug dogodek med tem obdobjem</item>
+        <item quantity="two">%1$d druga dogodka med tem obdobjem</item>
+        <item quantity="few">%1$d drugi dogodki med tem obdobjem</item>
+        <item quantity="other">%1$d drug dogodek med tem obdobjem</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • V %2$d dnevu</item>
+        <item quantity="two">%1$s • V %2$d dneh</item>
+        <item quantity="few">%1$s • V %2$d dneh</item>
+        <item quantity="other">%1$s • V %2$d dneh</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • pred %2$d dnem</item>
+        <item quantity="two">%1$s • pred %2$d dnevoma</item>
+        <item quantity="few">%1$s • pred %2$d dnevi</item>
+        <item quantity="other">%1$s • pred %2$d dnevi</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">Ta teden ste dokončali %d opravilo.</item>
+        <item quantity="two">Ta teden ste dokončali %d opravili.</item>
+        <item quantity="few">Ta teden ste dokončali %d opravila.</item>
+        <item quantity="other">Ta teden ste dokončali %d opravil.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">Doslej ste dokončali %d opravilo.</item>
+        <item quantity="two">Doslej ste dokončali %d opravili.</item>
+        <item quantity="few">Doslej ste dokončali %d opravila.</item>
+        <item quantity="other">Doslej ste dokončali %d opravili.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 dan prej</item>
+        <item quantity="two">%d dni prej</item>
+        <item quantity="few">%d dni prej</item>
+        <item quantity="other">%d dni prej</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 uro prej</item>
+        <item quantity="two">%d uri prej</item>
+        <item quantity="few">%d ure prej</item>
+        <item quantity="other">%d ur prej</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 minuto prej</item>
+        <item quantity="two">%d minuti prej</item>
+        <item quantity="few">%d minute prej</item>
+        <item quantity="other">%d minut prej</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">Toliko predlaganih dogodkov: %1$d</item>
+        <item quantity="two">Toliko predlaganih dogodkov: %1$d</item>
+        <item quantity="few">Toliko predlaganih dogodkov: %1$d</item>
+        <item quantity="other">Toliko predlaganih dogodkov: %1$d</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">Toliko predlaganih dogodkov danes: %1$d</item>
+        <item quantity="two">Toliko predlaganih dogodkov danes: %1$d</item>
+        <item quantity="few">Toliko predlaganih dogodkov danes: %1$d</item>
+        <item quantity="other">Toliko predlaganih dogodkov danes: %1$d</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">Toliko predlaganih opravil: %1$d</item>
+        <item quantity="two">Toliko predlaganih opravil: %1$d</item>
+        <item quantity="few">Toliko predlaganih opravil: %1$d</item>
+        <item quantity="other">Toliko predlaganih opravil: %1$d</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">Predlaganih opravil za danes: %1$d</item>
+        <item quantity="two">Predlaganih opravil za danes: %1$d</item>
+        <item quantity="few">Predlaganih opravil za danes: %1$d</item>
+        <item quantity="other">Predlaganih opravil za danes: %1$d</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">Ali želite izbrisati %d dogodek?</item>
+        <item quantity="two">Ali želite izbrisati %d dogodka?</item>
+        <item quantity="few">Ali želite izbrisati %d dogodke?</item>
+        <item quantity="other">Ali želite izbrisati %d dogodkov?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">Št. nastavljenih opomnikov: %d.</item>
+        <item quantity="two">Št. nastavljenih opomnikov: %d.</item>
+        <item quantity="few">Št. nastavljenih opomnikov: %d.</item>
+        <item quantity="other">Št. nastavljenih opomnikov: %d.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d obletnica</item>
+        <item quantity="two">%1$s • %2$d obletnica</item>
+        <item quantity="few">%1$s • %2$d obletnica</item>
+        <item quantity="other">%1$s • %2$d obletnica</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">Do %2$d. obletnice %1$s</item>
+        <item quantity="two">Do %2$d. obletnice %1$s</item>
+        <item quantity="few">Do %2$d. obletnice %1$s</item>
+        <item quantity="other">Do %2$d. obletnice %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d. obletnica</item>
+        <item quantity="two">%1$s • %2$d. obletnica</item>
+        <item quantity="few">%1$s • %2$d. obletnica</item>
+        <item quantity="other">%1$s • %2$d. obletnica</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d. obletnica
+Čez dni"</item>
+        <item quantity="two">"%1$s • %2$d. obletnica
+Čez dni"</item>
+        <item quantity="few">"%1$s • %2$d. obletnica
+Čez dni"</item>
+        <item quantity="other">"%1$s • %2$d. obletnica
+Čez dni"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">Rojstni dan – %1$s • Čez %2$d dan</item>
+        <item quantity="two">Rojstni dan – %1$s • Čez %2$d dni</item>
+        <item quantity="few">Rojstni dan – %1$s • Čez %2$d dni</item>
+        <item quantity="other">Rojstni dan – %1$s • Čez %2$d dni</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s bo dopolnil %2$d</item>
+        <item quantity="two">%1$s bo dopolnil %2$d</item>
+        <item quantity="few">%1$s bo dopolnil %2$d</item>
+        <item quantity="other">%1$s bo dopolnil %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s dopolni %2$d</item>
+        <item quantity="two">%1$s dopolni %2$d</item>
+        <item quantity="few">%1$s dopolni %2$d</item>
+        <item quantity="other">%1$s dopolni %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s dopolni %2$d
+Čez dni"</item>
+        <item quantity="two">"%1$s dopolni %2$d
+Čez dni"</item>
+        <item quantity="few">"%1$s dopolni %2$d
+Čez dni"</item>
+        <item quantity="other">"%1$s dopolni %2$d
+Čez dni"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s bo dopolnila %2$d</item>
+        <item quantity="two">%1$s bo dopolnila %2$d</item>
+        <item quantity="few">%1$s bo dopolnila %2$d</item>
+        <item quantity="other">%1$s bo dopolnila %2$d</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">Toliko opravil bo izbrisanih iz te naprave, oblaka in drugih sinhroniziranih naprav: %1$s.</item>
+        <item quantity="two">Toliko opravil bo izbrisanih iz te naprave, oblaka in drugih sinhroniziranih naprav: %1$s.</item>
+        <item quantity="few">Toliko opravil bo izbrisanih iz te naprave, oblaka in drugih sinhroniziranih naprav: %1$s.</item>
+        <item quantity="other">Toliko opravil bo izbrisanih iz te naprave, oblaka in drugih sinhroniziranih naprav: %1$s.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">Želite izbrisati toliko opravil: %1$s?</item>
+        <item quantity="two">Želite izbrisati toliko opravil: %1$s?</item>
+        <item quantity="few">Želite izbrisati toliko opravil: %1$s?</item>
+        <item quantity="other">Želite izbrisati toliko opravil: %1$s?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="two">%1$s</item>
+        <item quantity="few">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="two">%1$s</item>
+        <item quantity="few">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

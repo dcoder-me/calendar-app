@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/mouth_handoff_default_icon" android:id="@id/handoff_mouth" android:visible="true" android:title="@string/user_guidance_mouth_title" app:showAsAction="always" />
+    <item android:id="@id/create_table" android:title="@string/create_course_table" app:showAsAction="never" />
+    <item android:id="@id/table_manage" android:title="@string/course_table_manage" app:showAsAction="never" />
+    <item android:id="@id/share_table" android:title="@string/share_course_table" app:showAsAction="never" />
+    <item android:id="@id/class_reminder" android:title="@string/course_reminder" app:showAsAction="never" />
+    <item android:id="@id/create_desktop_shortcut" android:title="@string/create_desk_shortcut" app:showAsAction="never" />
+</menu>

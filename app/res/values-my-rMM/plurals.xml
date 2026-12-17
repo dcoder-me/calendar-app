@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="other">%s ရက်အကြာတွင်</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="other">လွန်ခဲ့သော %s ရက်က</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="other">%d ကြိမ် ဖြစ်ပွားပြီးလျှင် အဆုံးသတ်ရန်</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="other">%s ကြိမ် ဖြစ်ပွားပြီးနောက်</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="other">တစ်ကြိမ်လျှင် %1$s ခုထက်ပို၍ မရွေးချယ်နိုင်ပါ</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="other">%1$s ခု ရွေးချယ်ထားသည်</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="other">မက်ဆေ့ဂျ် %d စောင် ဖျက်ရန်</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="other">အဆက်အသွယ် %d ဦး ရွေးထားသည်</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="other">%1$s ‧ %2$d လ</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="other">%1$s ‧ %2$d နှစ်</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="other">%s နှစ်ပတ်လည်</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="other">%1$s ‧ အသက် %2$d နှစ်</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="other">%1$s ‧ %2$d မွေးနေ့</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="other">%1$s ‧ %2$d နှစ်ပတ်လည်</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="other">လွန်ခဲ့သော ရက်က</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="other">%s ရက်</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="other">စာမျက်နှာ %1$d / %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="other">%1$s ‧ In %2$d ရက်</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="other">ရက်</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="other">%d ရက်</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="other">အစီအစဉ် %d ခုကို အပြီးဖျက်ပါမည်။</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="other">လုပ်စရာ %1$s ခုကို ဖျက်မလား။</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="other">လုပ်စရာ %1$s ခုကို အပြီးတိုင် ဖျက်ပစ်ပါမည်။</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="other">%d ကြိမ် ဖြစ်ပွားပြီးနောက်</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="other">%d ကြိမ်အတွက်</item>
+    </plurals>
+    <plurals name="events_widget_unit_events">
+        <item quantity="other">ပွဲအစီအစဉ်များ %s ခု</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="other">%d ဦး ဖိတ်ထားသည်</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="other">%d နာရီ</item>
+    </plurals>
+    <plurals name="image_size_not_supported_over_n_mb">
+        <item quantity="other">%d MB ထက်ကြီးသော ရုပ်ပုံများကို မထောက်ပံ့ပါ</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="other">%d ဦး ရွေးထားသည်</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="other">%d ဦး ရွေးထား</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="other">လူ %d ဦး</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="other">%d မိနစ်</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="other">လုပ်စရာ %1$d ခု</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="other">%d ရက်များတွင် ပွဲအစီအစဉ်များ မရှိပါ</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="other">ဖြစ်ပွားမှု %d ကြိမ်</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="other">%s မွေးနေ့</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="other">%d ရက်များတွင် ပြသမှုများ</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="other">%d ရက်အလို၊</item>
+    </plurals>
+    <plurals name="recognized_event_count">
+        <item quantity="other">ပွဲအစီအစဉ် %d ခု တွေ့ရှိသည်</item>
+    </plurals>
+    <plurals name="recognized_todo_count">
+        <item quantity="other">လုပ်စရာ %d ခု တွေ့ရှိသည်</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="other">အသိပေးချက်အသစ် %d ခု</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="other">%d ရက် ကြာတိုင်း</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="other">%d လ ကြာတိုင်း</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="other">%d ပတ် ကြာတိုင်း</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="other">%d နှစ် ကြာတိုင်း</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="other">%d ရက် ကြာတိုင်း</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="other">%d ရက် တစ်ကြိမ် ပြန်ကျော့မည်</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="other">%s ရက် ကြာတိုင်း</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="other">%2$s လခြားတစ်ခါ %1$s တွင်</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="other">%2$s ပတ်ခြားတစ်ခါ %1$s တွင်</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="other">%d လ ကြာတိုင်း</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="other">%2$d လတစ်ကြိမ် %1$s တွင် ပြန်ကျော့ရန်</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="other">%2$s လခြားတစ်ခါ %1$s တွင်</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="other">%d ပတ် ကြာတိုင်း</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="other">%1$s တွင် %2$d ပတ် တစ်ကြိမ် ပြန်ကျော့မည်</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="other">%2$s ပတ်ခြားတစ်ခါ %1$s တွင်</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="other">%d နှစ် ကြာတိုင်း</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="other">%d နှစ် တစ်ကြိမ် ပြန်ကျော့မည်</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="other">%s နှစ်ခြားတစ်ခါ</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="other">သင့်တွင် %1$s နှင့် %2$s အကြား၌ အခြားပွဲစဉ် %3$d ခု ရှိသည်။</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="other">သင့်တွင် %1$s%2$s နှင့် %3$s%4$s အကြား၌ အခြားပွဲစဉ် %5$d ခု ရှိသည်။</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="other">ဤကာလအတွင်း အခြားပွဲစဉ် %1$d ခု</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="other">%1$s • %2$d ရက်အတွင်း</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="other">%1$s • %2$d ရက် အကြာက</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="other">ယခင်တစ်ပတ်တွင် သင် လုပ်စရာ %d ခု ပြီးထားသည်။</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="other">ယခုအချိန်ထိ လုပ်စရာ %d ခု ပြီးထားသည်။</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="other">လွန်ခဲ့သော %d</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="other">လွန်ခဲ့သော %d နာရီ</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="other">%d မိနစ် မတိုင်မီ</item>
+    </plurals>
+    <plurals name="similar_agenda_num_tips">
+        <item quantity="other">%d ထပ်နေသော ဖြစ်ရပ်များ</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="other">အကြံပြုထားသော ပွဲအစီအစဉ် %1$d ခု</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="other">ယနေ့ အကြံပြုထားသော ပွဲအစီအစဉ် %1$d ခု</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="other">အကြံပြုထားသော လုပ်စရာ %1$d ခု</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="other">ယနေ့လုပ်ရန် အကြံပြုချက် %1$d ခု</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="other">ဖြစ်စဉ် %d ခုကို ဖျက်မလား။</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="other">သတိပေးချက် %d ခု သတ်မှတ်ထားသည်။</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="other">%1$s • %2$d နှစ်ပတ်လည်</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="other">%2$d နှစ်မြောက် %1$s နှစ်ပတ်လည်ရောက်ရန်</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="other">%1$s • %2$d-နှစ်မြောက် နှစ်ပတ်လည်</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="other">"%1$s • %2$d-နှစ်မြောက် နှစ်ပတ်လည်
+ယနေ့မှစ၍ နောက်ရက်ပေါင်း"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="other">%1$s ၏မွေးနေ့ • %2$d ရက်အတွင်း</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="other">%1$s %2$d ပြည့်ပြီ</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="other">%1$s ၏ %2$d ပြည့်မွေးနေ့</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="other">"%1$s ၏ %2$d ပြည့်မွေးနေ့
+ယနေ့မှစ၍ နောက်ရက်ပေါင်း"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="other">%1$s %2$d ပြည့်ပြီ</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="other">လုပ်စရာ %1$s ခုကို ဤစက်၊ ကလောက်ဒ်နှင့် စင့်ခ်လုပ်ထားသော အခြားစက်များမှ အပြီးဖျက်ပါမည်။</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="other">လုပ်စရာ %1$s ခုကို ဖျက်မလား။</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="total_week">
+        <item quantity="other">%1$d ပတ်</item>
+    </plurals>
+</resources>

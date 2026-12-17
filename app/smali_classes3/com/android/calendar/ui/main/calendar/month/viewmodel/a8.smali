@@ -1,0 +1,56 @@
+.class public final synthetic Lcom/android/calendar/ui/main/calendar/month/viewmodel/a8;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Lgw/a;
+
+
+# instance fields
+.field public final synthetic a:Lcom/android/calendar/ui/main/calendar/month/viewmodel/c8;
+
+.field public final synthetic b:Lcom/android/calendar/ui/main/calendar/month/viewmodel/MonthFragmentViewModel;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/android/calendar/ui/main/calendar/month/viewmodel/c8;Lcom/android/calendar/ui/main/calendar/month/viewmodel/MonthFragmentViewModel;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/android/calendar/ui/main/calendar/month/viewmodel/a8;->a:Lcom/android/calendar/ui/main/calendar/month/viewmodel/c8;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lcom/android/calendar/ui/main/calendar/month/viewmodel/a8;->b:Lcom/android/calendar/ui/main/calendar/month/viewmodel/MonthFragmentViewModel;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final call()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/android/calendar/ui/main/calendar/month/viewmodel/a8;->a:Lcom/android/calendar/ui/main/calendar/month/viewmodel/c8;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lcom/android/calendar/ui/main/calendar/month/viewmodel/a8;->b:Lcom/android/calendar/ui/main/calendar/month/viewmodel/MonthFragmentViewModel;
+
+    .line 4
+    .line 5
+    invoke-static {v0, p0}, Lcom/android/calendar/ui/main/calendar/month/viewmodel/c8;->f(Lcom/android/calendar/ui/main/calendar/month/viewmodel/c8;Lcom/android/calendar/ui/main/calendar/month/viewmodel/MonthFragmentViewModel;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method

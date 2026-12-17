@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/preferences_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oplus="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="visible_settings_category" oplus:isPreferenceVisible="true" oplus:top_margin_type="small">
+        <com.android.calendar.oppo.preferences.CalendarSwitchColorPreference android:title="@string/information_folding" android:key="preferences_information_folding" android:defaultValue="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</androidx.preference.PreferenceScreen>

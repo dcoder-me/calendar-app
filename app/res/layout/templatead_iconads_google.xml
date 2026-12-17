@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="66.0dp" android:layout_height="wrap_content" android:layoutDirection="ltr"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/ad_media_view" android:layout_width="54.0dp" android:layout_height="54.0dp" />
+    <TextView android:textSize="@dimen/ad_dp_12" android:textColor="@color/ad_header_text_color" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/icon_ad_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:minHeight="16.0dp" android:maxLines="1" android:fontFamily="sans-serif-regular" />
+</LinearLayout>

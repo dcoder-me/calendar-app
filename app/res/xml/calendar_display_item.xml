@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/calendar_display_item"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oplus="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/settings_holidays" oplus:isPreferenceVisible="true" oplus:top_margin_type="small">
+        <com.coui.appcompat.preference.COUISwitchPreference android:persistent="true" android:title="@string/settings_holiday_v2" android:key="preferences_holiday" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:persistent="true" android:title="@string/display_international_holiday" android:key="preferences_holiday_international" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/settings_holidays" android:key="preference_holidays_category" android:summary="@string/settings_holidays_summary" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/settings_view_and_info" android:key="preferences_view_and_info" oplus:isPreferenceVisible="true" oplus:top_margin_type="small">
+        <com.coui.appcompat.preference.COUISwitchPreference android:persistent="true" android:title="@string/show_week_and_schedule" android:key="preferences_week_and_schedule" android:summary="@string/week_and_schedule_settings_des" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:persistent="true" android:title="@string/show_weather_info_v2" android:key="preferences_weather" android:summary="@string/show_weather_info_description" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/settings_subscription_and_recommend" oplus:isPreferenceVisible="true" oplus:top_margin_type="small">
+        <com.android.calendar.oppo.preferences.CalendarSwitchColorPreference android:title="@string/setting_subscribe_and_sync" android:key="preferences_subscribed_content" android:summary="@string/setting_subscribe_and_sync_msg_v2" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/setting_subscribe_and_recommendation" android:key="preferences_subscribed_recommend" android:summary="@string/setting_subscribe_and_recommendation_msg_v2" oplus:isPreferenceVisible="false" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/sub_app_recommend_title" android:key="preferences_app_recommend" android:summary="@string/sub_app_recommend_content" oplus:isPreferenceVisible="false" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/content_promotion" android:key="preferences_content_promotion" android:summary="@string/content_promotion_desc" oplus:isPreferenceVisible="false" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/show_more_holiday" android:key="preferences_more_holiday" android:summary="@string/show_more_holiday_desc" oplus:isPreferenceVisible="false" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:persistent="true" android:title="@string/information_flow_recommendation_switch" android:key="preferences_information_flow_recommendation" android:summary="@string/information_flow_recommendation_switch_sub" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/settings_other_calendar" android:key="preference_other_calendar_category" android:summary="@string/settings_other_calendar_summary" />
+        <com.android.calendar.oppo.preferences.CalendarSwitchColorPreference android:title="@string/export_personal_service" android:key="preferences_content_service" android:summary="@string/export_personal_open_tips" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="visible_settings_category" oplus:top_margin_type="small" />
+</androidx.preference.PreferenceScreen>

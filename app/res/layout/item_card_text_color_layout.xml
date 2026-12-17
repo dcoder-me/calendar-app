@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/fl_view" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coloros.calendar.widget.CardCircleColorView android:id="@id/color_view" android:layout_width="@dimen/dp_36" android:layout_height="@dimen/dp_36" android:layout_marginEnd="@dimen/dp_14" app:slide_color_list="@array/card_text_color_list" />
+    <View android:layout_gravity="center_vertical" android:id="@id/view_line" android:background="@color/color_1A000000" android:layout_width="1.0dp" android:layout_height="@dimen/dp_22" android:layout_marginEnd="@dimen/dp_14" />
+</LinearLayout>

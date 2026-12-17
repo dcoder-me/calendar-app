@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/same_day" android:layout_width="match_parent" android:layout_height="wrap_content" android:contentDescription="@string/same_day_reminder" android:paddingStart="@dimen/dp_16" android:paddingEnd="@dimen/dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/same_day_reminder" android:layout_weight="1.0" style="@style/Horizontal_ListItem_Title" />
+    <androidx.appcompat.widget.SwitchCompat android:id="@id/same_day_switch" android:paddingTop="@dimen/dp_11" android:paddingBottom="@dimen/dp_12" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

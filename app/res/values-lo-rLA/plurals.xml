@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="other">ໃນ %s ມື້</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="other">%s ມື້ກ່ອນນີ້</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="other">ສິ້ນສຸດຫຼັງຈາກ %d ເຫດການເກີດຂຶ້ນ</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="other">ຫຼັງຈາກການເກີດຂຶ້ນ %s ຄັ້ງ</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="other">ສາມາດເລືອກໄດ້ບໍ່ເກີນ %1$s ລາຍການໃນແຕ່ລະຄັ້ງ</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="other">ເລືອກແລ້ວ %1$s ລາຍການ</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="other">ລຶບ %d ຂໍ້ຄວາມ</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="other">ເລືອກ %d ລາຍຊື່ຕິດຕໍ່ແລ້ວ</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="other">%1$s ‧ %2$d ເດືອນ</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="other">%1$s ‧ %2$d ປີ</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="other">ວັນ​ຄົບ​ຮອບ %s</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="other">%1$s ‧ %2$d ປີ</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="other">ວັນເກີດ %1$s ‧ %2$d</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="other">ວັນ​ຄົບ​ຮອບ %1$s ‧ %2$d</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="other">ມື້ກ່ອນນີ້</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="other">%s ມື້</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="other">ໜ້າທີ %1$d ຈາກ %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="other">%1$s ‧ In %2$d ມື້</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="other">ມື້</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="other">%d ມື້</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="other">%d ເຫດການຈະຖືກລຶບຢ່າງຖາວອນ.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="other">ລຶບ %1$s ສິ່ງ​ທີ່ຕ້ອງ​ເຮັດ​ບໍ?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="other">%1$s ສິ່ງທີ່ຕ້ອງເຮັດຈະຖືກລຶບຢ່າງຖາວອນ.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="other">ຫຼັງຈາກການເກີດຂຶ້ນ %d ຄັ້ງ</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="other">ເປັນຈຳ​ນວນ %d ຄັ້ງ</item>
+    </plurals>
+    <plurals name="events_widget_unit_events">
+        <item quantity="other">%s ເຫດການ</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="other">ເຊີນ %d ແລ້ວ</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="other">%d ຊົ່ວໂມງ</item>
+    </plurals>
+    <plurals name="image_size_not_supported_over_n_mb">
+        <item quantity="other">ບໍ່ຮອງຮັບຮູບທີ່ມີຂະໜາດໃຫຍ່ກວ່າ %d MB</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="other">ເລືອກ %d ແລ້ວ</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="other">ເລືອກແລ້ວ %d ລາຍການ</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="other">%d ຄົນ</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="other">%d ນາທີ</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="other">%1$d ສິ່ງທີ່ຕ້ອງເຮັດ</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="other">ບໍ່​ມີ​ເຫດ​ການ​ໃນ %d ມື້</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="other">ການເກີດຂຶ້ນ %d ຄັ້ງ</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="other">ວັນເກີດ %s</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="other">ກຳ​ລັງ​ສະ​ແດງ %d ມື້</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="other">ກ່ອນ %d ມື້</item>
+    </plurals>
+    <plurals name="recognized_event_count">
+        <item quantity="other">ພົບ %d ເຫດການ</item>
+    </plurals>
+    <plurals name="recognized_todo_count">
+        <item quantity="other">ພົບ %d ລາຍການທີ່ຕ້ອງເຮັດ</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="other">%d ການແຈ້ງເຕືອນໃໝ່</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="other">ທຸກໆ %d ມື້</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="other">ທຸກໆ %d ເດືອນ</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="other">ທຸກໆ %d ອາທິດ</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="other">ທຸກໆ %d ປີ</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="other">ທຸກໆ %d ມື້</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="other">ເຮັດຊໍ້າຄືນທຸກໆ %d ມື້</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="other">ທຸກໆ %s ມື້</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="other">ທຸກໆ %2$s ເດືອນທີ່ເວລາ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="other">ທຸກໆ %2$s ອາທິດທີ່ເວລາ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="other">ທຸກໆ %d ເດືອນ</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="other">ເຮັດຊໍ້າຄືນທຸກໆ %2$d ເດືອນໃນ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="other">ທຸກໆ %2$s ເດືອນທີ່ເວລາ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="other">ທຸກໆ %d ອາທິດ</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="other">ເຮັດຊໍ້າຄືນທຸກໆ %2$d ອາທິດໃນ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="other">ທຸກໆ %2$s ອາທິດທີ່ເວລາ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="other">ທຸກໆ %d ປີ</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="other">ເຮັດຊໍ້າຄືນທຸກໆ %d ປີ</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="other">ທຸກໆ %s ປີ</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="other">ທ່ານມີ %3$d ເຫດການອື່ນໆ ລະຫວ່າງ %1$s ແລະ %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="other">ທ່ານມີ %5$d ເຫດການອື່ນໆ ລະຫວ່າງ %1$s %2$s ແລະ %3$s %4$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="other">%1$d ເຫດການອື່ນໆ ໃນຊ່ວງເວລານີ້</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="other">%1$s • ໃນ %2$d ມື້</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="other">%1$s • %2$d ມື້ທີ່ຜ່ານມາ</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="other">ທ່ານ​ເຮັດ %d ສິ່ງ​ຕ້ອງ​ເຮັດ​ໃນ​ອາ​ທິດ​ທີ່​ຜ່ານ​ມາສຳ​ເລັດ​ແລ້ວ.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="other">ທ່ານ​ໄດ້​ເຮັດ %d ສິ່ງ​ຕ້ອງ​ເຮັດ​ຮອດ​ດຽວ​ນີ້​ສຳ​ເລັດ​ແລ້ວ.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="other">%d ມື້​ກ່ອນ</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="other">%d ຊົ່ວ​ໂມງ​ກ່ອນ</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="other">%d ນາ​ທີ​ກ່ອນ</item>
+    </plurals>
+    <plurals name="similar_agenda_num_tips">
+        <item quantity="other">%d ເຫດການຊໍ້າກັນ</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="other">%1$d ເຫດການທີ່ແນະນໍາ</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="other">%1$d ເຫດການທີ່ແນະນຳໃນມື້ນີ້</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="other">%1$d ສິ່ງທີ່ຕ້ອງເຮັດທີ່ແນະນຳ</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="other">%1$d ສິ່ງທີ່ຕ້ອງເຮັດທີ່ແນະນຳໃນມື້ນີ້</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="other">ລຶບ %d ເຫດ​ການ​ບໍ?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="other">ຕັ້ງຄ່າການເຕືອນ %d ລາຍການແລ້ວ.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="other">ວັນ​ຄົບ​ຮອບ %1$s • %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="other">ຈົນ​ເຖິງວັນ​ຄົບ​ຮອບ %2$d ຂອງ %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="other">%1$s • ຄົບຮອບ %2$d ປີ</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="other">"%1$s • ຄົບຮອບ %2$dປີ
+ມື້ນັບຈາກຕອນນີ້"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="other">ວັນເກີດຂອງ %1$s • ໃນ %2$d ວັນ</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="other">%1$s ຄົບ​ຮອບ %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="other">%1$s ຈະມີອາຍຸຄົບ %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="other">"%1$s ຈະມີອາຍຸຄົບ %2$d
+ມື້ນັບຈາກຕອນນີ້"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="other">%1$s ຄົບ​ຮອບ %2$d</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="other">%1$s ສິ່ງທີ່ຕ້ອງເຮັດຈະຖືກລຶບອອກຢ່າງຖາວອນ​ຈາກອຸປະກອນເຄື່ອງນີ້, ຄລາວ ແລະ ອຸປະກອນທີ່ຊິງຄ໌​ອື່ນໆ.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="other">ລຶບ %1$s ສິ່ງ​ທີ່ຕ້ອງ​ເຮັດ​ບໍ?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="total_week">
+        <item quantity="other">%1$d ອາທິດ</item>
+    </plurals>
+</resources>

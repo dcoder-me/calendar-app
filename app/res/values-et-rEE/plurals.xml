@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">%s päevaga</item>
+        <item quantity="other">%s päevaga</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s päeva tagasi</item>
+        <item quantity="other">%s päeva tagasi</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">Lõpeta pärast %d korda</item>
+        <item quantity="other">Lõpeta pärast %d korda</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">Pärast %s esinemiskorda</item>
+        <item quantity="other">Pärast %s esinemiskorda</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Korraga saab valida kuni %1$s üksust</item>
+        <item quantity="other">Korraga saab valida kuni %1$s üksust</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">%1$s on valitud</item>
+        <item quantity="other">%1$s on valitud</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">Kustuta %d sõnum</item>
+        <item quantity="other">Kas kustutada %d sõnumit</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">%s kontakt valitud</item>
+        <item quantity="other">%d kontakti valitud</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d kuu</item>
+        <item quantity="other">%1$s ‧ %2$d kuud</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d aasta</item>
+        <item quantity="other">%1$s ‧ %2$d aastat</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s aastapäev</item>
+        <item quantity="other">%s aastapäev</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d aasta vana</item>
+        <item quantity="other">%1$s ‧ %2$d aastat vana</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d sünnipäev</item>
+        <item quantity="other">%1$s ‧ %2$d sünnipäev</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d aastapäev</item>
+        <item quantity="other">%1$s ‧ %2$d aastapäev</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">päeva tagasi</item>
+        <item quantity="other">päeva tagasi</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s päev</item>
+        <item quantity="other">%s päeva</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Leht %1$d/%2$d</item>
+        <item quantity="other">Leht %1$d/%2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ %2$d päevaga</item>
+        <item quantity="other">%1$s ‧ %2$d päevaga</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">päev</item>
+        <item quantity="other">päeva</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d päev</item>
+        <item quantity="other">%d päeva</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d sündmus kustutatakse jäädavalt.</item>
+        <item quantity="other">%d sündmust kustutatakse jäädavalt.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">Kustutan %1$s ülesande?</item>
+        <item quantity="other">Kustutan %1$s ülesannet?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s sündmus kustutatakse jäädavalt.</item>
+        <item quantity="other">%1$s sündmust kustutatakse jäädavalt.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">Pärast %d esinemiskorda</item>
+        <item quantity="other">Pärast %d esinemiskorda</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d kord</item>
+        <item quantity="other">%d korda</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d kutsutud</item>
+        <item quantity="other">%d kutsutud</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d tund</item>
+        <item quantity="other">%d tundi</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d valitud</item>
+        <item quantity="other">%d valitud</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d valitud</item>
+        <item quantity="other">%d valitud</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d inimene</item>
+        <item quantity="other">%d inimest</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d minut</item>
+        <item quantity="other">%d minutit</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d ülesanne</item>
+        <item quantity="other">%1$d ülesannet</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">%d päeval puuduvad sündmused</item>
+        <item quantity="other">%d päeval puuduvad sündmused</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d sündmus</item>
+        <item quantity="other">%d sündmust</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">Sünnipäev %s</item>
+        <item quantity="other">Sünnipäev %s</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">Näitab %d päeva</item>
+        <item quantity="other">Näitab %d päeva</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d päeva enne, kell</item>
+        <item quantity="other">%d päeva enne, kell</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d uus teavitus</item>
+        <item quantity="other">%d uut teavitust</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Iga päev</item>
+        <item quantity="other">Iga %d päeva järel</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Iga kuu</item>
+        <item quantity="other">Iga %d kuu järel</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Iga nädal</item>
+        <item quantity="other">Iga %d nädala järel</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Iga aasta</item>
+        <item quantity="other">Iga %d aasta järel</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Iga päev</item>
+        <item quantity="other">Iga %d päeva järel</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Korda iga päev</item>
+        <item quantity="other">Korda iga %d päeva tagant</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">Iga %s päeva järel</item>
+        <item quantity="other">Iga %s päeva järel</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">Iga %2$s kuu järel %1$s</item>
+        <item quantity="other">Iga %2$s kuu järel %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">Iga %2$s nädala järel %1$s</item>
+        <item quantity="other">Iga %2$s nädala järel %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Iga kuu</item>
+        <item quantity="other">Iga %d kuu järel</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Korda iga kuu %1$s</item>
+        <item quantity="other">Korda iga %2$d kuu %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">Iga %2$s kuu järel %1$s</item>
+        <item quantity="other">Iga %2$s kuu järel %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Iga nädal</item>
+        <item quantity="other">Iga %d nädala järel</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Korda iga %1$s</item>
+        <item quantity="other">Korda iga %2$d nädala %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">Iga %2$s nädala järel %1$s</item>
+        <item quantity="other">Iga %2$s nädala järel %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Iga aasta</item>
+        <item quantity="other">Iga %d aasta järel</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Korda iga aasta</item>
+        <item quantity="other">Korda iga %d aasta tagant</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">Iga %s aasta järel</item>
+        <item quantity="other">Iga %s aasta järel</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">Teil on %3$d muu sündmus %1$s ja %2$s vahel.</item>
+        <item quantity="other">Teil on %3$d muud sündmust %1$s ja %2$s vahel.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">Teil on %5$d muu sündmus %1$s %2$s ja %3$s %4$s vahel.</item>
+        <item quantity="other">Teil on %5$d muud sündmust %1$s %2$s ja %3$s %4$s vahel.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">%1$d muu sündmus selles ajavahemikus</item>
+        <item quantity="other">%1$d muud sündmust selles ajavahemikus</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • %2$d päeva pärast</item>
+        <item quantity="other">%1$s • %2$d päeva pärast</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • %2$d päev tagasi</item>
+        <item quantity="other">%1$s • %2$d päeva tagasi</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">Täitsite eelmisel nädalal %d ülesannet.</item>
+        <item quantity="other">Täitsite eelmisel nädalal %d ülesannet.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">Olete seni täitnud %d ülesande.</item>
+        <item quantity="other">Olete seni täitnud %d ülesannet.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 päev varem</item>
+        <item quantity="other">%d päeva varem</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 tund varem</item>
+        <item quantity="other">%d tundi varem</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 minut varem</item>
+        <item quantity="other">%d minutit varem</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d soovitatud sündmus</item>
+        <item quantity="other">%1$d soovitatud sündmust</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d soovitatud sündmus täna</item>
+        <item quantity="other">%1$d soovitatud sündmust täna</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d soovitatud ülesanne</item>
+        <item quantity="other">%1$d soovitatud ülesannet</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d täna soovitatud ülesanne</item>
+        <item quantity="other">%1$d täna soovitatud ülesannet</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">Kas kustutada %d sündmus?</item>
+        <item quantity="other">Kas kustutada %d sündmust?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">%d meeldetuletus on seadistatud.</item>
+        <item quantity="other">%d meeldetuletust on seadistatud.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d aastapäev</item>
+        <item quantity="other">%1$s • %2$d aastapäev</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">Kuni jõuab kätte %2$d aastapäev (%1$s)</item>
+        <item quantity="other">Kuni jõuab kätte %2$d aastapäev (%1$s)</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d-aastapäev</item>
+        <item quantity="other">%1$s • %2$d-aastapäev</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d-aastapäev
+Päeva tänasest"</item>
+        <item quantity="other">"%1$s • %2$d-aastapäev
+Päeva tänasest"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">Isiku %1$s sünnipäev • %2$d päeva pärast</item>
+        <item quantity="other">Isiku %1$s sünnipäev • %2$d päeva pärast</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s saab %2$d</item>
+        <item quantity="other">%1$s saab %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s saab %2$d</item>
+        <item quantity="other">%1$s saab %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s saab %2$d
+Päeva tänasest"</item>
+        <item quantity="other">"%1$s saab %2$d
+Päeva tänasest"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s saab %2$d</item>
+        <item quantity="other">%1$s saab %2$d</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s ülesanne kustutatakse seadmest, pilvest ja muudest sünkroonitud seadmetest püsivalt.</item>
+        <item quantity="other">%1$s ülesannet kustutatakse seadmest, pilvest ja muudest sünkroonitud seadmetest püsivalt.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">Kustutan %1$s ülesande?</item>
+        <item quantity="other">Kustutan %1$s ülesannet?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/calendar_group_list_selector_item" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.imageview.COUIRoundImageView android:id="@id/tab_image" android:visibility="gone" android:layout_width="@dimen/dp_36" android:layout_height="@dimen/dp_36" android:scaleType="centerCrop" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dp_24" android:layout_alignParentStart="true" app:couiBorderRadius="@dimen/dp_8" app:couiType="circle" />
+    <RelativeLayout android:id="@id/tab_text_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dp_75" android:layout_marginEnd="@dimen/dp_62">
+        <TextView android:textSize="16.0sp" android:textColor="@color/calendar_common_text_normal_color" android:ellipsize="end" android:id="@id/tab_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/coui_preference_secondary_text_color" android:ellipsize="end" android:id="@id/tab_desc" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:maxLines="1" android:layout_below="@id/tab_title" />
+    </RelativeLayout>
+    <ImageView android:id="@id/tab_arrow" android:visibility="gone" android:layout_width="7.799988dp" android:layout_height="13.599976dp" android:src="@drawable/item_end_arrow" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/dp_24" android:layout_alignParentEnd="true" />
+    <View android:id="@id/tab_cover" android:background="#bcffffff" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.coui.appcompat.couiswitch.COUISwitch android:id="@id/tab_switch" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="@dimen/dp_36" android:layout_height="@dimen/dp_22" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/dp_24" android:layout_alignParentEnd="true" />
+</RelativeLayout>

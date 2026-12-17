@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:tint="?couiColorPressBackground"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <size android:height="@dimen/px_month_widget_item_holiday_width" android:width="@dimen/px_month_widget_item_holiday_width" />
+    <corners android:radius="@dimen/dp_3" />
+    <solid android:color="@color/month_widget_today_item_color" />
+</shape>

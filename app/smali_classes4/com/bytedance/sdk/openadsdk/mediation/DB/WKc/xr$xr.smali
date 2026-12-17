@@ -1,0 +1,19 @@
+.class public interface abstract Lcom/bytedance/sdk/openadsdk/mediation/DB/WKc/xr$xr;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/bytedance/sdk/openadsdk/mediation/DB/WKc/xr;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "xr"
+.end annotation
+
+
+# virtual methods
+.method public abstract QF(Ljava/lang/String;Z)V
+.end method

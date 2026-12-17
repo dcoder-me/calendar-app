@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center_vertical" android:padding="@dimen/dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/picker_view_wrapper" android:background="@drawable/shape_circle_stroke_black" android:clipChildren="false" android:clipToPadding="false" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layoutDirection="locale" android:forceDarkAllowed="false">
+        <com.android.calendar.ui.widget.TriangleShape android:id="@id/animated_picker_icon" android:layout_width="8.0dp" android:layout_height="6.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

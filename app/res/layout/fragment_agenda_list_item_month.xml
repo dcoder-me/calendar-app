@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_8" android:layout_marginBottom="@dimen/dp_12" android:layout_marginStart="@dimen/dp_32" android:layout_marginEnd="@dimen/dp_32"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/month_main_text_color_new" android:ellipsize="end" android:id="@id/tvYearMonth" android:paddingTop="@dimen/dp_12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:fontFamily="sans-serif-medium" android:layout_marginEnd="@dimen/dp_8" android:layout_toStartOf="@id/tvLunar" android:layout_alignParentStart="true" style="@style/AlignmentStartStyle" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/month_main_text_color_new" android:ellipsize="end" android:id="@id/tvLunar" android:paddingTop="@dimen/dp_12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:fontFamily="sans-serif-medium" android:layout_alignParentEnd="true" style="@style/AlignmentEndStyle" />
+</RelativeLayout>

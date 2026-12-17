@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/fragment_investment_calendar_0" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.donkingliang.consecutivescroller.ConsecutiveScrollerLayout android:id="@id/scroll_view" android:tag="binding_1" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:forceDarkAllowed="false">
+        <com.android.calendar.ui.widget.ConstellationNestedScrollView android:id="@id/constellation_info_scroll" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/constellation_info_layout" android:background="@drawable/investment_item_round_background" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_16" android:layout_marginEnd="@dimen/dimen_16" android:forceDarkAllowed="false">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_6" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/toggle_fate_layout" android:tag="binding_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dp_16" android:paddingEnd="@dimen/dp_16" app:layout_constraintTop_toBottomOf="@id/recycler_view">
+                    <View android:id="@id/divider" android:tag="binding_3" android:background="@color/investment_recycle_item_divider_color" android:layout_width="match_parent" android:layout_height="@dimen/toolbar_divider_height" app:layout_constraintTop_toBottomOf="@id/date" />
+                    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/divider">
+                        <TextView android:textSize="@dimen/sp_14" android:textColor="@color/investment_recycle_item_content_color" android:id="@id/toggle_fate_detail" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" android:fontWeight="500" android:paddingVertical="@dimen/dp_12" />
+                        <ImageView android:id="@id/img_triangle" android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/guoxin_page_show_detail_arrow_down" />
+                    </LinearLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.android.calendar.ui.widget.ConstellationNestedScrollView>
+        <com.android.calendar.ui.widget.ConstellationNestedScrollView android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/fate_layout" android:background="@drawable/constellation_round_background" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/dp_16" android:paddingHorizontal="@dimen/dp_16">
+                <View android:background="@color/constellation_divider_color" android:layout_width="match_parent" android:layout_height="@dimen/toolbar_divider_height" android:layout_marginTop="@dimen/dp_12" />
+            </LinearLayout>
+        </com.android.calendar.ui.widget.ConstellationNestedScrollView>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dp_30" android:paddingEnd="@dimen/dp_30">
+            <TextView android:textSize="@dimen/sp_12" android:textColor="@color/investment_pager_tips_text_color" android:gravity="start" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16" android:layout_marginBottom="@dimen/dp_16" android:text="@string/investment_pager_tips" android:fontFamily="sans-serif-regular" android:textFontWeight="400" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/web_title_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/sp_16" android:textColor="@color/investment_recycle_item_title_color" android:id="@id/tv_web_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_24" android:text="@string/information_flow_recommend" android:fontFamily="sans-serif-medium" android:layout_marginStart="@dimen/dp_24" android:layout_marginEnd="@dimen/dp_24" />
+        </LinearLayout>
+        <WebView android:id="@id/webView" android:background="@color/transparent" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/dp_12" android:textColor="#4dffffff" android:gravity="center_horizontal" android:layout_gravity="center" android:id="@id/tv_source" android:tag="binding_6" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_24" android:layout_marginBottom="@dimen/dp_16" android:text="" />
+        </LinearLayout>
+    </com.donkingliang.consecutivescroller.ConsecutiveScrollerLayout>
+    <FrameLayout android:id="@id/abnormal_view" android:tag="binding_7" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.percentlayout.widget.PercentFrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_no_content_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_marginTopPercent="25.0%">
+                <com.oplus.anim.EffectiveAnimationView android:id="@id/img" android:tag="binding_8" android:layout_width="@dimen/empty_iv_w" android:layout_height="@dimen/empty_iv_h" android:layout_centerInParent="true" android:forceDarkAllowed="false" />
+                <TextView android:textSize="@dimen/dp_16" android:textColor="@color/investment_error_state_text_color" android:id="@id/abnormal_title" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="match_parent" />
+            </LinearLayout>
+        </androidx.percentlayout.widget.PercentFrameLayout>
+    </FrameLayout>
+    <com.coui.appcompat.floatingactionbutton.COUIFloatingButton android:layout_gravity="end|bottom" android:id="@id/fb_to_top" android:background="@color/transparent" android:visibility="gone" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/color_floating_button_activity_main_floating_button_margin_bottom" android:layout_marginEnd="@dimen/color_floating_button_activity_main_floating_button_margin_end" android:transitionName="shared_element_end_root" android:elevation="5.0dp" android:forceDarkAllowed="false" app:fabNeedElevation="false" app:mainFloatingButtonBackgroundColor="@color/white" app:mainFloatingButtonSrc="@drawable/color_floating_button_icon_top" />
+</FrameLayout>

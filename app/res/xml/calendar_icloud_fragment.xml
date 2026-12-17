@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen oplus:title="@string/icloud"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:oplus="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory oplus:isFirstCategory="true">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/import_icloud_schedules_from_caldav_account" android:key="cal_dav_account" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/import_icloud_schedules_from_url" android:key="url_calendar" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIBottomPreference />
+</PreferenceScreen>

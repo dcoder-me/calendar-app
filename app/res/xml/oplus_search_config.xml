@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search-infos>
+    <version>20250307</version>
+    <info>
+        <index_key>key_export_calendar_setting</index_key>
+        <index_title>@string/search_info_title</index_title>
+        <index_keywords>@string/app_label,@string/search_info_title </index_keywords>
+        <index_screen_title>@string/app_label;@string/search_info_title </index_screen_title>
+        <index_target_package>com.oplus.calendar</index_target_package>
+        <index_target_action>oplus.intent.action.APPLICATION_INFO_CALENDAR_SETTINGS_ENTRANCE</index_target_action>
+        <enable_locale>export</enable_locale>
+    </info>
+</search-infos>

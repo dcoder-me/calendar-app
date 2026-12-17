@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_34"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/events_widget_item" android:paddingBottom="@dimen/dp_5" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:layout_gravity="center_vertical" android:id="@id/event_line_icon" android:layout_width="1.3299866dp" android:layout_height="@dimen/dp_24" android:layout_marginStart="@dimen/dp_2_33" android:layout_marginEnd="@dimen/dp_2_33" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/dp_16">
+            <FrameLayout android:id="@id/event_circle_icon_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/tv_title" android:layout_alignBottom="@id/tv_title">
+                <TextView android:layout_gravity="center" android:id="@id/event_circle_icon" android:layout_width="5.98999dp" android:layout_height="5.98999dp" />
+            </FrameLayout>
+            <TextView android:textSize="11.0sp" android:textColor="@color/week_events_month_color" android:ellipsize="end" android:gravity="start" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="sans-serif" android:textDirection="locale" android:textAlignment="viewStart" android:layout_marginStart="@dimen/dp_6" android:layout_toEndOf="@id/event_circle_icon_container" />
+            <TextView android:textSize="@dimen/sp_9" android:textColor="@color/events_widget_date_item_text_color" android:ellipsize="end" android:id="@id/tv_event_time" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:layout_below="@id/tv_title" android:fontFamily="sans-serif-regular" android:layout_alignStart="@id/tv_title" />
+        </RelativeLayout>
+    </LinearLayout>
+</FrameLayout>

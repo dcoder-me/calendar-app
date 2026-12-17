@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coloros.calendar.foundation.utillib.widget.MonthListSelectedItemLayout android:id="@id/item_todo_layout" android:tag="layout/item_todo_month_0" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp_8" android:layout_marginHorizontal="@dimen/coui_preference_card_margin_horizontal" app:couiCardListHorizontalMargin="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:orientation="horizontal" android:id="@id/todo_root_view" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_68">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_12" android:layout_marginBottom="@dimen/dimen_12">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/dp_8" android:layout_toStartOf="@id/todo_check_box_ff">
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dp_12" android:layout_marginEnd="@dimen/dp_12" android:layout_toStartOf="@id/todo_star_tag" android:layout_toEndOf="@id/todo_line_view">
+                    <View android:id="@id/todo_line_view" android:tag="binding_2" android:background="@drawable/bg_event_line_v2" android:layout_width="@dimen/dp_3" android:layout_height="match_parent" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dp_12">
+                        <com.coui.appcompat.textview.COUITextView android:textSize="@dimen/sp_16" android:textColor="@color/black_90" android:ellipsize="end" android:id="@id/todo_name" android:tag="binding_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:fontFamily="sans-serif-medium" android:textDirection="locale" />
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/parent_sub_content" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_2">
+                            <ImageView android:id="@id/ic_task_reminder" android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_task_reminder" android:layout_marginEnd="@dimen/dp_4" />
+                            <com.coui.appcompat.textview.COUITextView android:textSize="@dimen/sp_14" android:textColor="@color/black_55" android:ellipsize="end" android:id="@id/todo_time" android:tag="binding_6" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+                <View android:id="@id/todo_star_tag" android:tag="binding_7" android:background="@drawable/ic_todo_select_priority" android:visibility="invisible" android:layout_width="@dimen/dp_14" android:layout_height="@dimen/dp_14" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <LinearLayout android:gravity="center" android:id="@id/todo_check_box_ff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/dp_16" android:layout_alignParentEnd="true">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/todo_check_box_list" android:tag="binding_8" android:background="@null" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </RelativeLayout>
+    </FrameLayout>
+</com.coloros.calendar.foundation.utillib.widget.MonthListSelectedItemLayout>

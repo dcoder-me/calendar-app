@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/cardBackground"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:layout_width="@dimen/dp_18" android:layout_height="@dimen/dp_18" android:src="@drawable/ic_history_today" />
+        <TextView android:textSize="@dimen/dp_12" android:textColor="@color/label_calendar_text_color_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/history_today_cn" android:fontFamily="sans-serif" android:textAlignment="viewStart" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/dp_16" android:textColor="@color/calendar_month_agendas_type_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_12" android:text="@string/today_in_history_title_message" android:fontFamily="sans-serif-medium" />
+    <TextView android:textSize="@dimen/dp_12" android:textColor="@color/calendar_month_agendas_type_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_4" android:text="@string/today_in_history_message" android:fontFamily="sans-serif" android:textAlignment="viewStart" />
+</LinearLayout>

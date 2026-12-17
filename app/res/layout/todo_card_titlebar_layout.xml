@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/title_bar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/toolbar_top_margin" android:alpha="0.0" android:layout_marginHorizontal="@dimen/toolbar_horizontal_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/back" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginRight="20.0dp" android:src="@drawable/ic_back_black" android:contentDescription="@string/back_description" />
+    <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/color_FFFFFF_single" android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/todo_list_title" android:textFontWeight="700" />
+</LinearLayout>

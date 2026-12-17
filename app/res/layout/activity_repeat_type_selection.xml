@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/root_view" android:tag="layout/activity_repeat_type_selection_0" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/content_view" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.recyclerview.widget.COUIRecyclerView android:tag="binding_1" android:background="@drawable/bg_shape_white_round_20" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_16" android:layout_marginTop="@dimen/dp_12" android:layout_marginRight="@dimen/dp_16" android:nestedScrollingEnabled="false" android:forceDarkAllowed="false" />
+        </LinearLayout>
+    </LinearLayout>
+    <include android:id="@id/appbar" layout="@layout/coui_appbar_with_divider_layout" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

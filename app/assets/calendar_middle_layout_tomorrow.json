@@ -1,0 +1,18 @@
+{
+  "type": "constraint",
+  "layout_width": "match_parent",
+  "layout_height": "match_parent",
+  "id": "parent",
+  "child": [
+    {
+      "type": "calendarCustomMiddleCardView",
+      "id": "quick_card_middle_tomorrow",
+      "layout_width": "match_parent",
+      "layout_height": "match_parent",
+      "layout_constraintTop_toTopOf": "parent",
+      "layout_constraintStart_toStartOf": "parent",
+      "layout_constraintEnd_toEndOf": "parent",
+      "layout_constraintBottom_toBottomOf": "parent"
+    }
+  ]
+}

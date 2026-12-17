@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oplus="http://schemas.android.com/apk/res-auto">
+    <com.android.calendar.ui.main.mine.AddCalendarPreferenceCategory android:key="calendar_classify" android:summary="@string/subscribe_import_events" oplus:iconSpaceReserved="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="calendar_more" oplus:isShowIcon="false" />
+    <com.android.calendar.ui.main.mine.HelpPreference android:key="import_help" />
+    <com.coui.appcompat.preference.COUIBottomPreference />
+</PreferenceScreen>

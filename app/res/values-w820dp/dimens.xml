@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="activity_horizontal_margin">64.0dp</dimen>
+    <dimen name="suggest_bottom_padding_horizontal">276.0dp</dimen>
+    <dimen name="tab_todo_suggest_padding_horizontal">274.0dp</dimen>
+</resources>

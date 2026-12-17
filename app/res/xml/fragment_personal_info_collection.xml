@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/app_label"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/personal_info_collection_user_basic_info" android:key="pref_category_user_basic_info" app:isFirstCategory="true">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/personal_info_phone_number_or_other" android:key="@string/key_pref_collection_info_user_phone" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/personal_info_collection_user_network_identity" android:key="pref_category_user_network_identity">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/personal_info_collection_email_address" android:key="@string/key_pref_collection_info_email_address" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/personal_info_address">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/personal_info_address_longtitude_new" android:key="@string/key_pref_collection_info_locate" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/personal_info_contacts">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/personal_info_contacts" android:key="@string/key_personal_contacts" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/personal_info_collection_exchange_information">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/personal_info_message_content" android:key="@string/key_personal_sms" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/personal_info_logs">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/personal_info_logs_record" android:key="@string/key_personal_logs" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/personal_info_device">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/personal_info_device_duid" android:key="@string/key_pref_collection_info_duid" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/personal_info_device_ouid" android:key="@string/key_pref_collection_info_ouid" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/personal_info_device_brand" android:key="@string/key_pref_collection_info_brand" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/personal_info_device_model" android:key="@string/key_pref_collection_device_model" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/personal_info_device_os_version" android:key="@string/key_pref_collection_info_os_version" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/personal_info_files">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/personal_info_file_music" android:key="@string/key_personal_media_data" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/personal_info_uploaded_image_data" android:key="@string/key_personal_uploaded_image_data" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/personal_info_app_data">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/personal_info_app_error_log" android:key="@string/key_personal_app_error_log" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/personal_info_report_data" android:key="@string/key_personal_app_report_data" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/personal_infofeedback_data" android:key="@string/key_personal_app_feedback" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</androidx.preference.PreferenceScreen>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:id="@id/root_view" android:tag="layout/activity_default_reminder_time_0" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/content_view" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:background="@drawable/bg_shape_white_round_20" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/dp_12" android:layout_marginStart="@dimen/dp_16" android:layout_marginEnd="@dimen/dp_16" android:forceDarkAllowed="false">
+                <com.coloros.calendar.widget.ReminderTimeView android:gravity="center_vertical" android:tag="binding_1" android:background="@drawable/calendar_group_list_selector_top_round_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_50" />
+                <View android:background="?couiColorDivider" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_3" android:layout_marginStart="@dimen/dp_16" android:layout_marginEnd="@dimen/dp_16" />
+                <com.coloros.calendar.widget.ReminderTimeView android:gravity="center_vertical" android:tag="binding_2" android:background="@drawable/calendar_group_list_selector_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_50" />
+                <View android:background="?couiColorDivider" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_3" android:layout_marginStart="@dimen/dp_16" android:layout_marginEnd="@dimen/dp_16" />
+                <com.coloros.calendar.widget.ReminderTimeView android:gravity="center_vertical" android:id="@id/bac" android:tag="binding_3" android:background="@drawable/calendar_group_list_selector_bottom_round_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_50" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <include android:id="@id/appbar" layout="@layout/appbar_with_divider_layout" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

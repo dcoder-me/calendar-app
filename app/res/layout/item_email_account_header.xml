@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:tag="layout/item_email_account_header_0" android:background="@drawable/calendar_group_list_selector_item" android:paddingTop="@dimen/dp_16" android:paddingBottom="@dimen/dp_6" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/left_drawer_header_height" android:paddingStart="@dimen/dp_24" android:paddingEnd="@dimen/dp_22"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/content_layout" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="@dimen/sp_12" android:textStyle="normal" android:textColor="@color/calendar_slide_menu_account_name_color" android:ellipsize="end" android:id="@id/header_name" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dp_10" />
+    </RelativeLayout>
+</LinearLayout>

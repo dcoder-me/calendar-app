@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/support_preference_category_layout_title_margin_start" android:paddingEnd="@dimen/support_preference_category_layout_title_margin_start" android:paddingVertical="@dimen/dp_59"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/sp_16" android:textColor="@color/black_40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/un_subscribe_holiday" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/sp_12" android:textColor="@color/black_40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/un_subscribe_holiday_card_desc" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/sp_16" android:textColor="?couiColorPrimary" android:id="@id/tv_subscribe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subscribe" android:paddingHorizontal="12.0dp" android:paddingVertical="@dimen/dp_4" />
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

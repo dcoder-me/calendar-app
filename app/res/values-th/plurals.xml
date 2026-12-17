@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">ใน %s วัน</item>
+        <item quantity="other">ใน %s วัน</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s วันที่แล้ว</item>
+        <item quantity="other">%s วันที่แล้ว</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">หยุดหลังจากทำซ้ำ %d ครั้ง</item>
+        <item quantity="other">หยุดหลังจากทำซ้ำ %d ครั้ง</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">หลังจากเกิดขึ้น %s ครั้ง</item>
+        <item quantity="other">หลังจากเกิดขึ้น %s ครั้ง</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">เลือกได้ไม่เกินครั้งละ %1$s รายการ</item>
+        <item quantity="other">เลือกได้ไม่เกินครั้งละ %1$s รายการ</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">เลือกแล้ว %1$s รายการ</item>
+        <item quantity="other">เลือกแล้ว %1$s รายการ</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">ลบ %d ข้อความ</item>
+        <item quantity="other">ลบ %d ข้อความ</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">เลือกผู้ติดต่อ %s รายการ</item>
+        <item quantity="other">เลือกผู้ติดต่อ %d รายการ</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d เดือน</item>
+        <item quantity="other">%1$s ‧ %2$d เดือน</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d ปี</item>
+        <item quantity="other">%1$s ‧ %2$d ปี</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">วันครบรอบ %s</item>
+        <item quantity="other">วันครบรอบครั้งที่ %s</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d ปี</item>
+        <item quantity="other">%1$s ‧ %2$d ปี</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">วันเกิด %1$s ‧ %2$d</item>
+        <item quantity="other">วันเกิด %1$s ‧ %2$d ปี</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">วันครบรอบ %1$s ‧ %2$d</item>
+        <item quantity="other">วันครบรอบ %1$s ‧ ครั้งที่ %2$d</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">วันที่ผ่านมา</item>
+        <item quantity="other">วันที่ผ่านมา</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s วัน</item>
+        <item quantity="other">%s วัน</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">หน้า %1$d จาก %2$d</item>
+        <item quantity="other">หน้า %1$d จาก %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ ใน %2$d วัน</item>
+        <item quantity="other">%1$s ‧ ใน %2$d วัน</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">วัน</item>
+        <item quantity="other">วัน</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d วัน</item>
+        <item quantity="other">%d วัน</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">กิจกรรม %d รายการจะถูกลบออกถาวร</item>
+        <item quantity="other">กิจกรรม %d รายการจะถูกลบออกถาวร</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">ลบรายการที่ต้องทำ %1$s รายการหรือไม่</item>
+        <item quantity="other">ลบรายการที่ต้องทำ %1$s รายการหรือไม่</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">รายการสิ่งที่ต้องทำ %1$s รายการจะถูกลบถาวร</item>
+        <item quantity="other">รายการสิ่งที่ต้องทำ %1$s รายการจะถูกลบถาวร</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">หลังจากเกิดขึ้น %d ครั้ง</item>
+        <item quantity="other">หลังจากเกิดขึ้น %d ครั้ง</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">จำนวน %d ครั้ง</item>
+        <item quantity="other">จำนวน %d ครั้ง</item>
+    </plurals>
+    <plurals name="events_widget_unit_events">
+        <item quantity="one"></item>
+        <item quantity="other">กิจกรรม %s รายการ</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">เชิญแล้ว %d คน</item>
+        <item quantity="other">เชิญแล้ว %d คน</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d ชั่วโมง</item>
+        <item quantity="other">%d ชั่วโมง</item>
+    </plurals>
+    <plurals name="image_size_not_supported_over_n_mb">
+        <item quantity="one">ไม่รองรับรูปภาพขนาดใหญ่กว่า %d MB</item>
+        <item quantity="other">ไม่รองรับรูปภาพขนาดใหญ่กว่า %d MB</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">เลือก %d รายการ</item>
+        <item quantity="other">เลือกไว้ %d รายการ</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">เลือกไว้ %d รายการ</item>
+        <item quantity="other">เลือกไว้ %d รายการ</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d คน</item>
+        <item quantity="other">%d คน</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d นาที</item>
+        <item quantity="other">%d นาที</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">การแจ้งเตือนใหม่ %d รายการ</item>
+        <item quantity="other">การแจ้งเตือนใหม่ %d รายการ</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">รายการสิ่งที่ต้องทำ %1$d รายการ</item>
+        <item quantity="other">%1$d สิ่งที่ต้องทำ</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">ไม่มีกิจกรรมใน %d วัน</item>
+        <item quantity="other">ไม่มีกิจกรรมใน %d วัน</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">เกิดขึ้น %d ครั้ง</item>
+        <item quantity="other">เกิดขึ้น %d ครั้ง</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">วันเกิด %s</item>
+        <item quantity="other">วันเกิดอายุครบ %s ปี</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">แสดง %d วัน</item>
+        <item quantity="other">แสดง %d วัน</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d วันก่อนหน้า เวลา</item>
+        <item quantity="other">%d วันก่อนหน้า เวลา</item>
+    </plurals>
+    <plurals name="recognized_event_count">
+        <item quantity="one">พบกิจกรรม %d รายการ</item>
+        <item quantity="other">พบกิจกรรม %d รายการ</item>
+    </plurals>
+    <plurals name="recognized_todo_count">
+        <item quantity="one">พบรายการสิ่งที่ต้องทำ %d รายการ</item>
+        <item quantity="other">พบรายการสิ่งที่ต้องทำ %d รายการ</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d การแจ้งเตือนรายการใหม่</item>
+        <item quantity="other">%d การแจ้งเตือนรายการใหม่</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">ทุกวัน</item>
+        <item quantity="other">ทุก %d วัน</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">ทุกเดือน</item>
+        <item quantity="other">ทุก %d เดือน</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">ทุกสัปดาห์</item>
+        <item quantity="other">ทุก %d สัปดาห์</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">ทุกปี</item>
+        <item quantity="other">ทุก %d ปี</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">ทุกวัน</item>
+        <item quantity="other">ทุก %d วัน</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">ทำซ้ำทุกวัน</item>
+        <item quantity="other">ทำซ้ำทุก %d วัน</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">ทุกๆ %s วัน</item>
+        <item quantity="other">ทุกๆ %s วัน</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">ทุกๆ %2$s เดือนในวันที่ %1$s</item>
+        <item quantity="other">ทุกๆ %2$s เดือนในวันที่ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">ทุก %2$s สัปดาห์ในวันที่ %1$s</item>
+        <item quantity="other">ทุก %2$s สัปดาห์ในวันที่ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">ทุกเดือน</item>
+        <item quantity="other">ทุก %d เดือน</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">ทำซ้ำทุกเดือนใน%1$s</item>
+        <item quantity="other">ทำซ้ำทุก %2$d เดือนเมื่อ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">ทุกๆ %2$s เดือนในวันที่ %1$s</item>
+        <item quantity="other">ทุกๆ %2$s เดือนในวันที่ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">ทุกสัปดาห์</item>
+        <item quantity="other">ทุก %d สัปดาห์</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">ทำซ้ำทุก%1$s</item>
+        <item quantity="other">ทำซ้ำทุก %2$d สัปดาห์ใน %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">ทุก %2$s สัปดาห์ในวันที่ %1$s</item>
+        <item quantity="other">ทุก %2$s สัปดาห์ในวันที่ %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">ทุกปี</item>
+        <item quantity="other">ทุก %d ปี</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">ทำซ้ำทุกปี</item>
+        <item quantity="other">ทำซ้ำทุก %d ปี</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">ทุกๆ %s ปี</item>
+        <item quantity="other">ทุกๆ %s ปี</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">คุณมีกิจกรรมอื่น %3$d รายการระหว่าง %1$s และ %2$s</item>
+        <item quantity="other">คุณมีกิจกรรมอื่น %3$d รายการระหว่าง %1$s และ %2$s</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">คุณมีกิจกรรมอื่น %5$d รายการระหว่าง %1$s %2$s และ %3$s %4$s</item>
+        <item quantity="other">คุณมีกิจกรรมอื่น %5$d รายการระหว่าง %1$s %2$s และ %3$s %4$s</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">กิจกรรมอื่น %1$d รายการในช่วงเวลานี้</item>
+        <item quantity="other">กิจกรรมอื่น %1$d รายการในช่วงเวลานี้</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • อีก %2$d วัน</item>
+        <item quantity="other">%1$s • ใน %2$d วัน</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • %2$d วันที่แล้ว</item>
+        <item quantity="other">%1$s • %2$d วันที่ผ่านมา</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">สัปดาห์ที่แล้วคุณได้ทำรายการสิ่งที่ต้องทำสำเร็จไป %d รายการ</item>
+        <item quantity="other">สัปดาห์ที่แล้วคุณได้ทำรายการสิ่งที่ต้องทำสำเร็จไป %d รายการ</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">จนถึงตอนนี้คุณทำรายการสิ่งที่ต้องทำสำเร็จไป %d รายการ</item>
+        <item quantity="other">จนถึงตอนนี้คุณทำรายการสิ่งที่ต้องทำสำเร็จไป %d รายการ</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 วันก่อน</item>
+        <item quantity="other">%d วันก่อน</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 ชั่วโมงก่อน</item>
+        <item quantity="other">%d ชั่วโมงก่อน</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 นาทีก่อน</item>
+        <item quantity="other">%d นาทีก่อน</item>
+    </plurals>
+    <plurals name="similar_agenda_num_tips">
+        <item quantity="one"></item>
+        <item quantity="other">เหตุการณ์ซ้ำ %d เหตุการณ์</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d กิจกรรมที่แนะนำ</item>
+        <item quantity="other">%1$d กิจกรรมที่แนะนำ</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">กิจกรรมแนะนำวันนี้ %1$d รายการ</item>
+        <item quantity="other">กิจกรรมแนะนำวันนี้ %1$d รายการ</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">รายการสิ่งที่ต้องทำที่แนะนำ %1$d รายการ</item>
+        <item quantity="other">รายการสิ่งที่ต้องทำที่แนะนำ %1$d รายการ</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">รายการสิ่งที่ต้องทำแนะนำวันนี้ %1$d รายการ</item>
+        <item quantity="other">รายการสิ่งที่ต้องทำแนะนำวันนี้ %1$d รายการ</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">ลบกิจกรรม %d รายการหรือไม่</item>
+        <item quantity="other">ลบกิจกรรม %d รายการหรือไม่</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">กำหนดการเตือนความจำ %d รายการแล้ว</item>
+        <item quantity="other">กำหนดการเตือนความจำ %d รายการแล้ว</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">วันครบรอบ %1$s • ครั้งที่ %2$d</item>
+        <item quantity="other">วันครบรอบ %1$s • ครั้งที่ %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">จนถึงวันครบรอบ %2$d ครั้งที่ %1$s</item>
+        <item quantity="other">จนถึงวันครบรอบ %2$d ครั้งที่ %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • ครบรอบ %2$d ปี</item>
+        <item quantity="other">%1$s • ครบรอบ %2$d ปี</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • ครบรอบ %2$d ปี
+วันต่อจากนี้"</item>
+        <item quantity="other">"%1$s • ครบรอบ %2$d ปี
+วันต่อจากนี้"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">วันเกิดของ %1$s ในอีก %2$d วัน</item>
+        <item quantity="other">วันเกิดของ %1$s ในอีก %2$d วัน</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s ครบ %2$d ปี</item>
+        <item quantity="other">%1$s ครบ %2$d ปี</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s ครบ %2$d ปี</item>
+        <item quantity="other">%1$s ครบ %2$d ปี</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s ครบ %2$d ปี
+วันต่อจากนี้"</item>
+        <item quantity="other">"%1$s ครบ %2$d ปี
+วันต่อจากนี้"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s ครบ %2$d ปี</item>
+        <item quantity="other">%1$s ครบ %2$d ปี</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">รายการที่ต้องทำ %1$s รายการจะถูกลบออกจากอุปกรณ์นี้ ระบบคลาวด์ และอุปกรณ์อื่นๆ ที่ซิงค์ไว้โดยถาวร</item>
+        <item quantity="other">รายการที่ต้องทำ %1$s รายการจะถูกลบออกจากอุปกรณ์นี้ ระบบคลาวด์ และอุปกรณ์อื่นๆ ที่ซิงค์ไว้โดยถาวร</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">ลบรายการที่ต้องทำ %1$s รายการหรือไม่</item>
+        <item quantity="other">ลบรายการที่ต้องทำ %1$s รายการหรือไม่</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="total_week">
+        <item quantity="one">%1$d สัปดาห์</item>
+        <item quantity="other">%1$d สัปดาห์</item>
+    </plurals>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dp" android:width="25.0dp" android:viewportWidth="25.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/almanac_primary_text" android:pathData="M6.5,8.3C6.217,8.3 5.961,8.471 5.853,8.732C5.745,8.994 5.805,9.295 6.005,9.495L12.005,15.495C12.136,15.626 12.314,15.7 12.5,15.7C12.686,15.7 12.863,15.626 12.995,15.495L18.995,9.495C19.195,9.295 19.255,8.994 19.146,8.732C19.038,8.471 18.783,8.3 18.5,8.3H6.5Z" android:fillType="evenOdd" />
+</vector>

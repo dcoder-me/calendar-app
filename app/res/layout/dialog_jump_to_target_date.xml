@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/dp_12" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/sp_14" android:textColor="@color/black_60" android:gravity="center_horizontal" android:id="@id/target_date" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <RelativeLayout android:id="@id/lunar_switch_rl" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_4" android:paddingStart="@dimen/dp_24" android:paddingEnd="@dimen/dp_24" android:paddingVertical="@dimen/dp_10">
+        <TextView android:textSize="@dimen/sp_16" android:textColor="@color/black_85" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lunar" android:layout_centerInParent="true" android:fontFamily="sans-serif-medium" android:layout_alignParentStart="true" style="@style/AlignmentStartStyle" />
+        <com.coui.appcompat.couiswitch.COUISwitch android:id="@id/lunar_switch" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <View android:id="@id/item_line_view" android:background="@color/dividing_line_color" android:layout_width="match_parent" android:layout_height="@dimen/coui_list_divider_height" android:layout_marginStart="@dimen/dp_16" android:layout_marginEnd="@dimen/dp_16" android:forceDarkAllowed="false" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.coui.appcompat.picker.COUIDatePicker android:id="@id/date_picker" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <com.coui.appcompat.picker.COUILunarDatePicker android:id="@id/lunar_date_picker" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+</LinearLayout>

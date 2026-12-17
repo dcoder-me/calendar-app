@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root_view" android:tag="layout/activity_related_notes_two_0" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.COUIDividerAppBarLayout android:id="@id/appBarLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp" app:layout_constraintTop_toTopOf="parent">
+        <View android:id="@id/v_space" android:layout_width="match_parent" android:layout_height="@dimen/dp_32" />
+        <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar" android:tag="binding_1" android:layout_width="match_parent" android:layout_marginTop="0.0dp" app:layout_scrollFlags="noScroll" app:supportTitleTextAppearance="@style/textAppearanceSecondTitle" style="@style/LargeToolbarTheme" />
+    </com.google.android.material.appbar.COUIDividerAppBarLayout>
+    <androidx.recyclerview.widget.COUIRecyclerView android:layout_gravity="center|top" android:id="@id/recycler_view" android:tag="binding_2" android:paddingBottom="@dimen/dp_104" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:divider="@null" app:layout_behavior="@string/appbar_scrolling_view_behavior" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/appBarLayout" />
+    <com.coui.appcompat.bottomfloatingedittoolbar.COUIBottomFloatingEditToolbar android:layout_gravity="bottom" android:id="@id/edit_bottom_menu" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:couiEditToolbarMenu="@menu/menu_related_note_edit" app:layout_constraintBottom_toBottomOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

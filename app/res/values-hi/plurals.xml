@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">%s दिन में</item>
+        <item quantity="other">%s दिनों में</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s दिन पहले</item>
+        <item quantity="other">%s दिन पहले</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">%d बार घटित होने के बाद समाप्त करें</item>
+        <item quantity="other">%d बार घटित होने के बाद समाप्त करें</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">%s घटना के बाद</item>
+        <item quantity="other">%s घटनाओं के बाद</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">एक समय में %1$s से अधिक आइटम का चयन नहीं किया जा सकता है</item>
+        <item quantity="other">एक समय में %1$s से अधिक आइटम का चयन नहीं किया जा सकता</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">%1$s चुना गया</item>
+        <item quantity="other">%1$s चुना गया</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">%d संदेश हटाएँ</item>
+        <item quantity="other">%d संदेश हटाएँ</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">%s संपर्क चुना गया</item>
+        <item quantity="other">%d संपर्क चुने गये</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d माह</item>
+        <item quantity="other">%1$s ‧ %2$d माह</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d वर्ष</item>
+        <item quantity="other">%1$s ‧ %2$d वर्ष</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s वर्षगाँठ</item>
+        <item quantity="other">%s वर्षगाँठ</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d वर्ष आयु</item>
+        <item quantity="other">%1$s ‧ %2$d वर्ष आयु</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d जन्मदिन</item>
+        <item quantity="other">%1$s ‧ %2$d जन्मदिन</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d वर्षगाँठ</item>
+        <item quantity="other">%1$s ‧ %2$d वर्षगाँठ</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">दिन पहले</item>
+        <item quantity="other">दिनों पहले</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s दिन</item>
+        <item quantity="other">%s दिन</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">%2$d का %1$d पेज</item>
+        <item quantity="other">%2$d का %1$d पेज</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ %2$d दिन में</item>
+        <item quantity="other">%1$s ‧ %2$d दिन में</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">दिन</item>
+        <item quantity="other">दिन</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d दिन</item>
+        <item quantity="other">%d दिन</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d इवेंट स्थायी रूप से हटा दिया जाएगा।</item>
+        <item quantity="other">%d इवेंट स्थायी रूप से हटा दिये जाएंगे।</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">%1$s कार्य-सूची हटाएँ?</item>
+        <item quantity="other">%1$s कार्य-सूचियां हटाएँ?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s कार्य-सूची स्थायी रूप से हटा दी जाएगी।</item>
+        <item quantity="other">%1$s कार्य-सूचियां स्थायी रूप से हटा दी जाएंगी।</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">%d घटना के बाद</item>
+        <item quantity="other">%d घटनाओं के बाद</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d बार के लिए</item>
+        <item quantity="other">%d बार के लिए</item>
+    </plurals>
+    <plurals name="events_widget_unit_events">
+        <item quantity="one">%s इवेंट</item>
+        <item quantity="other">%s इवेंट</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d आमंत्रित</item>
+        <item quantity="other">%d आमंत्रित</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d घंटा</item>
+        <item quantity="other">%d घंटे</item>
+    </plurals>
+    <plurals name="image_size_not_supported_over_n_mb">
+        <item quantity="one">%d MB से अधिक आकार की छवियां समर्थित नहीं हैं</item>
+        <item quantity="other">%d MB से अधिक आकार की छवियां समर्थित नहीं हैं</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d चुना गया</item>
+        <item quantity="other">%d चयनित</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d चयनित</item>
+        <item quantity="other">%d चयनित</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d व्यक्ति</item>
+        <item quantity="other">%d लोग</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d मिनट</item>
+        <item quantity="other">%d मिनट</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d नई सूचनाएं</item>
+        <item quantity="other">%d नई सूचनाएं</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d कार्य-सूची</item>
+        <item quantity="other">%1$d कार्य-सूचियाँ</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">%d दिन में कोई इवेंट नहीं</item>
+        <item quantity="other">%d दिनों में कोई इवेंट नहीं</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d घटना</item>
+        <item quantity="other">%d घटनाएँ</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s जन्मदिन</item>
+        <item quantity="other">%s जन्मदिन</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">%d दिन दिखा रहे हैं</item>
+        <item quantity="other">%d दिनों को दिखा रहे हैं</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d दिन पहले पर</item>
+        <item quantity="other">%d दिन पहले पर</item>
+    </plurals>
+    <plurals name="recognized_event_count">
+        <item quantity="one">%d इवेंट मिला</item>
+        <item quantity="other">%d इवेंट मिले</item>
+    </plurals>
+    <plurals name="recognized_todo_count">
+        <item quantity="one">%d कार्य-सूची मिली</item>
+        <item quantity="other">%d कार्य-सूचियां मिलीं</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d नई सूचना</item>
+        <item quantity="other">%d नई सूचनाएँ</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">प्रतिदिन</item>
+        <item quantity="other">प्रत्‍येक %d दिन</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">प्रत्‍येक मास</item>
+        <item quantity="other">प्रत्‍येक %d मास</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">प्रत्‍येक सप्ताह</item>
+        <item quantity="other">प्रत्‍येक %d सप्ताह</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">प्रत्‍येक वर्ष</item>
+        <item quantity="other">प्रत्‍येक %d वर्ष</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">प्रतिदिन</item>
+        <item quantity="other">प्रत्‍येक %d दिन</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">प्रति दिन दोहराएँ</item>
+        <item quantity="other">हर %d दिन में दोहराएँ</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">प्रत्येक %s दिन</item>
+        <item quantity="other">प्रत्येक %s दिन</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">प्रत्येक %2$s महीने %1$s को</item>
+        <item quantity="other">प्रत्येक %2$s महीने %1$s को</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">प्रत्येक %2$s सप्ताह %1$s को</item>
+        <item quantity="other">प्रत्येक %2$s सप्ताह %1$s को</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">प्रत्‍येक मास</item>
+        <item quantity="other">प्रत्‍येक %d मास</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">हर महीने %1$s को दोहराएँ</item>
+        <item quantity="other">हर %2$d महीने %1$s को दोहराएँ</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">प्रत्येक %2$s महीने %1$s को</item>
+        <item quantity="other">प्रत्येक %2$s महीने %1$s को</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">प्रत्‍येक सप्ताह</item>
+        <item quantity="other">प्रत्‍येक %d सप्ताह</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">हर %1$s को दोहराएँ</item>
+        <item quantity="other">हर %2$d सप्ताह में %1$s को दोहराएँ</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">प्रत्येक %2$s सप्ताह %1$s को</item>
+        <item quantity="other">प्रत्येक %2$s सप्ताह %1$s को</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">प्रत्‍येक वर्ष</item>
+        <item quantity="other">प्रत्‍येक %d वर्ष</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">हर साल दोहराएँ</item>
+        <item quantity="other">हर %d साल में दोहराएँ</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">प्रत्येक %s वर्ष</item>
+        <item quantity="other">प्रत्येक %s वर्ष</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">आपके लिए %1$s और %2$s के बीच %3$d अन्य इवेंट है।</item>
+        <item quantity="other">आपके लिए %1$s और %2$s के बीच %3$d अन्य इवेंट हैं।</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">आपके लिए %1$s %2$s और %3$s %4$s के बीच %5$d अन्य इवेंट है।</item>
+        <item quantity="other">आपके लिए %1$s %2$s और %3$s %4$s के बीच %5$d अन्य इवेंट हैं।</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">इस अवधि के दौरान %1$d अन्य इवेंट</item>
+        <item quantity="other">इस अवधि के दौरान %1$d अन्य इवेंट</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • %2$d दिन में</item>
+        <item quantity="other">%1$s • %2$d दिनों में</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • %2$d दिन पहले</item>
+        <item quantity="other">%1$s • %2$d दिनों पहले</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">आपने पिछले सप्ताह %d कार्य-सूची को पूरा कर लिया।</item>
+        <item quantity="other">आपने पिछले सप्ताह %d कार्य-सूची को पूरा कर लिया।</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">आपने अब तक %d कार्य-सूची को पूरा कर लिया।</item>
+        <item quantity="other">आपने अब तक %d कार्य-सूचियां पूरी कर लीं।</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 दिन पहले</item>
+        <item quantity="other">%d दिन पहले</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 घंटे पहले</item>
+        <item quantity="other">%d घंटे पहले</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 मिनट पहले</item>
+        <item quantity="other">%d मिनट पहले</item>
+    </plurals>
+    <plurals name="similar_agenda_num_tips">
+        <item quantity="one">%d डुप्लिकेट इवेंट</item>
+        <item quantity="other">%d डुप्लिकेट इवेंट</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d सुझाया गया इवेंट</item>
+        <item quantity="other">%1$d सुझाए गए इवेंट</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">आज %1$d सुझाया गया इवेंट</item>
+        <item quantity="other">आज %1$d सुझाये गये इवेंट</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d सुझायी गयी कार्य-सूची</item>
+        <item quantity="other">%1$d सुझायी गयीं कार्य-सूचियाँ</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d आज सुझायी गई कार्य-सूची</item>
+        <item quantity="other">%1$d आज सुझायी गई कार्य-सूचियां</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">%d इवेंट को हटाएँ?</item>
+        <item quantity="other">%d इवेंट को हटाएँ?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">%d रिमाइंडर सेट कर दिया गया है।</item>
+        <item quantity="other">%d रिमाइंडर सेट कर दिए गए हैं।</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d वर्षगाँठ</item>
+        <item quantity="other">%1$s • %2$d वर्षगाँठ</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">%1$s की %2$d वर्षगाँठ तक</item>
+        <item quantity="other">%1$s की %2$d वर्षगाँठ तक</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d-वर्ष सालगिरह</item>
+        <item quantity="other">%1$s • %2$d-वर्ष सालगिरह</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d-वर्ष सालगिरह
+आज के बाद दिन"</item>
+        <item quantity="other">"%1$s • %2$d-वर्ष सालगिरह
+आज के बाद दिन"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">%1$s का जन्मदिन • %2$d दिन में</item>
+        <item quantity="other">%1$s का जन्मदिन • %2$d दिनों में</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s %2$d के हो गये</item>
+        <item quantity="other">%1$s %2$d के हो गये</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s %2$d के हो गये</item>
+        <item quantity="other">%1$s %2$d के हो गये</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s %2$d के हो गये
+आज के बाद दिन"</item>
+        <item quantity="other">"%1$s %2$d के हो गये
+आज के बाद दिन"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s %2$d के हो गये</item>
+        <item quantity="other">%1$s %2$d के हो गये</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s कार्य-सूची इस डिवाइस, क्लाउड और अन्य सिंक किए गए डिवाइसों से स्थायी रूप से हटा दी जाएगी।</item>
+        <item quantity="other">%1$s कार्य-सूची इस डिवाइस, क्लाउड और अन्य सिंक किए गए डिवाइसों से स्थायी रूप से हटा दी जाएंगी।</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">%1$s कार्य-सूची हटाएँ?</item>
+        <item quantity="other">%1$s कार्य-सूचियां हटाएँ?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="total_week">
+        <item quantity="one">%1$d सप्ताह</item>
+        <item quantity="other">%1$d सप्ताह</item>
+    </plurals>
+</resources>

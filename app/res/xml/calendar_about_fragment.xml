@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/setting_about"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oplus="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.android.calendar.oppo.preferences.AboutPreference android:enabled="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="visible_settings_categoty" oplus:isFirstCategory="true">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/export_calendar_user_protocol" android:key="preferences_user_policy" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/privacy_policy_personal_info_protection" android:key="preferences_privacy_policy" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/open_source_statement" android:key="preferences_open_source_statement" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</androidx.preference.PreferenceScreen>

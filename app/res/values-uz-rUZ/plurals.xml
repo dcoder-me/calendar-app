@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">%s kundan keyin</item>
+        <item quantity="other">%s kundan keyin</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s kun oldin</item>
+        <item quantity="other">%s kun oldin</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">%d ta takrorlanishdan keyin yakunlash</item>
+        <item quantity="other">%d ta takrorlanishdan keyin yakunlash</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">%s marta sodir boʻlgandan keyin</item>
+        <item quantity="other">%s marta sodir boʻlgandan keyin</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Bir martada maksimal %1$s ta elementni tanlash mumkin</item>
+        <item quantity="other">Bir martada maksimal %1$s ta elementni tanlash mumkin</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">Belgilandi: %1$s</item>
+        <item quantity="other">Belgilandi: %1$s</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">%d ta xabar oʻchirib tashlansinmi</item>
+        <item quantity="other">%d ta xabarni oʻchirish</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">%s ta kontakt tanlandi</item>
+        <item quantity="other">%d ta kontakt tanlandi</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d oy</item>
+        <item quantity="other">%1$s ‧ %2$d oy</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d yil</item>
+        <item quantity="other">%1$s ‧ %2$d yil</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s yubiley</item>
+        <item quantity="other">%s yubiley</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d yosh</item>
+        <item quantity="other">%1$s ‧ %2$d yosh</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d tavallud kuni</item>
+        <item quantity="other">%1$s ‧ %2$d tavallud kuni</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d yubiley</item>
+        <item quantity="other">%1$s ‧ %2$d yubiley</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">kun oldin</item>
+        <item quantity="other">kun oldin</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s kun</item>
+        <item quantity="other">%s kun</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Sahifa: %1$d/%2$d</item>
+        <item quantity="other">Sahifa: %1$d/%2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ In %2$d kun</item>
+        <item quantity="other">%1$s ‧ In %2$d kun</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">kun</item>
+        <item quantity="other">kun</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d kun</item>
+        <item quantity="other">%d kun</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d ta tadbir butunlay oʻchirib tashlanadi.</item>
+        <item quantity="other">%d ta tadbir butunlay oʻchirib tashlanadi.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">%1$s ta vazifa oʻchirib tashlansinmi?</item>
+        <item quantity="other">%1$s ta vazifa oʻchirib tashlansinmi?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s ta vazifa butunlay oʻchirib tashlanadi.</item>
+        <item quantity="other">%1$s ta vazifa butunlay oʻchirib tashlanadi.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">%d marta sodir bo‘lgandan keyin</item>
+        <item quantity="other">%d marta sodir bo‘lgandan keyin</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d marta</item>
+        <item quantity="other">%d marta</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d ta taklif qilindi</item>
+        <item quantity="other">%d ta taklif qilindi</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d soat</item>
+        <item quantity="other">%d soat</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">Tanlandi: %d</item>
+        <item quantity="other">%d tanlandi</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d tanlandi</item>
+        <item quantity="other">%d tanlandi</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d kishi</item>
+        <item quantity="other">%d kishi</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d daqiqa</item>
+        <item quantity="other">%d daqiqa</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d ta vazifa</item>
+        <item quantity="other">%1$d ta vazifa</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">%d kun ichida hech qanday tadbir mavjud emas</item>
+        <item quantity="other">%d kun ichida hech qanday tadbir mavjud emas</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d marta</item>
+        <item quantity="other">%d marta</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s tugʻilgan kun</item>
+        <item quantity="other">%s tugʻilgan kun</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">%d kun koʻrsatilmoqda</item>
+        <item quantity="other">%d kun koʻrsatilmoqda</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d kun oldin, vaqti</item>
+        <item quantity="other">%d kun oldin, vaqti</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d ta yangi bildirishnoma</item>
+        <item quantity="other">%d ta yangi bildirishnoma</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Har kun</item>
+        <item quantity="other">Har %d kunda</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Har oy</item>
+        <item quantity="other">Har %d oyda</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Har hafta</item>
+        <item quantity="other">Har %d haftada</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Har yili</item>
+        <item quantity="other">Har %d yilda</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Har kun</item>
+        <item quantity="other">Har %d kunda</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Har kuni takrorlash</item>
+        <item quantity="other">Har %d kunda takrorlash</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">Har %s kunda</item>
+        <item quantity="other">Har %s kunda</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">Har %2$s oyda %1$s kuni</item>
+        <item quantity="other">Har %2$s oyda %1$s kuni</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">Har %2$s haftada %1$s kuni</item>
+        <item quantity="other">Har %2$s haftada %1$s kuni</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Har oy</item>
+        <item quantity="other">Har %d oyda</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Har oy %1$s da takrorlash</item>
+        <item quantity="other">Har %2$d oyda %1$sda takrorlash</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">Har %2$s oyda %1$s kuni</item>
+        <item quantity="other">Har %2$s oyda %1$s kuni</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Har hafta</item>
+        <item quantity="other">Har %d haftada</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Har %1$sda takrorlash</item>
+        <item quantity="other">Har %2$d haftada %1$s da takrorlash</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">Har %2$s haftada %1$s kuni</item>
+        <item quantity="other">Har %2$s haftada %1$s kuni</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Har yili</item>
+        <item quantity="other">Har %d yilda</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Har yili takrorlash</item>
+        <item quantity="other">Har %d yilda takrorlash</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">Har %s yilda</item>
+        <item quantity="other">Har %s yilda</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">Sizda %1$s va %2$s orasida yana boshqa %3$d ta tadbir bor.</item>
+        <item quantity="other">Sizda %1$s va %2$s orasida yana boshqa %3$d ta tadbir bor.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">Sizda %1$s %2$s va %3$s %4$s orasida yana boshqa %5$d ta tadbir bor.</item>
+        <item quantity="other">Sizda %1$s %2$s va %3$s %4$s orasida yana boshqa %5$d ta tadbir bor.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">Bu muddatda yana %1$d ta tadbir</item>
+        <item quantity="other">Bu muddatda yana %1$d ta tadbir</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • %2$d kundan keyin</item>
+        <item quantity="other">%1$s • %2$d kundan keyin</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • %2$d kun oldin</item>
+        <item quantity="other">%1$s • %2$d kun oldin</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">Avvalgi haftada %d ta vazifani bajardingiz.</item>
+        <item quantity="other">Avvalgi haftada %d ta vazifani bajardingiz.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">Hozirgacha %d ta vazifani bajardingiz.</item>
+        <item quantity="other">Hozirgacha %d ta vazifani bajardingiz.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 kun oldin</item>
+        <item quantity="other">%d kun oldin</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 soat oldin</item>
+        <item quantity="other">%d soat oldin</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 daqiqa oldin</item>
+        <item quantity="other">%d daqiqa oldin</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d ta taklif qilingan tadbir</item>
+        <item quantity="other">%1$d ta taklif qilingan tadbir</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">Bugun %1$d ta tadbir taklif qilingan</item>
+        <item quantity="other">Bugun %1$d ta tadbir taklif qilingan</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d ta tavsiya etilgan vazifa</item>
+        <item quantity="other">%1$d ta tavsiya etilgan vazifa</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">Bugun %1$d ta vazifa taklif qilingan</item>
+        <item quantity="other">Bugun %1$d ta vazifa taklif qilingan</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">%d ta tadbir oʻchirilsinmi?</item>
+        <item quantity="other">%d ta tadbir oʻchirilsinmi?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">%d ta eslatma yaratildi.</item>
+        <item quantity="other">%d ta eslatma yaratildi.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d-yubiley</item>
+        <item quantity="other">%1$s • %2$d-yubiley</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">%1$sning %2$d-yubileyiga qadar</item>
+        <item quantity="other">%1$sning %2$d-yubileyiga qadar</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d yillik yubiley</item>
+        <item quantity="other">%1$s • %2$d yillik yubiley</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d yillik yubiley
+Bir necha kundan keyin"</item>
+        <item quantity="other">"%1$s • %2$d yillik yubiley
+Bir necha kundan keyin"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">%1$sning tugʻilgan kuni • %2$d kundan keyin</item>
+        <item quantity="other">%1$sning tugʻilgan kuni • %2$d kundan keyin</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s %2$d yoshga kiradi</item>
+        <item quantity="other">%1$s %2$d yoshga kiradi</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s %2$d yoshga kiradi</item>
+        <item quantity="other">%1$s %2$d yoshga kiradi</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s %2$d yoshga kiradi
+Bir necha kundan keyin"</item>
+        <item quantity="other">"%1$s %2$d yoshga kiradi
+Bir necha kundan keyin"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s %2$d yoshga kiradi</item>
+        <item quantity="other">%1$s %2$d yoshga kiradi</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s ta vazifa ushbu qurilma, bulut xizmati va sinxronlangan boshqa qurilmalardan butunlay oʻchirib tashlanadi.</item>
+        <item quantity="other">%1$s ta vazifa ushbu qurilma, bulut xizmati va sinxronlangan boshqa qurilmalardan butunlay oʻchirib tashlanadi.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">%1$s ta vazifa oʻchirib tashlansinmi?</item>
+        <item quantity="other">%1$s ta vazifa oʻchirib tashlansinmi?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

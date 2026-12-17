@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:name="vector" android:height="12.0dp" android:width="7.0dp" android:autoMirrored="true" android:viewportWidth="21.0" android:viewportHeight="36.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:name="path_width" android:fillColor="@color/month_widget_week_day_color" android:pathData="M 4.181 17.259 L 20.025 2.914 L 17.385 0.5 L 1.568 15.057 C -0.058 16.553 -0.163 19.083 1.333 20.709 C 1.408 20.79 1.486 20.868 1.568 20.943 L 17.385 35.5 L 20.025 33.086 L 4.181 18.741 C 3.772 18.371 3.74 17.738 4.111 17.329 C 4.133 17.304 4.157 17.281 4.181 17.259 Z" android:strokeWidth="1.0" android:fillType="evenOdd" />
+</vector>

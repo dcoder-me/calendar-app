@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_month_show" android:background="@drawable/week_event_widget_layout_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:forceDarkAllowed="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center" android:orientation="vertical" android:paddingBottom="@dimen/dp_4" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dp_4" android:paddingEnd="@dimen/dp_4">
+        <TextView android:textSize="@dimen/sp_20" android:textStyle="bold" android:textColor="@color/calendar_home_title_text_color" android:id="@id/tv_month_widget_year_and_month" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16" android:layout_marginStart="@dimen/dp_16" />
+        <FrameLayout android:gravity="center" android:id="@id/fl_check_next_month" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_marginTop="@dimen/dp_20" android:layout_marginEnd="@dimen/dp_10" android:layout_alignParentEnd="true">
+            <ImageView android:layout_gravity="center" android:id="@id/btn_check_next_month" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </FrameLayout>
+        <FrameLayout android:gravity="center" android:id="@id/fl_check_last_month" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_marginTop="@dimen/dp_20" android:layout_marginEnd="@dimen/dp_20" android:layout_toStartOf="@id/fl_check_next_month">
+            <ImageView android:layout_gravity="center" android:id="@id/btn_check_last_month" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </FrameLayout>
+        <TextView android:layout_gravity="center" android:id="@id/tv_back_today" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16" android:layout_toLeftOf="@id/btn_check_last_month" android:layout_marginEnd="@dimen/dp_30" />
+    </RelativeLayout>
+    <GridView android:id="@id/widget_weekday_grid_view" android:scrollbars="none" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_10" android:numColumns="7" android:overScrollMode="always" android:layout_marginStart="@dimen/dp_10" android:layout_marginEnd="@dimen/dp_10" />
+    <GridView android:id="@id/widget_month_view" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_8" android:layout_marginBottom="@dimen/dp_10" android:listSelector="@drawable/month_widget_empty_item_selector" android:numColumns="7" android:overScrollMode="always" android:layout_marginStart="@dimen/dp_10" android:layout_marginEnd="@dimen/dp_10" />
+</LinearLayout>

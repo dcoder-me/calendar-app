@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">Sa loob ng %s araw</item>
+        <item quantity="other">Sa loob ng %s (na) araw</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s araw ang nakalipas</item>
+        <item quantity="other">%s (na) araw ang nakalipas</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">Tapusin pagkatapos ng %d pangyayari</item>
+        <item quantity="other">Tapusin pagkatapos ng %d (na) pangyayari</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">Pagkatapos ng %s pangyayari</item>
+        <item quantity="other">Pagkatapos ng %s (na) pangyayari</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Hanggang %1$s item lang ang puwedeng piliin sa isang pagkakataon</item>
+        <item quantity="other">Hanggang %1$s (na) item lang ang puwedeng piliin nang sabay-sabay</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">%1$s ang napili</item>
+        <item quantity="other">%1$s ang napili</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">I-delete ang %d mensahe</item>
+        <item quantity="other">I-delete ang %d (na) mensahe</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">%s contact ang napili</item>
+        <item quantity="other">%d (na) contacts ang napili</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d buwan</item>
+        <item quantity="other">%1$s ‧ %2$d (na) buwan</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d taon</item>
+        <item quantity="other">%1$s ‧ %2$d (na) taon</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s (na) anibersaryo</item>
+        <item quantity="other">Ika-%s (na) anibersaryo</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d taong gulang</item>
+        <item quantity="other">%1$s ‧ %2$d (na) taong gulang</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d (na) kaarawan</item>
+        <item quantity="other">%1$s ‧ Ika-%2$d (na) kaarawan</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d (na) anibersaryo</item>
+        <item quantity="other">%1$s ‧ %2$d (na) anibersaryo</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">araw ang nakalipas</item>
+        <item quantity="other">(na) araw ang nakalipas</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s araw</item>
+        <item quantity="other">%s (na) araw</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Page %1$d sa %2$d</item>
+        <item quantity="other">Page %1$d sa %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ Sa loob ng %2$d araw</item>
+        <item quantity="other">%1$s ‧ Sa loob ng %2$d (na) araw</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">araw</item>
+        <item quantity="other">mga araw</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d araw</item>
+        <item quantity="other">%d (na) araw</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">Permanenteng made-delete ang %d event.</item>
+        <item quantity="other">Permanenteng made-delete ang %d (na) event.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">I-delete ang %1$s dapat gawin?</item>
+        <item quantity="other">I-delete ang %1$s (na) dapat gawin?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s dapat gawin ang permanenteng made-delete.</item>
+        <item quantity="other">%1$s (na) dapat gawin ang permanenteng made-delete.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">Pagkatapos ng %d pangyayari</item>
+        <item quantity="other">Pagkatapos ng %d (na) pangyayari</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">nang %d beses</item>
+        <item quantity="other">nang %d (na) beses</item>
+    </plurals>
+    <plurals name="events_widget_unit_events">
+        <item quantity="one">%s event</item>
+        <item quantity="other">%s event</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d ang naimbitahan</item>
+        <item quantity="other">%d ang naimbitahan</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d oras</item>
+        <item quantity="other">%d (na) oras</item>
+    </plurals>
+    <plurals name="image_size_not_supported_over_n_mb">
+        <item quantity="one">Ang mga larawan na higit sa %d MB ay hindi suportado</item>
+        <item quantity="other">Ang mga larawan na higit sa %d MB ay hindi suportado</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d ang napili</item>
+        <item quantity="other">%d ang Napili</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d ang napili</item>
+        <item quantity="other">%d ang napili</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d tao</item>
+        <item quantity="other">%d (na) tao</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d minuto</item>
+        <item quantity="other">%d (na) minuto</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d bagong notification</item>
+        <item quantity="other">%d na bagong notification</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d dapat gawin</item>
+        <item quantity="other">%1$d (na) dapat gawin</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">Walang event sa loob ng %d araw</item>
+        <item quantity="other">Walang event sa loob ng %d (na) araw</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d pangyayari</item>
+        <item quantity="other">%d pangyayari</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">Ika-%s kaarawan</item>
+        <item quantity="other">Ika-%s (na) kaarawan</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">Ipinapakita ang %d araw</item>
+        <item quantity="other">Ipinapakita ang %d (na) araw</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d d bago sa oras na</item>
+        <item quantity="other">%d d bago ito sa oras na</item>
+    </plurals>
+    <plurals name="recognized_event_count">
+        <item quantity="one">May nahanap na %d event</item>
+        <item quantity="other">May nahanap na %d event</item>
+    </plurals>
+    <plurals name="recognized_todo_count">
+        <item quantity="one">May nahanap na %d dapat gawin</item>
+        <item quantity="other">May nahanap na %d mga dapat gawin</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d bagong notification</item>
+        <item quantity="other">%d (na) bagong notification</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Bawat araw</item>
+        <item quantity="other">Bawat %d (na) araw</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Bawat buwan</item>
+        <item quantity="other">Bawat %d (na) buwan</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Bawat linggo</item>
+        <item quantity="other">Bawat %d (na) linggo</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Bawat taon</item>
+        <item quantity="other">Bawat %d (na) taon</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Bawat araw</item>
+        <item quantity="other">Bawat %d (na) araw</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Ulitin araw-araw</item>
+        <item quantity="other">Ulitin tuwing %d (na) araw</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">Bawat %s araw</item>
+        <item quantity="other">Bawat %s (na) araw</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">Bawat %2$s buwan sa %1$s</item>
+        <item quantity="other">Bawat %2$s (na) buwan sa %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">Bawat %2$s linggo sa %1$s</item>
+        <item quantity="other">Bawat %2$s (na) linggo sa %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Bawat buwan</item>
+        <item quantity="other">Bawat %d (na) buwan</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Ulitin buwan-buwan sa %1$s</item>
+        <item quantity="other">Ulitin tuwing %2$d (na) buwan sa %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">Bawat %2$s buwan sa %1$s</item>
+        <item quantity="other">Bawat %2$s (na) buwan sa %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Bawat linggo</item>
+        <item quantity="other">Bawat %d (na) linggo</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Ulitin tuwing %1$s</item>
+        <item quantity="other">Ulitin tuwing %2$d (na) linggo sa %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">Bawat %2$s linggo sa %1$s</item>
+        <item quantity="other">Bawat %2$s (na) linggo sa %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Bawat taon</item>
+        <item quantity="other">Bawat %d (na) taon</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Ulitin taun-taon</item>
+        <item quantity="other">Ulitin tuwing %d (na) taon</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">Bawat %s taon</item>
+        <item quantity="other">Bawat %s (na) taon</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">Mayroon kang %3$d pang event sa pagitan ng %1$s at %2$s.</item>
+        <item quantity="other">Mayroon kang %3$d pang event sa pagitan ng %1$s at %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">Mayroon kang %5$d pang event sa pagitan ng %1$s %2$s at %3$s %4$s.</item>
+        <item quantity="other">Mayroon kang %5$d pang event sa pagitan ng %1$s %2$s at %3$s %4$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">%1$d pang event sa panahong ito</item>
+        <item quantity="other">%1$d pang event sa panahong ito</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • Sa loob ng %2$d araw</item>
+        <item quantity="other">%1$s • Sa loob ng %2$d (na) araw</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • %2$d araw ang nakalipas</item>
+        <item quantity="other">%1$s • %2$d (na) araw ang nakalipas</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">%d (na) dapat gawin ang natapos mo noong nakaraang linggo.</item>
+        <item quantity="other">%d (na) dapat gawin ang natapos mo noong nakaraang linggo.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">%d dapat gawin ang natapos mo sa ngayon.</item>
+        <item quantity="other">%d (na) dapat gawin ang natapos mo sa ngayon.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 araw bago ito</item>
+        <item quantity="other">%d (na) araw bago ito</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 oras bago ito</item>
+        <item quantity="other">%d (na) oras bago ito</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 minuto bago ito</item>
+        <item quantity="other">%d (na) minuto bago ito</item>
+    </plurals>
+    <plurals name="similar_agenda_num_tips">
+        <item quantity="one">%d duplicate na event</item>
+        <item quantity="other">%d (na) duplicate na event</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d iminumungkahing event</item>
+        <item quantity="other">%1$d (na) iminumungkahing event</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">Event ngayong araw na iminungkahi ng %1$d</item>
+        <item quantity="other">Mga event ngayong araw na iminungkahi ng %1$d</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d iminumungkahing dapat gawin</item>
+        <item quantity="other">%1$d (na) iminumungkahing dapat gawin</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d iminumungkahing dapat gawin ngayon</item>
+        <item quantity="other">%1$d (na) iminumungkahing dapat gawin ngayon</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">I-delete ang %d event?</item>
+        <item quantity="other">I-delete ang %d (na) event?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">%d paalala ang na-set up.</item>
+        <item quantity="other">%d (na) paalala ang na-set up.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d (na) anibersaryo</item>
+        <item quantity="other">%1$s • %2$d (na) anibersaryo</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">Hanggang sa %2$d (na) anibersaryo ng %1$s</item>
+        <item quantity="other">Hanggang sa %2$d (na) anibersaryo ng %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d taong anibersaryo</item>
+        <item quantity="other">%1$s • %2$d (na) taong anibersaryo</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d taong anibersaryo
+(na) Araw mula ngayon"</item>
+        <item quantity="other">"%1$s • %2$d (na) taong anibersaryo
+(na) Araw mula ngayon"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">Kaarawan ni %1$s • Sa %2$d araw</item>
+        <item quantity="other">Kaarawan ni %1$s • Sa %2$d na araw</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">Magiging %2$d na si %1$s</item>
+        <item quantity="other">Magiging %2$d na si %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">Magiging %2$d na si %1$s</item>
+        <item quantity="other">Magiging %2$d na si %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"Magiging %2$d na si %1$s
+(na) Araw mula ngayon"</item>
+        <item quantity="other">"Magiging %2$d na si %1$s
+(na) Araw mula ngayon"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">Magiging %2$d na si %1$s</item>
+        <item quantity="other">Magiging %2$d na si %1$s</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s dapat gawin ang permanenteng made-delete sa device na ito, sa cloud, at sa iba pang naka-sync na device.</item>
+        <item quantity="other">%1$s (na) dapat gawin ang permanenteng made-delete sa device na ito, sa cloud, at sa iba pang naka-sync na device.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">I-delete ang %1$s dapat gawin?</item>
+        <item quantity="other">I-delete ang %1$s (na) dapat gawin?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="total_week">
+        <item quantity="one">%1$d linggo</item>
+        <item quantity="other">%1$d na linggo</item>
+    </plurals>
+</resources>

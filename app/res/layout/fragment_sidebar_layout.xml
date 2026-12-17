@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_sidebar_layout_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/radio_group" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:id="@id/ll_sidebar_calendar" android:background="@drawable/navigation_sidebar_selector" android:padding="@dimen/dp_12" android:layout_width="match_parent" android:layout_height="wrap_content" android:forceDarkAllowed="false">
+            <ImageView android:layout_gravity="center" android:id="@id/iv_sidebar_calendar" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" />
+            <TextView android:textSize="@dimen/sp_16" android:textColor="@color/color_D9000000" android:id="@id/tv_sidebar_calendar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/app_label" android:fontFamily="sans-serif-medium" android:paddingStart="@dimen/dp_12" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/ll_sidebar_mine" android:background="@drawable/navigation_sidebar_selector" android:padding="@dimen/dp_12" android:layout_width="match_parent" android:layout_height="wrap_content" android:forceDarkAllowed="false">
+            <com.coui.appcompat.reddot.COUIRedDotFrameLayout android:layout_gravity="center" android:id="@id/iv_sidebar_mine" android:layout_width="wrap_content" android:layout_height="wrap_content" app:anchorViewDpSize="@dimen/dp_24" app:anchorViewShapeType="rectangle" style="@style/Widget.COUI.COUIHintRedDot.Stroke">
+                <com.coui.appcompat.imageview.COUIRoundImageView android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:src="@drawable/ic_sidebar_my_normal" />
+            </com.coui.appcompat.reddot.COUIRedDotFrameLayout>
+            <TextView android:textSize="@dimen/sp_16" android:textColor="@color/color_D9000000" android:id="@id/tv_sidebar_mine" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tab_mine" android:fontFamily="sans-serif-medium" android:paddingStart="@dimen/dp_12" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.coui.appcompat.expandable.COUIExpandableRecyclerView android:orientation="vertical" android:id="@id/expand_recycler" android:paddingBottom="@dimen/dp_48" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" app:layoutManager="androidx.recyclerview.widget.COUILinearLayoutManager" />
+</LinearLayout>

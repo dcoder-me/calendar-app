@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:id="@id/root_view" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.calendar.customviews.PermissionSettingView android:gravity="center" android:id="@id/permission_settings_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/content_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.coui.appcompat.list.COUIListView android:id="@id/lv_importer_files" android:background="@color/color_transparent" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:listSelector="@android:color/transparent" />
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/pb_layout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/sp_16" android:textColor="@color/calendar_common_text_normal_color" android:layout_gravity="center_horizontal" android:id="@id/tv_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/scanning" />
+            <com.oplus.anim.EffectiveAnimationView android:layout_gravity="center" android:id="@id/loadingView" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_14" app:anim_loop="true" />
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/ll_no_agenda_files" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <View android:layout_gravity="center" android:background="@drawable/calendar_ic_no_data" android:layout_width="100.0dp" android:layout_height="100.0dp" android:forceDarkAllowed="false" />
+            <TextView android:textSize="@dimen/sixteen" android:textColor="@color/calendar_common_text_disable_color" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_agenda_files_tip" />
+        </LinearLayout>
+    </FrameLayout>
+    <LinearLayout android:layout_gravity="center|bottom" android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp_15">
+        <com.coui.appcompat.button.COUIButton android:enabled="true" android:layout_gravity="center|bottom" android:id="@id/bt_import" android:visibility="invisible" android:layout_width="312.0dp" android:layout_height="44.0dp" android:layout_marginTop="10.0dp" android:text="@string/import_bt_text" android:contentDescription="@string/import_bt_text" style="?couiButtonColorfulDefaultStyle" />
+    </LinearLayout>
+    <include layout="@layout/appbar_with_divider_layout" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

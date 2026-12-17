@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oppo="http://schemas.android.com/apk/res-auto">
+    <item android:state_enabled="true" android:id="@id/part_normal" oppo:coui_state_allSelect="false" oppo:coui_state_partSelect="true">
+        <shape android:shape="oval" android:useLevel="false">
+            <stroke android:width="@dimen/dp_6" android:color="?couiColorPrimary" />
+            <size android:height="@dimen/dp_18" android:width="@dimen/dp_18" />
+            <solid android:color="#ffffff" />
+        </shape>
+    </item>
+    <item android:state_enabled="false" oppo:coui_state_allSelect="false" oppo:coui_state_partSelect="true">
+        <shape android:shape="oval" android:useLevel="false">
+            <stroke android:width="@dimen/dp_6" android:color="@color/color_33000000" />
+            <size android:height="@dimen/dp_18" android:width="@dimen/dp_18" />
+            <solid android:color="#ffffff" />
+        </shape>
+    </item>
+    <item android:state_enabled="true" android:id="@id/selected_normal" oppo:coui_state_allSelect="true" oppo:coui_state_partSelect="false">
+        <shape android:shape="oval" android:useLevel="false">
+            <stroke android:width="@dimen/dp_6" android:color="?couiColorPrimary" />
+            <size android:height="@dimen/dp_18" android:width="@dimen/dp_18" />
+            <solid android:color="#ffffff" />
+        </shape>
+    </item>
+    <item android:state_enabled="true" android:id="@id/unselected_normal" oppo:coui_state_allSelect="false" oppo:coui_state_partSelect="false">
+        <shape android:shape="oval" android:useLevel="false">
+            <stroke android:width="@dimen/dp_1" android:color="@color/color_33000000" />
+            <size android:height="@dimen/dp_18" android:width="@dimen/dp_18" />
+            <solid android:color="@color/transparent" />
+        </shape>
+    </item>
+    <item android:state_enabled="false" oppo:coui_state_allSelect="false" oppo:coui_state_partSelect="false">
+        <shape android:shape="oval" android:useLevel="false">
+            <stroke android:width="@dimen/dp_1" android:color="@color/color_33000000" />
+            <size android:height="@dimen/dp_18" android:width="@dimen/dp_18" />
+            <solid android:color="@color/transparent" />
+        </shape>
+    </item>
+</selector>

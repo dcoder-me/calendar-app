@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="coui_search_linear_divider_width">1.0dp</dimen>
+    <dimen name="drag_fload_view_margin_bottom">91.0dp</dimen>
+    <dimen name="drag_float_view_margin_end">13.0dp</dimen>
+    <dimen name="drag_float_view_padding_top">17.0dp</dimen>
+    <dimen name="drag_float_view_width">72.0dp</dimen>
+    <dimen name="px_125">125.0px</dimen>
+    <dimen name="px_dp_10">30.0px</dimen>
+    <dimen name="px_dp_11">33.0px</dimen>
+    <dimen name="px_dp_15.67">47.0px</dimen>
+    <dimen name="px_dp_16">48.0px</dimen>
+    <dimen name="px_dp_19">57.0px</dimen>
+    <dimen name="px_dp_2">6.0px</dimen>
+    <dimen name="px_dp_26">78.0px</dimen>
+    <dimen name="px_dp_3">9.0px</dimen>
+    <dimen name="px_dp_34">102.0px</dimen>
+    <dimen name="px_dp_46">138.0px</dimen>
+    <dimen name="px_dp_50">150.0px</dimen>
+    <dimen name="px_dp_6">18.0px</dimen>
+    <dimen name="px_month_widget_arrow_others_padding_bottom">60.5px</dimen>
+    <dimen name="px_month_widget_arrow_others_padding_top">42.5px</dimen>
+    <dimen name="px_month_widget_arrow_padding_horizontal">50.0px</dimen>
+    <dimen name="px_month_widget_china_holiday">32.0px</dimen>
+    <dimen name="px_month_widget_day_item_width">120.0px</dimen>
+    <dimen name="px_month_widget_height">1275.0px</dimen>
+    <dimen name="px_month_widget_item_end_margin">33.0px</dimen>
+    <dimen name="px_month_widget_item_holiday_margin">4.0px</dimen>
+    <dimen name="px_month_widget_item_holiday_width">28.0px</dimen>
+    <dimen name="px_month_widget_item_horizontal_space">5.0px</dimen>
+    <dimen name="px_month_widget_item_start_margin">28.0px</dimen>
+    <dimen name="px_month_widget_month_text_height">132.0px</dimen>
+    <dimen name="px_month_widget_next_month_chinese_height">180.0px</dimen>
+    <dimen name="px_month_widget_weekday_height">120.0px</dimen>
+    <dimen name="px_month_widget_weekday_width">120.0px</dimen>
+    <dimen name="px_month_widget_width">936.0px</dimen>
+</resources>

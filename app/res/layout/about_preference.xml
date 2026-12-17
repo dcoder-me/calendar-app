@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.cardView.COUIShadowCardView android:layout_width="@dimen/dp_60" android:layout_height="@dimen/dp_60" android:layout_marginTop="@dimen/dp_36" app:couiCardCornerRadius="@dimen/dp_13.3" app:couiShadowColor="@color/card_shadow" app:couiShadowSize="@dimen/dp_8">
+        <ImageView android:id="@id/icon" android:layout_width="@dimen/dp_60" android:layout_height="@dimen/dp_60" android:src="@drawable/ic_launcher_os13" />
+    </com.coui.appcompat.cardView.COUIShadowCardView>
+    <TextView android:textSize="@dimen/sp_20" android:textColor="@color/coui_color_primary_neutral" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_8" android:text="@string/app_label" android:fontFamily="sans-serif-medium" style="@style/couiTextAppearanceHeadline3" />
+    <TextView android:textSize="@dimen/sp_12" android:textColor="@color/coui_color_secondary_neutral" android:id="@id/tv_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_8" android:layout_marginBottom="@dimen/dp_24" android:text="@string/version_" />
+</LinearLayout>

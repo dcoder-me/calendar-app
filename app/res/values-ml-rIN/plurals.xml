@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">%s ദിവസം</item>
+        <item quantity="other">%s ദിവസം</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s ദിവസം മുമ്പ്</item>
+        <item quantity="other">%s ദിവസം മുമ്പ്</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">%d സംഭവത്തിന് ശേഷം അവസാനിപ്പിക്കുക</item>
+        <item quantity="other">%d സംഭവങ്ങൾക്ക് ശേഷം അവസാനിപ്പിക്കുക</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">%s സംഭവത്തിന് ശേഷം</item>
+        <item quantity="other">%s സംഭവിക്കലുകൾക്ക് ശേഷം</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">%1$s ഇനത്തിൽ കൂടുതൽ ഒരു സമയം തിരഞ്ഞെടുക്കാൻ കഴിയില്ല</item>
+        <item quantity="other">%1$s ഇനങ്ങളിൽ കൂടുതൽ ഒരു സമയം തിരഞ്ഞെടുക്കാൻ കഴിയില്ല</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">%1$s തിരഞ്ഞെടുത്തു</item>
+        <item quantity="other">%1$s തിരഞ്ഞെടുത്തു</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">%d സന്ദേശം ഇല്ലാതാക്കുക</item>
+        <item quantity="other">%d സന്ദേശങ്ങൾ ഇല്ലാതാക്കുക</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">%s കോൺടാക്റ്റ് തിരഞ്ഞെടുത്തു</item>
+        <item quantity="other">%d കോൺടാക്റ്റുകൾ തിരഞ്ഞെടുത്തു</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d മാസം</item>
+        <item quantity="other">%1$s ‧ %2$d മാസം</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d വർഷം</item>
+        <item quantity="other">%1$s ‧ %2$d വർഷം</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s-ാം വാർഷികം</item>
+        <item quantity="other">%s-ാം വാർഷികം</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d വയസ്സ് പ്രായം</item>
+        <item quantity="other">%1$s ‧ %2$d വയസ്സ് പ്രായം</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d-ആം ജന്മദിനം</item>
+        <item quantity="other">%1$s ‧ %2$d-ാം ജന്മദിനം</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d-ാം വാർഷികം</item>
+        <item quantity="other">%1$s ‧ %2$d-ാം വാർഷികം</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">ദിവസം മുമ്പ്</item>
+        <item quantity="other">ദിവസം മുമ്പ്</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s ദിവസം</item>
+        <item quantity="other">%s ദിവസം</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">പേജ് %2$d-ൽ %1$d</item>
+        <item quantity="other">പേജ് %2$d-ൽ %1$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ %2$d ദിവസത്തിനുള്ളിൽ</item>
+        <item quantity="other">%1$s ‧ %2$d ദിവസത്തിനുള്ളിൽ</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">ദിവസം</item>
+        <item quantity="other">ദിവസം</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d ദിവസം</item>
+        <item quantity="other">%d ദിവസം</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d ഇവന്റ് ശാശ്വതമായി ഇല്ലാതാക്കപ്പെടും.</item>
+        <item quantity="other">%d ഇവന്റുകൾ ശാശ്വതമായി ഇല്ലാതാക്കപ്പെടും.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">%1$s ചെയ്യേണ്ടവ ഇല്ലാതാക്കണോ?</item>
+        <item quantity="other">%1$s ചെയ്യേണ്ടവകൾ ഇല്ലാതാക്കണോ?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s ചെയ്യേണ്ടവ ശാശ്വതമായി ഇല്ലാതാക്കപ്പെടും.</item>
+        <item quantity="other">%1$s ചെയ്യേണ്ടവ ശാശ്വതമായി ഇല്ലാതാക്കപ്പെടും.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">%d സംഭവത്തിന് ശേഷം</item>
+        <item quantity="other">%d സംഭവിക്കലുകൾക്ക് ശേഷം</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d തവണയ്ക്ക്</item>
+        <item quantity="other">%d തവണയ്ക്ക്</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d ക്ഷണിച്ചു</item>
+        <item quantity="other">%d ക്ഷണിച്ചു</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d മണിക്കൂർ</item>
+        <item quantity="other">%d മണിക്കൂര്‍</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d തിരഞ്ഞെടുത്തു</item>
+        <item quantity="other">%d തിരഞ്ഞെടുത്തു</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d തിരഞ്ഞെടുത്തു</item>
+        <item quantity="other">%d തിരഞ്ഞെടുത്തു</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d വ്യക്തി</item>
+        <item quantity="other">%d ആളുകൾ</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d മിനിറ്റ്</item>
+        <item quantity="other">%d മിനിറ്റ്</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d ചെയ്യേണ്ടവ</item>
+        <item quantity="other">%1$d ചെയ്യേണ്ടവകൾ</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">%d ദിവസത്തിൽ ഇവന്റുകളൊന്നുമില്ല</item>
+        <item quantity="other">%d ദിവസത്തിൽ ഇവന്റുകളൊന്നുമില്ല</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d സംഭവിക്കൽ</item>
+        <item quantity="other">%d സംഭവിക്കലുകൾ</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s -ആം ജന്മദിനം</item>
+        <item quantity="other">%s-ാം ജന്മദിനം</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">%d ദിവസം കാണിക്കുന്നു</item>
+        <item quantity="other">%d ദിവസം കാണിക്കുന്നു</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d ദിവസം മുമ്പ്</item>
+        <item quantity="other">%d ദിവസം മുമ്പ്</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d പുതിയ അറിയിപ്പ്</item>
+        <item quantity="other">%d പുതിയ അറിയിപ്പുകൾ</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">എല്ലാ ദിവസവും</item>
+        <item quantity="other">ഓരോ %d ദിവസവും</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">എല്ലാ മാസവും</item>
+        <item quantity="other">ഓരോ %d മാസവും</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">എല്ലാ ആഴ്‌ചയും</item>
+        <item quantity="other">ഓരോ %d ആഴ്‌ചയും</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">എല്ലാ വർഷവും</item>
+        <item quantity="other">ഓരോ %d വർഷവും</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">എല്ലാ ദിവസവും</item>
+        <item quantity="other">ഓരോ %d ദിവസവും</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">എല്ലാ ദിവസവും ആവർത്തിക്കുക</item>
+        <item quantity="other">ഓരോ %d ദിവസത്തിലും ആവർത്തിക്കുക</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">ഓരോ %s ദിവസവും</item>
+        <item quantity="other">ഓരോ %s ദിവസവും</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">ഓരോ %2$s മാസത്തിലും %1$s-ന്</item>
+        <item quantity="other">ഓരോ %2$s മാസത്തിലും %1$s-ന്</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">ഓരോ %2$s ആഴ്‌ചയിലും %1$s-ന്</item>
+        <item quantity="other">ഓരോ %2$s ആഴ്‌ചയിലും %1$s-ന്</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">എല്ലാ മാസവും</item>
+        <item quantity="other">ഓരോ %d മാസവും</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">എല്ലാ മാസവും %1$s-ന് ആവർത്തിക്കുക</item>
+        <item quantity="other">എല്ലാ %2$d മാസവും %1$s-ന് ആവർത്തിക്കുക</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">ഓരോ %2$s മാസത്തിലും %1$s-ന്</item>
+        <item quantity="other">ഓരോ %2$s മാസത്തിലും %1$s-ന്</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">എല്ലാ ആഴ്‌ചയും</item>
+        <item quantity="other">ഓരോ %d ആഴ്‌ചയും</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">ഓരോ %1$s-ലും ആവർത്തിക്കുക</item>
+        <item quantity="other">ഓരോ %2$d ആഴ്‌ചയിലും %1$s-ന് ആവർത്തിക്കുക</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">ഓരോ %2$s ആഴ്‌ചയിലും %1$s-ന്</item>
+        <item quantity="other">ഓരോ %2$s ആഴ്‌ചയിലും %1$s-ന്</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">എല്ലാ വർഷവും</item>
+        <item quantity="other">ഓരോ %d വർഷവും</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">എല്ലാ വർഷവും ആവർത്തിക്കുക</item>
+        <item quantity="other">ഓരോ %d വർഷത്തിലും ആവർത്തിക്കുക</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">ഓരോ %s വർഷത്തിലും</item>
+        <item quantity="other">ഓരോ %s വർഷത്തിലും</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">%1$s -നും %2$s -നും ഇടയിൽ നിങ്ങൾക്ക് മറ്റ് %3$d ഇവന്റ് ഉണ്ട്.</item>
+        <item quantity="other">%1$s -നും %2$s -നും ഇടയിൽ നിങ്ങൾക്ക് മറ്റ് %3$d ഇവന്റുകൾ ഉണ്ട്.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">%1$s %2$s -നും %3$s %4$s -നും ഇടയിൽ നിങ്ങൾക്ക് മറ്റ് %5$d ഇവന്റ് ഉണ്ട്.</item>
+        <item quantity="other">%1$s %2$s -നും %3$s %4$s -നും ഇടയിൽ നിങ്ങൾക്ക് മറ്റ് %5$d ഇവന്റുകൾ ഉണ്ട്.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">ഈ കാലയളവിൽ മറ്റ് %1$d ഇവന്റ്</item>
+        <item quantity="other">ഈ കാലയളവിൽ മറ്റ് %1$d ഇവന്റുകൾ</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • %2$d ദിവസത്തിനുള്ളിൽ</item>
+        <item quantity="other">%1$s • %2$d ദിവസത്തിനുള്ളിൽ</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • %2$d ദിവസം മുമ്പ്</item>
+        <item quantity="other">%1$s • %2$d ദിവസം മുമ്പ്</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">നിങ്ങൾ കഴിഞ്ഞ ആഴ്‌ച %d ചെയ്യേണ്ടവ പൂർത്തിയാക്കി.</item>
+        <item quantity="other">നിങ്ങൾ കഴിഞ്ഞ ആഴ്‌ച %d ചെയ്യേണ്ടവ പൂർത്തിയാക്കി.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">നിങ്ങൾ ഇതുവരെ %d ചെയ്യേണ്ടവ പൂർത്തിയാക്കി.</item>
+        <item quantity="other">നിങ്ങൾ ഇതുവരെ %d ചെയ്യേണ്ടവ പൂർത്തിയാക്കി.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 ദിവസം മുമ്പ്</item>
+        <item quantity="other">%d ദിവസം മുമ്പ്</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 മണിക്കൂർ മുമ്പ്</item>
+        <item quantity="other">%d മണിക്കൂർ മുമ്പ്</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 മിനിറ്റ് മുമ്പ്</item>
+        <item quantity="other">%d മിനിറ്റ് മുമ്പ്</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d നിർദ്ദേശിക്കപ്പെട്ട ഇവന്റ്</item>
+        <item quantity="other">%1$d നിർദ്ദേശിക്കപ്പെട്ട ഇവന്റുകൾ</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d നിർദ്ദേശിച്ച ഇവന്റ് ഇന്ന്</item>
+        <item quantity="other">%1$d നിർദ്ദേശിച്ച ഇവന്റുകൾ ഇന്ന്</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d ചെയ്യേണ്ടവ നിർദ്ദേശിച്ചിരിക്കുന്നു</item>
+        <item quantity="other">%1$d ചെയ്യേണ്ടവ നിർദ്ദേശിച്ചിരിക്കുന്നു</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d ഇന്ന് ചെയ്യേണ്ടവ നിർദ്ദേശിച്ചിരിക്കുന്നു</item>
+        <item quantity="other">%1$d ഇന്ന് ചെയ്യേണ്ടവ നിർദ്ദേശിച്ചിരിക്കുന്നു</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">%d ഇവന്റ് ഇല്ലാതാക്കണോ?</item>
+        <item quantity="other">%d ഇവന്റുകൾ ഇല്ലാതാക്കണോ?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">%d ഓർമ്മപ്പെടുത്തൽ സജ്ജീകരിച്ചിട്ടുണ്ട്.</item>
+        <item quantity="other">%d ഓർമ്മപ്പെടുത്തലുകൾ സജ്ജീകരിച്ചിട്ടുണ്ട്.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d -ആം വാർഷികം</item>
+        <item quantity="other">%1$s • %2$d -ആം വാർഷികം</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">%1$s-ന്റെ %2$d-ആം വാർഷികം വരെ</item>
+        <item quantity="other">%1$s-ന്റെ %2$d-ആം വാർഷികം വരെ</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d-വാർഷികം</item>
+        <item quantity="other">%1$s • %2$d-വാർഷികം</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d-വാർഷികം
+ദിവസം, ഇപ്പോൾ മുതൽ"</item>
+        <item quantity="other">"%1$s • %2$d-വാർഷികം
+ദിവസം, ഇപ്പോൾ മുതൽ"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">%1$s-ന്റെ ജന്മദിനം • %2$d ദിവസത്തിനുള്ളിൽ</item>
+        <item quantity="other">%1$s-ന്റെ ജന്മദിനം • %2$d ദിവസത്തിനുള്ളിൽ</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s-ന് %2$d തികയുന്നു</item>
+        <item quantity="other">%1$s-ന് %2$d തികയുന്നു</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s-ന് %2$d തികയുന്നു</item>
+        <item quantity="other">%1$s-ന് %2$d തികയുന്നു</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s-ന് %2$d തികയുന്നു
+ദിവസം, ഇപ്പോൾ മുതൽ"</item>
+        <item quantity="other">"%1$s-ന് %2$d തികയുന്നു
+ദിവസം, ഇപ്പോൾ മുതൽ"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s-ന് %2$d തികയുന്നു</item>
+        <item quantity="other">%1$s-ന് %2$d തികയുന്നു</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">ഈ ഉപകരണത്തിൽ നിന്നും, ക്ലൗഡിൽ നിന്നും, സമന്വയിപ്പിച്ച മറ്റ് ഉപകരണങ്ങളിൽ നിന്നും, %1$s ചെയ്യേണ്ടവ ശാശ്വതമായി ഇല്ലാതാക്കപ്പെടും.</item>
+        <item quantity="other">ഈ ഉപകരണത്തിൽ നിന്നും, ക്ലൗഡിൽ നിന്നും, സമന്വയിപ്പിച്ച മറ്റ് ഉപകരണങ്ങളിൽ നിന്നും, %1$s ചെയ്യേണ്ടവകൾ ശാശ്വതമായി ഇല്ലാതാക്കപ്പെടും.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">%1$s ചെയ്യേണ്ടവ ഇല്ലാതാക്കണോ?</item>
+        <item quantity="other">%1$s ചെയ്യേണ്ടവകൾ ഇല്ലാതാക്കണോ?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

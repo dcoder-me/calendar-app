@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">En %s día</item>
+        <item quantity="other">En %s días</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">Hace %s día</item>
+        <item quantity="other">Hace %s días</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">Terminar después de %d evento</item>
+        <item quantity="other">Terminar después de %d eventos</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">Después de %s evento</item>
+        <item quantity="other">Después de %s eventos</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">No es posible seleccionar más de %1$s elemento a la vez</item>
+        <item quantity="other">No es posible seleccionar más de %1$s elementos a la vez</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">%1$s seleccionado</item>
+        <item quantity="other">%1$s seleccionado</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">Eliminar %d mensaje</item>
+        <item quantity="other">Eliminar %d mensajes</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">Se seleccionó %s contacto</item>
+        <item quantity="other">Se seleccionaron %d contactos</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d mes</item>
+        <item quantity="other">%1$s ‧ %2$d meses</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d año</item>
+        <item quantity="other">%1$s ‧ %2$d años</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s aniversario</item>
+        <item quantity="other">Aniversario n.º %s</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d año</item>
+        <item quantity="other">%1$s ‧ %2$d años</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ Cumpleaños n.º %2$d</item>
+        <item quantity="other">%1$s ‧ %2$d fecha de nacimiento</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d aniversario</item>
+        <item quantity="other">%1$s ‧ Aniversario n.º %2$d</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">día atrás</item>
+        <item quantity="other">días atrás</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s día</item>
+        <item quantity="other">%s días</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Página %1$d de %2$d</item>
+        <item quantity="other">Página %1$d de %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ En %2$d día</item>
+        <item quantity="other">%1$s ‧ En %2$d días</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">día</item>
+        <item quantity="other">días</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d día</item>
+        <item quantity="other">%d días</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d evento se eliminará de forma permanente.</item>
+        <item quantity="other">%d eventos se eliminarán de forma permanente.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">¿Desea eliminar %1$s tarea pendiente?</item>
+        <item quantity="other">¿Desea eliminar %1$s tareas pendientes?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s tarea pendiente se eliminará permanentemente.</item>
+        <item quantity="other">%1$s tareas pendientes se eliminarán permanentemente.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">Después de %d evento</item>
+        <item quantity="other">Después de %d eventos</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">durante %d vez</item>
+        <item quantity="other">durante %d veces</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d invitado</item>
+        <item quantity="other">%d invitado</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d hora</item>
+        <item quantity="other">%d horas</item>
+    </plurals>
+    <plurals name="image_size_not_supported_over_n_mb">
+        <item quantity="one">Las imágenes de más de %d MB no son compatibles</item>
+        <item quantity="other">Las imágenes de más de %d MB no son compatibles</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d seleccionado</item>
+        <item quantity="other">%d seleccionado</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d seleccionado</item>
+        <item quantity="other">%d seleccionado</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d persona</item>
+        <item quantity="other">%d personas</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d minuto</item>
+        <item quantity="other">%d minutos</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d tarea pendiente</item>
+        <item quantity="other">%1$d tareas</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">No hay eventos en %d día</item>
+        <item quantity="other">No hay eventos en %d días</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d evento</item>
+        <item quantity="other">%d eventos</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">Cumpleaños n.º %s</item>
+        <item quantity="other">Cumpleaños n.º %s</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">Mostrando %d día</item>
+        <item quantity="other">Mostrando %d días</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d día antes, a las</item>
+        <item quantity="other">%d días antes, a las</item>
+    </plurals>
+    <plurals name="recognized_event_count">
+        <item quantity="one">Se encontró %d evento</item>
+        <item quantity="other">Se encontraron %d eventos</item>
+    </plurals>
+    <plurals name="recognized_todo_count">
+        <item quantity="one">Se encontró %d tarea</item>
+        <item quantity="other">Se encontraron %d tareas</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d notificación nueva</item>
+        <item quantity="other">%d notificaciones nuevas</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Todos los días</item>
+        <item quantity="other">Cada %d días</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Todos los meses</item>
+        <item quantity="other">Cada %d meses</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Todas las semanas</item>
+        <item quantity="other">Cada %d semanas</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Todos los años</item>
+        <item quantity="other">Cada %d años</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Todos los días</item>
+        <item quantity="other">Cada %d días</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Repetir todos los días</item>
+        <item quantity="other">Repetir cada %d días</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">Cada %s día</item>
+        <item quantity="other">Cada %s días</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">Cada %2$s mes el %1$s</item>
+        <item quantity="other">Cada %2$s meses el %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">Cada %2$s semana el %1$s</item>
+        <item quantity="other">Cada %2$s semanas el %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Todos los meses</item>
+        <item quantity="other">Cada %d meses</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Repetir todos los meses el %1$s</item>
+        <item quantity="other">Repetir cada %2$d meses el día %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">Cada %2$s mes el %1$s</item>
+        <item quantity="other">Cada %2$s meses el %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Todas las semanas</item>
+        <item quantity="other">Cada %d semanas</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Repetir cada %1$s</item>
+        <item quantity="other">Repetir cada %2$d semanas el %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">Cada %2$s semana el %1$s</item>
+        <item quantity="other">Cada %2$s semanas el %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Todos los años</item>
+        <item quantity="other">Cada %d años</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Repetir todos los años</item>
+        <item quantity="other">Repetir cada %d años</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">Cada %s año</item>
+        <item quantity="other">Cada %s años</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">Tiene %3$d otro evento entre %1$s y %2$s.</item>
+        <item quantity="other">Tiene %3$d otros eventos entre %1$s y %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">Tiene %5$d otro evento entre %1$s %2$s y %3$s %4$s.</item>
+        <item quantity="other">Tiene %5$d otros eventos entre %1$s %2$s y %3$s %4$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">%1$d otro evento durante este período</item>
+        <item quantity="other">%1$d otros eventos durante este período</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • En %2$d día</item>
+        <item quantity="other">%1$s • En %2$d días</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • Hace %2$d día</item>
+        <item quantity="other">%1$s • Hace %2$d días</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">Completó %d tarea pendiente la semana pasada.</item>
+        <item quantity="other">Completó %d tareas pendientes la semana pasada.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">Completó %d tarea pendiente hasta ahora.</item>
+        <item quantity="other">Ha completado %d tareas pendiente hasta ahora.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 día antes</item>
+        <item quantity="other">%d días antes</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 hora antes</item>
+        <item quantity="other">%d horas antes</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 minuto antes</item>
+        <item quantity="other">%d minutos antes</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d evento sugerido</item>
+        <item quantity="other">%1$d eventos sugeridos</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d evento sugerido hoy</item>
+        <item quantity="other">%1$d eventos sugeridos hoy</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d tarea pendiente sugerida</item>
+        <item quantity="other">%1$d tareas pendientes sugeridas</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d tarea sugerida hoy</item>
+        <item quantity="other">%1$d tareas sugeridas hoy</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">¿Desea eliminar %d evento?</item>
+        <item quantity="other">¿Desea eliminar %d eventos?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">Se configuró %d recordatorio.</item>
+        <item quantity="other">Se configuraron %d recordatorios.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d aniversario</item>
+        <item quantity="other">%1$s • %2$d aniversario</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">Hasta %2$d aniversario de %1$s</item>
+        <item quantity="other">Hasta %2$d aniversario de %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • aniversario de %2$d años</item>
+        <item quantity="other">%1$s • aniversario de %2$d años</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • aniversario de %2$d años
+Días a partir de ahora"</item>
+        <item quantity="other">"%1$s • aniversario de %2$d años
+Días a partir de ahora"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">Cumpleaños de %1$s • En %2$d día</item>
+        <item quantity="other">Cumpleaños de %1$s • En %2$d días</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s cumple %2$d</item>
+        <item quantity="other">%1$s cumple %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s cumple %2$d</item>
+        <item quantity="other">%1$s cumple %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s cumple %2$d
+Días a partir de ahora"</item>
+        <item quantity="other">"%1$s cumple %2$d
+Días a partir de ahora"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s cumple %2$d</item>
+        <item quantity="other">%1$s cumple %2$d</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">Se eliminará %1$s tarea pendiente de forma permanente de este dispositivo, de la nube y de otros dispositivos sincronizados.</item>
+        <item quantity="other">Se eliminarán %1$s tareas pendientes de forma permanente de este dispositivo, de la nube y de otros dispositivos sincronizados.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">¿Desea eliminar %1$s tarea pendiente?</item>
+        <item quantity="other">¿Desea eliminar %1$s tareas pendientes?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="total_week">
+        <item quantity="one">%1$d semana</item>
+        <item quantity="other">%1$d semanas</item>
+    </plurals>
+</resources>

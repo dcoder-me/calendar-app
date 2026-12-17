@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/today_menu" android:visible="true" app:actionViewClass="com.android.calendar.ui.widget.TodayMenu" app:showAsAction="always" />
+    <item android:id="@id/handoff_mouth" android:visible="true" app:actionViewClass="com.android.calendar.ui.widget.HandoffMouthMenu" app:showAsAction="always" />
+    <item android:id="@id/todo_button" android:visible="false" android:title="@string/calendar_menu" app:actionViewClass="com.android.calendar.ui.widget.TodoMenuView" app:showAsAction="always" />
+    <item android:id="@id/add_event_task" android:visible="true" app:actionViewClass="com.android.calendar.ui.widget.AddEventTaskMenu" app:showAsAction="always" />
+    <group android:id="@id/group1">
+        <item android:id="@id/search_event" android:title="@string/search_title" app:showAsAction="never" />
+        <item android:id="@id/school_table" android:title="@string/course_table" app:showAsAction="never" />
+        <item android:id="@id/goto_specified_day" android:title="@string/goto_specified_day" app:showAsAction="never" />
+        <item android:id="@id/speech" android:title="@string/speech_create_event" app:showAsAction="never" />
+    </group>
+    <group android:id="@id/group2">
+        <item android:id="@id/subscribe_service" android:title="@string/subscribe_service" app:showAsAction="never" />
+        <item android:id="@id/schedule_sync_import" android:title="@string/mine_schedule_import" app:showAsAction="never" />
+    </group>
+    <group android:id="@id/group_setting">
+        <item android:id="@id/setting" android:title="@string/preferences_title" app:showAsAction="never" />
+    </group>
+</menu>

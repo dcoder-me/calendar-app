@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/root_view" android:tag="layout/activity_create_event_task_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/include_title_bar" app:layout_constraintTop_toTopOf="parent" layout="@layout/create_event_title_bar" />
+    <LinearLayout android:orientation="vertical" android:id="@id/content_view" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/include_title_bar">
+        <FrameLayout android:id="@id/fl_tab_content" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.coui.appcompat.segmentbutton.COUISegmentButtonLayout android:layout_gravity="center" android:id="@id/tab_layout" android:paddingTop="@dimen/dp_4" android:paddingBottom="@dimen/dp_4" android:layout_width="match_parent" android:layout_height="@dimen/title_sliding_picker_height" android:layout_marginTop="@dimen/dp_8" android:layout_marginBottom="@dimen/dp_6" android:paddingStart="@dimen/dp_4" android:paddingEnd="@dimen/dp_4" android:layout_marginHorizontal="@dimen/dp_16" android:forceDarkAllowed="false" app:UnSelectedTextColor="@color/create_event_tab_text" app:enableResponsiveWidth="false" app:selectedTextColor="@color/bottom_tab_select_color" style="@style/SegmentButton" />
+        </FrameLayout>
+        <com.android.calendar.customviews.ProgressDivider android:id="@id/content_divider_line" android:layout_width="match_parent" android:layout_height="@dimen/divider_background_height" android:alpha="0.0" android:paddingStart="@dimen/common_margin" android:paddingEnd="@dimen/common_margin" />
+        <FrameLayout android:id="@id/frame_layout" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

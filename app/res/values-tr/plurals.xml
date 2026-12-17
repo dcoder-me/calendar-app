@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">%s gün sonra</item>
+        <item quantity="other">%s gün sonra</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s gün önce</item>
+        <item quantity="other">%s gün önce</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">%d gerçekleşmeden sonra bitir</item>
+        <item quantity="other">%d gerçekleşmeden sonra bitir</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">%s kez meydana geldikten sonra</item>
+        <item quantity="other">%s kez meydana geldikten sonra</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Tek seferde en fazla %1$s öğe seçilebilir</item>
+        <item quantity="other">Tek seferde en fazla %1$s öğe seçilebilir</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">%1$s seçili</item>
+        <item quantity="other">%1$s seçili</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">%d mesaj silinsin mi</item>
+        <item quantity="other">%d mesajı sil</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">%s kişi seçildi</item>
+        <item quantity="other">%d kişi seçildi</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d ay</item>
+        <item quantity="other">%1$s ‧ %2$d ay</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d yıl</item>
+        <item quantity="other">%1$s ‧ %2$d yıl</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s yıl dönümü</item>
+        <item quantity="other">%s. yıl dönümü</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d yaşında</item>
+        <item quantity="other">%1$s ‧ %2$d yaşında</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d doğum günü</item>
+        <item quantity="other">%1$s ‧ %2$d. doğum günü</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d. yıl dönümü</item>
+        <item quantity="other">%1$s ‧ %2$d. yıl dönümü</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">gün önce</item>
+        <item quantity="other">gün önce</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s gün</item>
+        <item quantity="other">%s gün</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Sayfa %1$d / %2$d</item>
+        <item quantity="other">Sayfa %1$d / %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ %2$d gün sonra</item>
+        <item quantity="other">%1$s ‧ %2$d gün sonra</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">gün</item>
+        <item quantity="other">gün</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d gün</item>
+        <item quantity="other">%d gün</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d etkinlik kalıcı olarak silinecektir.</item>
+        <item quantity="other">%d etkinlik kalıcı olarak silinecektir.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">%1$s yapılacak iş silinsin mi?</item>
+        <item quantity="other">%1$s yapılacak iş silinsin mi?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s yapılacak iş kalıcı olarak silinecektir.</item>
+        <item quantity="other">%1$s yapılacak iş kalıcı olarak silinecektir.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">%d kez meydana geldikten sonra</item>
+        <item quantity="other">%d kez meydana geldikten sonra</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d defa</item>
+        <item quantity="other">%d defa</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d davet edildi</item>
+        <item quantity="other">%d davet edildi</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d saat</item>
+        <item quantity="other">%d saat</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d öğe seçildi</item>
+        <item quantity="other">%d seçili</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d seçili</item>
+        <item quantity="other">%d seçili</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d kişi</item>
+        <item quantity="other">%d kişi</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d dakika</item>
+        <item quantity="other">%d dakika</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d yeni bildirim</item>
+        <item quantity="other">%d yeni bildirim</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">Yapılacak %1$d iş</item>
+        <item quantity="other">%1$d yapılacak iş</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">%d gün içinde herhangi bir etkinlik yok</item>
+        <item quantity="other">%d gün içinde herhangi bir etkinlik yok</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d meyana gelme</item>
+        <item quantity="other">%d meydana gelme</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s doğum günü</item>
+        <item quantity="other">%s doğum günü</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">%d gün gösteriliyor</item>
+        <item quantity="other">%d gün gösteriliyor</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d gün önce, saat</item>
+        <item quantity="other">%d gün önce, saat</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d yeni bildirim</item>
+        <item quantity="other">%d yeni bildirim</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Her gün</item>
+        <item quantity="other">Her %d günde bir</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Her ay</item>
+        <item quantity="other">Her %d ayda bir</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Her hafta</item>
+        <item quantity="other">Her %d haftada bir</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Her yıl</item>
+        <item quantity="other">Her %d yılda bir</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Her gün</item>
+        <item quantity="other">Her %d günde bir</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Her gün tekrarla</item>
+        <item quantity="other">Her %d günde bir tekrarla</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">Her %s günde bir</item>
+        <item quantity="other">Her %s günde bir</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">Her %2$s ayda bir, %1$s günü</item>
+        <item quantity="other">Her %2$s ayda bir, %1$s günü</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">Her %2$s haftada bir, %1$s günü</item>
+        <item quantity="other">Her %2$s haftada bir, %1$s günü</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Her ay</item>
+        <item quantity="other">Her %d ayda bir</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Her ayın %1$s günü tekrarla</item>
+        <item quantity="other">Her %2$d ayda bir %1$s. gün tekrarla</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">Her %2$s ayda bir, %1$s günü</item>
+        <item quantity="other">Her %2$s ayda bir, %1$s günü</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Her hafta</item>
+        <item quantity="other">Her %d haftada bir</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Her %1$s tekrarla</item>
+        <item quantity="other">Her %2$d haftada bir %1$s günü tekrarla</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">Her %2$s haftada bir, %1$s günü</item>
+        <item quantity="other">Her %2$s haftada bir, %1$s günü</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Her yıl</item>
+        <item quantity="other">Her %d yılda bir</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Her yıl tekrarla</item>
+        <item quantity="other">Her %d yılda bir tekrarla</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">Her %s yılda</item>
+        <item quantity="other">Her %s yılda bir</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">%1$s ile %2$s arasında %3$d başka etkinliğiniz var.</item>
+        <item quantity="other">%1$s ile %2$s arasında %3$d başka etkinliğiniz var.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">%1$s %2$s ile %3$s %4$s arasında %5$d başka etkinliğiniz var.</item>
+        <item quantity="other">%1$s %2$s ile %3$s %4$s arasında %5$d başka etkinliğiniz var.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">Bu sürede %1$d başka etkinlik</item>
+        <item quantity="other">Bu sürede %1$d başka etkinlik</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • %2$d gün sonra</item>
+        <item quantity="other">%1$s • %2$d gün sonra</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • %2$d gün önce</item>
+        <item quantity="other">%1$s • %2$d gün önce</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">Geçen hafta %d yapılacak işi tamamladınız.</item>
+        <item quantity="other">Geçen hafta %d yapılacak işi tamamladınız.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">Şu ana kadar %d yapılacak işi tamamladınız.</item>
+        <item quantity="other">Şu ana kadar %d yapılacak işi tamamladınız.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 gün önce</item>
+        <item quantity="other">%d gün önce</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 saat önce</item>
+        <item quantity="other">%d saat önce</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 dakika önce</item>
+        <item quantity="other">%d dakika önce</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d önerilen etkinlik</item>
+        <item quantity="other">%1$dönerilen etkinlikler</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d bugün önerilen etkinlik</item>
+        <item quantity="other">%1$d bugün önerilen etkinlikler</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">Bugün önerilenler %1$d yapılacak iş</item>
+        <item quantity="other">Bugün önerilenler %1$d yapılacak iş</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d bugün önerilenler yapılacak iş</item>
+        <item quantity="other">%1$d bugün önerilenler yapılacak işler</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">%d etkinlik silinsin mi?</item>
+        <item quantity="other">%d etkinlik silinsin mi?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">%d anımsatıcı ayarlandı.</item>
+        <item quantity="other">%d anımsatıcı ayarlandı.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d. yıl dönümü</item>
+        <item quantity="other">%1$s • %2$d. yıl dönümü</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">%1$s olayının %2$d. yıl dönümüne kadar</item>
+        <item quantity="other">%1$s olayının %2$d. yıl dönümüne kadar</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d-yıl dönümü</item>
+        <item quantity="other">%1$s • %2$d-yıl dönümü</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d-yıl dönümü
+Gün sonra"</item>
+        <item quantity="other">"%1$s • %2$d-yıl dönümü
+Gün sonra"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">%1$s isimli kullanıcının doğum günü • %2$d gün içinde</item>
+        <item quantity="other">%1$s isimli kullanıcının doğum günü • %2$d gün içinde</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s %2$d yaşında</item>
+        <item quantity="other">%1$s %2$d yaşında</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s %2$d yaşında</item>
+        <item quantity="other">%1$s %2$d yaşında</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s %2$d yaşında
+Gün sonra"</item>
+        <item quantity="other">"%1$s %2$d yaşında
+Gün sonra"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s %2$d yaşında</item>
+        <item quantity="other">%1$s %2$d yaşında</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s yapılacak iş bu cihazdan, buluttan ve diğer eşitlenen cihazlardan kalıcı olarak silinecek.</item>
+        <item quantity="other">%1$s yapılacak işler bu cihazdan, buluttan ve diğer eşitlenen cihazlardan kalıcı olarak silinecek.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">%1$s yapılacak iş silinsin mi?</item>
+        <item quantity="other">%1$s yapılacak işler silinsin mi?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">Over %s dag</item>
+        <item quantity="other">Over %s dagen</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s dag geleden</item>
+        <item quantity="other">%s dagen geleden</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">Beëindig na %d keer</item>
+        <item quantity="other">Beëindig na %d keer</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">Na %s keer</item>
+        <item quantity="other">Na %s keer</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Er kan maar %1$s item tegelijk worden geselecteerd</item>
+        <item quantity="other">Er kunnen maar %1$s items tegelijk worden geselecteerd</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">%1$s geselecteerd</item>
+        <item quantity="other">%1$s geselecteerd</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">%d bericht verwijderen</item>
+        <item quantity="other">%d berichten verwijderen</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">Eén contact geselecteerd</item>
+        <item quantity="other">%d contacten geselecteerd</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d maand</item>
+        <item quantity="other">%1$s ‧ %2$d maanden</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d jaar</item>
+        <item quantity="other">%1$s ‧ %2$d jaar</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s jubileum</item>
+        <item quantity="other">%se jubileum</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d jaar oud</item>
+        <item quantity="other">%1$s ‧ %2$d jaar oud</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d verjaardag</item>
+        <item quantity="other">%1$s ‧ %2$d verjaardag</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d jubileum</item>
+        <item quantity="other">%1$s ‧ %2$de jubileum</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">dag geleden</item>
+        <item quantity="other">dagen geleden</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s dag</item>
+        <item quantity="other">%s dagen</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Pagina %1$d van %2$d</item>
+        <item quantity="other">Pagina %1$d van %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ Over %2$d dag</item>
+        <item quantity="other">%1$s ‧ Over %2$d dagen</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">dag</item>
+        <item quantity="other">dagen</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d dag</item>
+        <item quantity="other">%d dagen</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d afspraak wordt permanent verwijderd.</item>
+        <item quantity="other">%d afspraken wordt permanent verwijderd.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">%1$s taak verwijderen?</item>
+        <item quantity="other">%1$s taken verwijderen?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s taak wordt permanent verwijderd.</item>
+        <item quantity="other">%1$s taken worden permanent verwijderd.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">Na %d keer</item>
+        <item quantity="other">Na %d keer</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d keer</item>
+        <item quantity="other">%d keer</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d uitgenodigd</item>
+        <item quantity="other">%d uitgenodigd</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d uur</item>
+        <item quantity="other">%d uur</item>
+    </plurals>
+    <plurals name="image_size_not_supported_over_n_mb">
+        <item quantity="one">Afbeeldingen groter dan %d MB worden niet ondersteund</item>
+        <item quantity="other">Afbeeldingen groter dan %d MB worden niet ondersteund</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d geselecteerd</item>
+        <item quantity="other">%d geselecteerd</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d geselecteerd</item>
+        <item quantity="other">%d geselecteerd</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d persoon</item>
+        <item quantity="other">%d personen</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d minuut</item>
+        <item quantity="other">%d minuten</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nieuwe melding</item>
+        <item quantity="other">%d nieuwe meldingen</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d taak</item>
+        <item quantity="other">%1$d taken</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">De komende %d dag geen afspraken</item>
+        <item quantity="other">De komende %d dagen geen afspraken</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d keer</item>
+        <item quantity="other">%d keer</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s verjaardag</item>
+        <item quantity="other">%s verjaardag</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">%d dag weergegeven</item>
+        <item quantity="other">%d dagen weergegeven</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d dag van tevoren om</item>
+        <item quantity="other">%d dagen van tevoren om</item>
+    </plurals>
+    <plurals name="recognized_event_count">
+        <item quantity="one">%d afspraak gevonden</item>
+        <item quantity="other">%d afspraken gevonden</item>
+    </plurals>
+    <plurals name="recognized_todo_count">
+        <item quantity="one">%d taak gevonden</item>
+        <item quantity="other">%d taken gevonden</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d nieuwe melding</item>
+        <item quantity="other">%d nieuwe meldingen</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Elke dag</item>
+        <item quantity="other">Om de %d dagen</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Elke maand</item>
+        <item quantity="other">Om de %d maanden</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Elke week</item>
+        <item quantity="other">Om de %d weken</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Elk jaar</item>
+        <item quantity="other">Om de %d jaar</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Elke dag</item>
+        <item quantity="other">Om de %d dagen</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Herhaal elke dag</item>
+        <item quantity="other">Herhaal elke %d dagen</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">Elke %s dag</item>
+        <item quantity="other">Om de %s dagen</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">Elke %2$s maand op %1$s</item>
+        <item quantity="other">Elke %2$s maanden op %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">Elke %2$s week op %1$s</item>
+        <item quantity="other">Elke %2$s weken op %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Elke maand</item>
+        <item quantity="other">Om de %d maanden</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Herhaal elke maand op %1$s</item>
+        <item quantity="other">Herhaal elke %2$d maanden op %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">Elke %2$s maand op %1$s</item>
+        <item quantity="other">Elke %2$s maanden op %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Elke week</item>
+        <item quantity="other">Om de %d weken</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Herhaal elke %1$s</item>
+        <item quantity="other">Herhaal elke %2$d weken op %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">Elke %2$s week op %1$s</item>
+        <item quantity="other">Elke %2$s weken op %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Elk jaar</item>
+        <item quantity="other">Om de %d jaar</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Herhaal elk jaar</item>
+        <item quantity="other">Herhaal elke %d jaar</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">Elk %s jaar</item>
+        <item quantity="other">Om de %s jaar</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">U hebt tussen %1$s en %2$s %3$d andere afspraak.</item>
+        <item quantity="other">U hebt tussen %1$s en %2$s %3$d andere afspraken.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">U hebt tussen %1$s %2$s en %3$s %4$s %5$d andere afspraak.</item>
+        <item quantity="other">U hebt tussen %1$s %2$s en %3$s %4$s %5$d andere afspraken.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">%1$d andere afspraak in deze periode</item>
+        <item quantity="other">%1$d andere afspraken in deze periode</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • Over %2$d dag</item>
+        <item quantity="other">%1$s • Over %2$d dagen</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • %2$d dag geleden</item>
+        <item quantity="other">%1$s • %2$d dagen geleden</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">U hebt vorige week %d taken voltooid.</item>
+        <item quantity="other">U hebt vorige week %d taken voltooid.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">U hebt tot nu toe %d taak voltooid.</item>
+        <item quantity="other">U hebt tot nu toe %d taken voltooid.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 dag voor aanvang</item>
+        <item quantity="other">%d dagen voor aanvang</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 uur voor aanvang</item>
+        <item quantity="other">%d uur voor aanvang</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 minuut voor aanvang</item>
+        <item quantity="other">%d minuten voor aanvang</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d voorgestelde afspraak</item>
+        <item quantity="other">%1$d voorgestelde afspraken</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d heeft een suggestie gedaan voor een afspraak vandaag</item>
+        <item quantity="other">%1$d heeft suggesties gedaan voor afspraken vandaag</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d taaksuggestie</item>
+        <item quantity="other">%1$d taaksuggesties</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d taaksuggestie vandaag</item>
+        <item quantity="other">%1$d taaksuggesties taken vandaag</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">%d afspraak verwijderen?</item>
+        <item quantity="other">%d afspraken verwijderen?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">Er is %d herinnering ingesteld.</item>
+        <item quantity="other">Er zijn %d herinneringen ingesteld.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d jubileum</item>
+        <item quantity="other">%1$s • %2$d jubileum</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">Tot %2$d trouwdag van %1$s</item>
+        <item quantity="other">Tot %2$d trouwdag van %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d-jarig jubileum</item>
+        <item quantity="other">%1$s • %2$d-jarig jubileum</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d-jarig jubileum
+Dagen na nu"</item>
+        <item quantity="other">"%1$s • %2$d-jarig jubileum
+Dagen na nu"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">Verjaardag van %1$s • Over %2$d dag</item>
+        <item quantity="other">Verjaardag van %1$s • Over %2$d dagen</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s wordt %2$d</item>
+        <item quantity="other">%1$s wordt %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s wordt %2$d</item>
+        <item quantity="other">%1$s wordt %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s wordt %2$d
+Dagen na nu"</item>
+        <item quantity="other">"%1$s wordt %2$d
+Dagen na nu"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s wordt %2$d</item>
+        <item quantity="other">%1$s wordt %2$d</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s taak wordt permanent verwijderd van dit apparaat, uit de cloud en van andere gesynchroniseerde apparaten.</item>
+        <item quantity="other">%1$s taken worden permanent verwijderd van dit apparaat, uit de cloud en van andere gesynchroniseerde apparaten.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">%1$s taak verwijderen?</item>
+        <item quantity="other">%1$s taken verwijderen?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="total_week">
+        <item quantity="one">%1$d week</item>
+        <item quantity="other">%1$d weken</item>
+    </plurals>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root_view" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.calendar.customviews.PermissionSettingView android:gravity="center" android:id="@id/permission_settings_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <include layout="@layout/appbar_with_divider_layout" />
+    <RelativeLayout android:id="@id/progress_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.oplus.anim.EffectiveAnimationView android:id="@id/progress_bar" android:layout_width="@dimen/loading_full_page_lottie_width" android:layout_height="@dimen/loading_full_page_lottie_height" android:layout_centerInParent="true" app:anim_loop="true" />
+        <TextView android:textAppearance="?android:textAppearanceSmall" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/netdisk_refreshing" android:layout_below="@id/progress_bar" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <include android:id="@id/empty_ll" android:visibility="gone" layout="@layout/empty_layout" />
+    <LinearLayout android:id="@id/content_view" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.android.calendar.oppo.alertsettings.music.MusicFilePickerListView android:id="@id/file_pick_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </LinearLayout>
+</LinearLayout>

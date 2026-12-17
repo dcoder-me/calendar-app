@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/dp_20" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/normal_bottom_sheet_toolbar" android:layout_width="match_parent" android:layout_height="50.0dp" />
+    <TextView android:textSize="@dimen/sp_12" android:textColor="@color/calendar_slide_menu_year_normal_color" android:layout_gravity="center_horizontal" android:id="@id/tv_remark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_8" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/EditEventItemPadding">
+        <View android:background="@drawable/repeat_freq_number_picker_bg" android:layout_width="match_parent" android:layout_height="38.0dp" android:layout_centerInParent="true" android:forceDarkAllowed="false" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/layout_picker" android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="ltr">
+            <com.coui.appcompat.picker.COUINumberPicker android:layout_gravity="center_vertical" android:id="@id/picker_interval_number" android:layout_width="@dimen/coui_numberpicker_width_middle" android:layout_height="@dimen/dp_150" app:couiPickerRowNumber="3" app:couiVibrateLevel="crisp" />
+            <com.coui.appcompat.picker.COUINumberPicker android:layout_gravity="center_vertical" android:id="@id/picker_interval_type" android:layout_width="@dimen/coui_numberpicker_width_middle" android:layout_height="@dimen/dp_150" app:couiPickerRowNumber="3" app:couiVibrateLevel="soft" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">%s రోజులో</item>
+        <item quantity="other">%s రోజుల్లో</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s రోజు క్రితం</item>
+        <item quantity="other">%s రోజుల క్రితం</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">ప్రతి %d సంఘటన తర్వాత ముగించండి</item>
+        <item quantity="other">ప్రతి %d సంఘటనలు తర్వాత ముగించండి</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">%s పర్యాయం తర్వాత</item>
+        <item quantity="other">%s పర్యాయాల తర్వాత</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">ఒకేసారి %1$s కంటే ఎక్కువ అంశాన్ని ఎంచుకోలేరు</item>
+        <item quantity="other">ఒకేసారి %1$s కంటే ఎక్కువ అంశాలను ఎంచుకోలేరు</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">%1$s ఎంచుకున్నారు</item>
+        <item quantity="other">%1$s ఎంచుకున్నారు</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">%d సందేశాన్ని తొలగించు</item>
+        <item quantity="other">%d సందేశాలను తొలగించు</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">%s కాంటాక్ట్ ఎంపిక చేయబడ్డాయి</item>
+        <item quantity="other">%d కాంటాక్ట్‌లు ఎంపిక చేయబడ్డాయి</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d నెల</item>
+        <item quantity="other">%1$s ‧ %2$d నెలలు</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d ఏడాది</item>
+        <item quantity="other">%1$s ‧ %2$d ఏళ్లు</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s వార్షికోత్సవం</item>
+        <item quantity="other">%sవ వార్షికోత్సవం</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d ఏడాది వయస్సు</item>
+        <item quantity="other">%1$s ‧ %2$d ఏళ్ల వయస్సు</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d పుట్టిన రోజు</item>
+        <item quantity="other">%1$s ‧ %2$dవ పుట్టినరోజు</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d వార్షికోత్సవం</item>
+        <item quantity="other">%1$s ‧ %2$dవ వార్షికోత్సవం</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">రోజు క్రితం</item>
+        <item quantity="other">రోజుల క్రితం</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s రోజు</item>
+        <item quantity="other">%s రోజులు</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">పేజీ %1$d లో %2$d</item>
+        <item quantity="other">పేజీ %1$d లో %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ %2$d రోజులో</item>
+        <item quantity="other">%1$s ‧ %2$d రోజుల్లో</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">రోజు</item>
+        <item quantity="other">రోజులు</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d రోజు</item>
+        <item quantity="other">%d రోజులు</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d ఈవెంట్ శాశ్వతంగా తొలగించబడుతుంది.</item>
+        <item quantity="other">%d ఈవెంట్‌లు శాశ్వతంగా తొలగించబడతాయి.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">%1$s చేయాల్సినవి తొలగించాలా?</item>
+        <item quantity="other">%1$s చేయాల్సినవి తొలగించాలా?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s చేయాల్సినవి శాశ్వతంగా తొలగించబడుతుంది.</item>
+        <item quantity="other">%1$s చేయాల్సినవి శాశ్వతంగా తొలగించబడతాయి.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">%d పర్యాయం తర్వాత</item>
+        <item quantity="other">%d పర్యాయాల తర్వాత</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d సారి</item>
+        <item quantity="other">%d సార్లు</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d ఆహ్వానించబడ్డారు</item>
+        <item quantity="other">%d ఆహ్వానించబడ్డారు</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d గంట</item>
+        <item quantity="other">%d గంటలు</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d ఎంచుకున్నారు</item>
+        <item quantity="other">%d ఎంచుకున్నారు</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d ఎంచుకున్నారు</item>
+        <item quantity="other">%d ఎంచుకున్నారు</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d వ్యక్తి</item>
+        <item quantity="other">%d వ్యక్తులు</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d నిమిషం</item>
+        <item quantity="other">%d నిమిషాలు</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d చేయాల్సినవి</item>
+        <item quantity="other">%1$d చేయాల్సినవి ఉన్నాయి</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">%d రోజులో ఈవెంట్‌లు ఏవీ లేవు</item>
+        <item quantity="other">%d రోజుల్లో ఈవెంట్‌లు ఏవీ లేవు</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d జరిగింది</item>
+        <item quantity="other">%d జరిగినివి</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s పుట్టిన రోజు</item>
+        <item quantity="other">%sవ పుట్టినరోజు</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">%d రోజును చూపుతోంది</item>
+        <item quantity="other">%d రోజులను చూపుతోంది</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d రోజుల ముందే వద్ద</item>
+        <item quantity="other">%d రోజుల ముందే వద్ద</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d కొత్త నోటిఫికేషన్</item>
+        <item quantity="other">%d కొత్త నోటిఫికేషన్‌లు</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">ప్రతి రోజు</item>
+        <item quantity="other">ప్రతి %d రోజులకు</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">ప్రతి నెల</item>
+        <item quantity="other">ప్రతి %d నెలలకు</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">ప్రతి వారం</item>
+        <item quantity="other">ప్రతి %d వారాలకు</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">ప్రతి సంవత్సరం</item>
+        <item quantity="other">ప్రతి %d సంవత్సరాలకు</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">ప్రతి రోజు</item>
+        <item quantity="other">ప్రతి %d రోజులకు</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">ప్రతి రోజు పునరావృతం చేయండి</item>
+        <item quantity="other">ప్రతి %d రోజులకు పునరావృతం చేయండి</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">ప్రతి %s రోజుకు</item>
+        <item quantity="other">ప్రతి %s రోజులకు</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">ప్రతి %2$s నెలా %1$sన</item>
+        <item quantity="other">ప్రతి %2$s నెలలకు %1$s‌న</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">ప్రతి %2$s వారం %1$sన</item>
+        <item quantity="other">ప్రతి %2$s వారాలకు %1$sన</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">ప్రతి నెల</item>
+        <item quantity="other">ప్రతి %d నెలలకు</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">ప్రతి నెలా %1$sన పునరావృతం చేయండి</item>
+        <item quantity="other">ప్రతి %2$d నెలలకు %1$s తేదీన పునరావృతం చేయండి</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">ప్రతి %2$s నెలా %1$sన</item>
+        <item quantity="other">ప్రతి %2$s నెలలకు %1$s‌న</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">ప్రతి వారం</item>
+        <item quantity="other">ప్రతి %d వారాలకు</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">ప్రతి %1$sన పునరావృతం చేయండి</item>
+        <item quantity="other">%1$sలో ప్రతి %2$d వారాలకు పునరావృతం చేయండి</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">ప్రతి %2$s వారం %1$sన</item>
+        <item quantity="other">ప్రతి %2$s వారాలకు %1$sన</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">ప్రతి సంవత్సరం</item>
+        <item quantity="other">ప్రతి %d సంవత్సరాలకు</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">ప్రతి సంవత్సరం పునరావృతం చేయండి</item>
+        <item quantity="other">ప్రతి %d సంవత్సరాలకు పునరావృతం చేయండి</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">ప్రతి %s సంవత్సరానికి</item>
+        <item quantity="other">ప్రతి %s సంవత్సరాలకు</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">మీరు %3$d మరియు %1$s మధ్య %2$s ఇతర ఈవెంట్ ఉంది.</item>
+        <item quantity="other">మీరు %3$d మరియు %1$s మధ్య %2$s ఇతర ఈవెంట్‌లు ఉన్నాయి.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">మీకు %1$s %2$s మరియు %3$s %4$s మధ్య %5$d ఇతర ఈవెంట్ ఉంది.</item>
+        <item quantity="other">మీకు %1$s %2$s మరియు %3$s %4$s మధ్య %5$d ఇతర ఈవెంట్‌లు ఉన్నాయి.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">ఈ వ్యవధిలో %1$d ఇతర ఈవెంట్ ఉంది</item>
+        <item quantity="other">ఈ వ్యవధిలో %1$d ఇతర ఈవెంట్‌లు ఉన్నాయి</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • %2$d రోజులో</item>
+        <item quantity="other">%1$s • %2$d రోజుల్లో</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • %2$d రోజు క్రితం</item>
+        <item quantity="other">%1$s • %2$d రోజుల క్రితం</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">మీరు గత వారం %d చేయాల్సినవి పూర్తి చేశారు.</item>
+        <item quantity="other">మీరు గత వారం %d చేయాల్సినవి పూర్తి చేశారు.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">మీరు ఇప్పటి వరకు %d చేయాల్సినది పూర్తి చేశారు.</item>
+        <item quantity="other">మీరు ఇప్పటి వరకు %d చేయాల్సినవి పూర్తి చేశారు.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 రోజు క్రితం</item>
+        <item quantity="other">%d రోజుల ముందు</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 గంట ముందు</item>
+        <item quantity="other">%d గంటల ముందు</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 నిమిషం ముందు</item>
+        <item quantity="other">%d నిమిషాల ముందు</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d సూచించిన ఈవెంట్</item>
+        <item quantity="other">%1$d సూచించిన ఈవెంట్‌లు</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">ఈరోజు %1$d సూచించబడిన ఈవెంట్ ఉంది</item>
+        <item quantity="other">ఈరోజు %1$d సూచించబడిన ఈవెంట్‌లు ఉన్నాయి</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d సూచించబడిన చేయాల్సినవి</item>
+        <item quantity="other">%1$d సూచించబడిన చేయాల్సినవి</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">ఈరోజు %1$d సూచించబడిన పని ఉంది</item>
+        <item quantity="other">ఈరోజు %1$d సూచించబడిన పనులు ఉన్నాయి</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">%d ఈవెంట్‌ను తొలగించాలా?</item>
+        <item quantity="other">%d ఈవెంట్‌లను తొలగించాలా?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">%d రిమైండర్ సెట్ అయింది.</item>
+        <item quantity="other">%d రిమైండర్‌లు సెట్ చేయబడ్డాయి.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d వార్షికోత్సవం</item>
+        <item quantity="other">%1$s • %2$d వార్షికోత్సవం</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">%1$s యొక్క %2$d‌‌వ వార్షికోత్సవం వరకు</item>
+        <item quantity="other">%1$s యొక్క %2$d‌‌వ వార్షికోత్సవం వరకు</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d సంవత్సర వార్షికోత్సవం</item>
+        <item quantity="other">%1$s • %2$d సంవత్సర వార్షికోత్సవం</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d సంవత్సరాల వార్షికోత్సవం
+నేటి నుండి ఇన్ని రోజులకు"</item>
+        <item quantity="other">"%1$s • %2$d సంవత్సరాల వార్షికోత్సవం
+నేటి నుండి ఇన్ని రోజులకు"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">%1$s యొక్క పుట్టినరోజు • %2$d రోజులో</item>
+        <item quantity="other">%1$s యొక్క పుట్టినరోజు • %2$d రోజులలో</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s‌కి %2$d నిండుతాయి</item>
+        <item quantity="other">%1$s‌కి %2$d నిండుతాయి</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s‌కి %2$d నిండుతాయి</item>
+        <item quantity="other">%1$s‌కి %2$d నిండుతాయి</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s‌కి %2$d నిండుతాయి
+నేటి నుండి ఇన్ని రోజులకు"</item>
+        <item quantity="other">"%1$s‌కి %2$d నిండుతాయి
+నేటి నుండి ఇన్ని రోజులకు"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s‌కి %2$d నిండుతాయి</item>
+        <item quantity="other">%1$s‌కి %2$d నిండుతాయి</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">ఈ పరికరం, క్లౌడ్ మరియు ఇతర సింక్ చేసిన పరికరాల నుండి %1$s చేయాల్సినవి శాశ్వతంగా తొలగించబడతాయి.</item>
+        <item quantity="other">ఈ పరికరం, క్లౌడ్ మరియు ఇతర సింక్ చేసిన పరికరాల నుండి %1$s చేయాల్సినవి శాశ్వతంగా తొలగించబడతాయి.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">%1$s చేయాల్సినవి తొలగించాలా?</item>
+        <item quantity="other">%1$s చేయాల్సినవి తొలగించాలా?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

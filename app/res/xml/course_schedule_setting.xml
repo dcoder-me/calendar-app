@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:oplus="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:persistent="false" android:key="schedule_total_setting" oplus:isPreferenceVisible="true">
+        <com.coui.appcompat.preference.COUIMenuPreference android:title="@string/single_course_time" android:key="single_course_time" />
+        <com.coui.appcompat.preference.COUIMenuPreference android:title="@string/break_between_classes" android:key="key_break_between_classes_preference" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:persistent="false" android:key="morning_courses" oplus:isPreferenceVisible="true">
+        <com.android.calendar.card.schooltimetable.view.COUICustomStepperPreference android:persistent="false" android:title="@string/morning_courses_number" android:key="morning_course_number_setting" android:defaultValue="4" oplus:couiMaximum="10" oplus:couiMinimum="0" oplus:defaultValue="4" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:persistent="false" android:key="afternoon_courses">
+        <com.android.calendar.card.schooltimetable.view.COUICustomStepperPreference android:persistent="false" android:title="@string/afternoon_courses_number" android:key="afternoon_course_number_setting" android:defaultValue="4" oplus:couiMaximum="10" oplus:couiMinimum="0" oplus:defaultValue="4" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:persistent="false" android:key="night_courses">
+        <com.android.calendar.card.schooltimetable.view.COUICustomStepperPreference android:persistent="false" android:title="@string/night_courses_node_number" android:key="night_course_number_setting" android:defaultValue="3" oplus:couiMaximum="10" oplus:couiMinimum="0" oplus:defaultValue="3" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</androidx.preference.PreferenceScreen>

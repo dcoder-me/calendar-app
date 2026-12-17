@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/ll_selected" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/dp_9" android:paddingEnd="@dimen/dp_9"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coloros.anim.EffectiveAnimationView android:layout_gravity="center" android:id="@id/color_1" android:layout_width="0.0dp" android:layout_height="@dimen/dp_24" android:layout_weight="1.0" app:anim_colorFilter="@color/calendar_color_1" app:anim_fileName="select_anim.json" />
+    <com.coloros.anim.EffectiveAnimationView android:layout_gravity="center" android:id="@id/color_2" android:layout_width="0.0dp" android:layout_height="@dimen/dp_24" android:layout_weight="1.0" app:anim_colorFilter="@color/calendar_color_2" app:anim_fileName="select_anim.json" />
+    <com.coloros.anim.EffectiveAnimationView android:layout_gravity="center" android:id="@id/color_3" android:layout_width="0.0dp" android:layout_height="@dimen/dp_24" android:layout_weight="1.0" app:anim_colorFilter="@color/calendar_color_3" app:anim_fileName="select_anim.json" />
+    <com.coloros.anim.EffectiveAnimationView android:layout_gravity="center" android:id="@id/color_4" android:layout_width="0.0dp" android:layout_height="@dimen/dp_24" android:layout_weight="1.0" app:anim_colorFilter="@color/calendar_color_4" app:anim_fileName="select_anim.json" />
+    <com.coloros.anim.EffectiveAnimationView android:layout_gravity="center" android:id="@id/color_5" android:layout_width="0.0dp" android:layout_height="@dimen/dp_24" android:layout_weight="1.0" app:anim_colorFilter="@color/calendar_color_5" app:anim_fileName="select_anim.json" />
+    <com.coloros.anim.EffectiveAnimationView android:layout_gravity="center" android:id="@id/color_6" android:layout_width="0.0dp" android:layout_height="@dimen/dp_24" android:layout_weight="1.0" app:anim_colorFilter="@color/calendar_color_6" app:anim_fileName="select_anim.json" />
+    <com.coloros.anim.EffectiveAnimationView android:layout_gravity="center" android:id="@id/color_7" android:layout_width="0.0dp" android:layout_height="@dimen/dp_24" android:layout_weight="1.0" app:anim_colorFilter="@color/calendar_color_7" app:anim_fileName="select_anim.json" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/ad_dp_4" />
+    <solid android:color="@color/mix_open_ad_ad_logo_text_view_bg_color" />
+</shape>

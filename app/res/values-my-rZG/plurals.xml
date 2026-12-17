@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="end_repeat_number">
+        <item quantity="one">%d ႀကိမ္ ျဖစ္ပြားၿပီးေနာက္</item>
+        <item quantity="other">%d ႀကိမ္ ျဖစ္ပြားၿပီးေနာက္</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d ႀကိမ္ ျဖစ္ပြားၿပီးေနာက္</item>
+        <item quantity="other">%d ႀကိမ္ ျဖစ္ပြားၿပီးေနာက္</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">ျဖစ္ပြားမႈ %d ႀကိမ္</item>
+        <item quantity="other">ျဖစ္ပြားမႈ %d ႀကိမ္</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">ေန႔တိုင္း</item>
+        <item quantity="other">%d ရက္ ၾကာတိုင္း</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">လတိုင္း</item>
+        <item quantity="other">%d လ ၾကာတိုင္း</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">အပတ္စဥ္တိုင္း</item>
+        <item quantity="other">%d ပတ္ ၾကာတိုင္း</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">ႏွစ္တိုင္း</item>
+        <item quantity="other">%d ႏွစ္ ၾကာတိုင္း</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">ေန႔တိုင္း</item>
+        <item quantity="other">%d ရက္ ၾကာတိုင္း</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">လတိုင္း</item>
+        <item quantity="other">%d လ ၾကာတိုင္း</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">အပတ္စဥ္တိုင္း</item>
+        <item quantity="other">%d ပတ္ ၾကာတိုင္း</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">ႏွစ္တိုင္း</item>
+        <item quantity="other">%d ႏွစ္ ၾကာတိုင္း</item>
+    </plurals>
+</resources>

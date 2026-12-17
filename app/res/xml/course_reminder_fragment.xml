@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:oplus="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory oplus:top_margin_type="small">
+        <com.coui.appcompat.preference.COUISwitchPreference android:persistent="false" android:key="course_before_reminder" android:summary="@string/course_before_remind_subtitle" oplus:title="@string/course_before_remind" />
+        <com.coui.appcompat.preference.COUIMenuPreference android:persistent="false" android:key="select_before_course_reminder" oplus:isPreferenceVisible="false" oplus:title="@string/remind_time" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</androidx.preference.PreferenceScreen>

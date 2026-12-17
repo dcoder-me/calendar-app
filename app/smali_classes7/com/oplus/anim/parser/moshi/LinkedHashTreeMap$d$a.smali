@@ -1,0 +1,88 @@
+.class public Lcom/oplus/anim/parser/moshi/LinkedHashTreeMap$d$a;
+.super Lcom/oplus/anim/parser/moshi/LinkedHashTreeMap$f;
+.source "LinkedHashTreeMap.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/oplus/anim/parser/moshi/LinkedHashTreeMap$d;->iterator()Ljava/util/Iterator;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/oplus/anim/parser/moshi/LinkedHashTreeMap<",
+        "TK;TV;>.f<",
+        "Ljava/util/Map$Entry<",
+        "TK;TV;>;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic f:Lcom/oplus/anim/parser/moshi/LinkedHashTreeMap$d;
+
+
+# direct methods
+.method public constructor <init>(Lcom/oplus/anim/parser/moshi/LinkedHashTreeMap$d;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/oplus/anim/parser/moshi/LinkedHashTreeMap$d$a;->f:Lcom/oplus/anim/parser/moshi/LinkedHashTreeMap$d;
+
+    .line 2
+    .line 3
+    iget-object p1, p1, Lcom/oplus/anim/parser/moshi/LinkedHashTreeMap$d;->a:Lcom/oplus/anim/parser/moshi/LinkedHashTreeMap;
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Lcom/oplus/anim/parser/moshi/LinkedHashTreeMap$f;-><init>(Lcom/oplus/anim/parser/moshi/LinkedHashTreeMap;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public b()Ljava/util/Map$Entry;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Map$Entry<",
+            "TK;TV;>;"
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Lcom/oplus/anim/parser/moshi/LinkedHashTreeMap$f;->a()Lcom/oplus/anim/parser/moshi/LinkedHashTreeMap$g;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public bridge synthetic next()Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lcom/oplus/anim/parser/moshi/LinkedHashTreeMap$d$a;->b()Ljava/util/Map$Entry;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:enterFadeDuration="180" android:exitFadeDuration="150"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="?couiColorPrimary" android:state_activated="true" />
+    <item android:color="@color/color_D9000000" />
+</selector>

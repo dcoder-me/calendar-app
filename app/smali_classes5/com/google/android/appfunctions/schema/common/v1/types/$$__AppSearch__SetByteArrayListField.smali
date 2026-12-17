@@ -1,0 +1,325 @@
+.class public final Lcom/google/android/appfunctions/schema/common/v1/types/$$__AppSearch__SetByteArrayListField;
+.super Ljava/lang/Object;
+.source "$$__AppSearch__SetByteArrayListField.java"
+
+# interfaces
+.implements Ly/e;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Ly/e<",
+        "Lcom/google/android/appfunctions/schema/common/v1/types/SetByteArrayListField;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final SCHEMA_NAME:Ljava/lang/String; = "com.google.android.appfunctions.schema.common.v1.types.SetByteArrayListField"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public fromGenericDocument(Ly/i;Ly/g;)Lcom/google/android/appfunctions/schema/common/v1/types/SetByteArrayListField;
+    .locals 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroidx/appsearch/exceptions/AppSearchException;
+        }
+    .end annotation
+
+    .line 2
+    invoke-virtual {p1}, Ly/i;->i()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 3
+    invoke-virtual {p1}, Ly/i;->h()Ljava/lang/String;
+
+    move-result-object p2
+
+    .line 4
+    const-string v0, "value"
+
+    invoke-virtual {p1, v0}, Ly/i;->n(Ljava/lang/String;)[[B
+
+    move-result-object p1
+
+    .line 5
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    if-eqz p1, :cond_0
+
+    .line 6
+    new-instance v0, Ljava/util/ArrayList;
+
+    array-length v1, p1
+
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
+
+    const/4 v1, 0x0
+
+    .line 7
+    :goto_0
+    array-length v2, p1
+
+    if-ge v1, v2, :cond_0
+
+    .line 8
+    aget-object v2, p1, v1
+
+    invoke-interface {v0, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    .line 9
+    :cond_0
+    new-instance p1, Lcom/google/android/appfunctions/schema/common/v1/types/SetByteArrayListField;
+
+    invoke-direct {p1, p0, p2, v0}, Lcom/google/android/appfunctions/schema/common/v1/types/SetByteArrayListField;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
+
+    return-object p1
+.end method
+
+.method public bridge synthetic fromGenericDocument(Ly/i;Ly/g;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroidx/appsearch/exceptions/AppSearchException;
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Lcom/google/android/appfunctions/schema/common/v1/types/$$__AppSearch__SetByteArrayListField;->fromGenericDocument(Ly/i;Ly/g;)Lcom/google/android/appfunctions/schema/common/v1/types/SetByteArrayListField;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public getDependencyDocumentClasses()Ljava/util/List;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Ljava/lang/Class<",
+            "*>;>;"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroidx/appsearch/exceptions/AppSearchException;
+        }
+    .end annotation
+
+    .line 1
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public getSchema()Ly/d;
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroidx/appsearch/exceptions/AppSearchException;
+        }
+    .end annotation
+
+    .line 1
+    new-instance p0, Ly/d$c;
+
+    .line 2
+    .line 3
+    const-string v0, "com.google.android.appfunctions.schema.common.v1.types.SetByteArrayListField"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, v0}, Ly/d$c;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    new-instance v0, Ly/d$d$a;
+
+    .line 9
+    .line 10
+    const-string v1, "value"
+
+    .line 11
+    .line 12
+    invoke-direct {v0, v1}, Ly/d$d$a;-><init>(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    const/4 v1, 0x1
+
+    .line 16
+    invoke-virtual {v0, v1}, Ly/d$d$a;->b(I)Ly/d$d$a;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v0
+
+    .line 20
+    invoke-virtual {v0}, Ly/d$d$a;->a()Ly/d$d;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v0
+
+    .line 24
+    invoke-virtual {p0, v0}, Ly/d$c;->a(Ly/d$i;)Ly/d$c;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p0
+
+    .line 28
+    invoke-virtual {p0}, Ly/d$c;->b()Ly/d;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p0
+
+    .line 32
+    return-object p0
+.end method
+
+.method public getSchemaName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "com.google.android.appfunctions.schema.common.v1.types.SetByteArrayListField"
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public toGenericDocument(Lcom/google/android/appfunctions/schema/common/v1/types/SetByteArrayListField;)Ly/i;
+    .locals 4
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroidx/appsearch/exceptions/AppSearchException;
+        }
+    .end annotation
+
+    .line 2
+    new-instance p0, Ly/i$a;
+
+    .line 3
+    invoke-virtual {p1}, Lcom/google/android/appfunctions/schema/common/v1/types/SetByteArrayListField;->getNamespace()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1}, Lcom/google/android/appfunctions/schema/common/v1/types/SetByteArrayListField;->getId()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "com.google.android.appfunctions.schema.common.v1.types.SetByteArrayListField"
+
+    invoke-direct {p0, v0, v1, v2}, Ly/i$a;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 4
+    invoke-virtual {p1}, Lcom/google/android/appfunctions/schema/common/v1/types/SetByteArrayListField;->getValue()Ljava/util/List;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_1
+
+    .line 5
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    new-array v0, v0, [[B
+
+    .line 6
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    const/4 v1, 0x0
+
+    :goto_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, [B
+
+    add-int/lit8 v3, v1, 0x1
+
+    .line 7
+    aput-object v2, v0, v1
+
+    move v1, v3
+
+    goto :goto_0
+
+    .line 8
+    :cond_0
+    const-string p1, "value"
+
+    invoke-virtual {p0, p1, v0}, Ly/i$a;->f(Ljava/lang/String;[[B)Ly/i$a;
+
+    .line 9
+    :cond_1
+    invoke-virtual {p0}, Ly/i$a;->a()Ly/i;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic toGenericDocument(Ljava/lang/Object;)Ly/i;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroidx/appsearch/exceptions/AppSearchException;
+        }
+    .end annotation
+
+    .line 1
+    check-cast p1, Lcom/google/android/appfunctions/schema/common/v1/types/SetByteArrayListField;
+
+    invoke-virtual {p0, p1}, Lcom/google/android/appfunctions/schema/common/v1/types/$$__AppSearch__SetByteArrayListField;->toGenericDocument(Lcom/google/android/appfunctions/schema/common/v1/types/SetByteArrayListField;)Ly/i;
+
+    move-result-object p0
+
+    return-object p0
+.end method

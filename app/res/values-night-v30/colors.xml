@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="calendar_repeat_day_of_month_item_bg_color">#ffffffff</color>
+    <color name="color_custom_window_background_color">#ffffffff</color>
+</resources>

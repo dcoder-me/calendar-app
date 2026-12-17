@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root_view" android:tag="layout/item_select_course_time_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/divide_line" android:background="@color/coui_color_divider" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_33" android:layout_marginHorizontal="@dimen/dp_16" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <FrameLayout android:gravity="center_vertical" android:id="@id/top_title" android:layout_width="match_parent" android:layout_height="@dimen/dp_38" android:paddingHorizontal="@dimen/dp_16" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/coui_color_label_secondary" android:layout_gravity="start|center" android:id="@id/range_title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageButton android:layout_gravity="end|center" android:id="@id/delete_button" android:background="@null" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_edit_text_delete" app:tint="@color/coui_color_label_secondary" />
+    </FrameLayout>
+    <com.coloros.calendar.app.event.eventinfo.TouchLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/range_item" android:paddingTop="@dimen/dp_13" android:paddingBottom="@dimen/dp_12" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_52" android:paddingStart="@dimen/dp_16" android:paddingEnd="@dimen/dp_16" android:forceDarkAllowed="false" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/top_title" style="@style/edit_agenda_items">
+        <TextView android:textSize="@dimen/sp_16" android:textColor="@color/coui_color_label_primary" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/course_time" android:textFontWeight="500" />
+        <TextView android:id="@id/course_range" android:layout_marginEnd="@dimen/dp_6" style="@style/list_value_fourteen_text_rule" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/ivArrowCourseRange" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.coloros.calendar.app.event.eventinfo.TouchLinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

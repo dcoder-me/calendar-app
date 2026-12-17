@@ -1,0 +1,300 @@
+.class final Lio/reactivex/internal/operators/mixed/MaybeFlatMapPublisher$FlatMapPublisherSubscriber;
+.super Ljava/util/concurrent/atomic/AtomicReference;
+.source "MaybeFlatMapPublisher.java"
+
+# interfaces
+.implements Lft/g;
+.implements Lft/i;
+.implements Ldx/d;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        "R:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/util/concurrent/atomic/AtomicReference<",
+        "Ldx/d;",
+        ">;",
+        "Lft/g<",
+        "TR;>;",
+        "Lft/i<",
+        "TT;>;",
+        "Ldx/d;"
+    }
+.end annotation
+
+
+# static fields
+.field private static final serialVersionUID:J = -0x7c2e9f0a46fa84b0L
+
+
+# instance fields
+.field final downstream:Ldx/c;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ldx/c<",
+            "-TR;>;"
+        }
+    .end annotation
+.end field
+
+.field final mapper:Llt/h;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Llt/h<",
+            "-TT;+",
+            "Ldx/b<",
+            "+TR;>;>;"
+        }
+    .end annotation
+.end field
+
+.field final requested:Ljava/util/concurrent/atomic/AtomicLong;
+
+.field upstream:Lio/reactivex/disposables/b;
+
+
+# direct methods
+.method public constructor <init>(Ldx/c;Llt/h;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ldx/c<",
+            "-TR;>;",
+            "Llt/h<",
+            "-TT;+",
+            "Ldx/b<",
+            "+TR;>;>;)V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0}, Ljava/util/concurrent/atomic/AtomicReference;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lio/reactivex/internal/operators/mixed/MaybeFlatMapPublisher$FlatMapPublisherSubscriber;->downstream:Ldx/c;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lio/reactivex/internal/operators/mixed/MaybeFlatMapPublisher$FlatMapPublisherSubscriber;->mapper:Llt/h;
+
+    .line 7
+    .line 8
+    new-instance p1, Ljava/util/concurrent/atomic/AtomicLong;
+
+    .line 9
+    .line 10
+    invoke-direct {p1}, Ljava/util/concurrent/atomic/AtomicLong;-><init>()V
+
+    .line 11
+    .line 12
+    .line 13
+    iput-object p1, p0, Lio/reactivex/internal/operators/mixed/MaybeFlatMapPublisher$FlatMapPublisherSubscriber;->requested:Ljava/util/concurrent/atomic/AtomicLong;
+
+    .line 14
+    .line 15
+    return-void
+.end method
+
+
+# virtual methods
+.method public cancel()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lio/reactivex/internal/operators/mixed/MaybeFlatMapPublisher$FlatMapPublisherSubscriber;->upstream:Lio/reactivex/disposables/b;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Lio/reactivex/disposables/b;->dispose()V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-static {p0}, Lio/reactivex/internal/subscriptions/SubscriptionHelper;->cancel(Ljava/util/concurrent/atomic/AtomicReference;)Z
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public onComplete()V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lio/reactivex/internal/operators/mixed/MaybeFlatMapPublisher$FlatMapPublisherSubscriber;->downstream:Ldx/c;
+
+    .line 2
+    .line 3
+    invoke-interface {p0}, Ldx/c;->onComplete()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public onError(Ljava/lang/Throwable;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lio/reactivex/internal/operators/mixed/MaybeFlatMapPublisher$FlatMapPublisherSubscriber;->downstream:Ldx/c;
+
+    .line 2
+    .line 3
+    invoke-interface {p0, p1}, Ldx/c;->onError(Ljava/lang/Throwable;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public onNext(Ljava/lang/Object;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TR;)V"
+        }
+    .end annotation
+
+    .line 1
+    iget-object p0, p0, Lio/reactivex/internal/operators/mixed/MaybeFlatMapPublisher$FlatMapPublisherSubscriber;->downstream:Ldx/c;
+
+    .line 2
+    .line 3
+    invoke-interface {p0, p1}, Ldx/c;->onNext(Ljava/lang/Object;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public onSubscribe(Ldx/d;)V
+    .locals 1
+
+    .line 4
+    iget-object v0, p0, Lio/reactivex/internal/operators/mixed/MaybeFlatMapPublisher$FlatMapPublisherSubscriber;->requested:Ljava/util/concurrent/atomic/AtomicLong;
+
+    invoke-static {p0, v0, p1}, Lio/reactivex/internal/subscriptions/SubscriptionHelper;->deferredSetOnce(Ljava/util/concurrent/atomic/AtomicReference;Ljava/util/concurrent/atomic/AtomicLong;Ldx/d;)Z
+
+    return-void
+.end method
+
+.method public onSubscribe(Lio/reactivex/disposables/b;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lio/reactivex/internal/operators/mixed/MaybeFlatMapPublisher$FlatMapPublisherSubscriber;->upstream:Lio/reactivex/disposables/b;
+
+    invoke-static {v0, p1}, Lio/reactivex/internal/disposables/DisposableHelper;->validate(Lio/reactivex/disposables/b;Lio/reactivex/disposables/b;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    .line 2
+    iput-object p1, p0, Lio/reactivex/internal/operators/mixed/MaybeFlatMapPublisher$FlatMapPublisherSubscriber;->upstream:Lio/reactivex/disposables/b;
+
+    .line 3
+    iget-object p1, p0, Lio/reactivex/internal/operators/mixed/MaybeFlatMapPublisher$FlatMapPublisherSubscriber;->downstream:Ldx/c;
+
+    invoke-interface {p1, p0}, Ldx/c;->onSubscribe(Ldx/d;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public onSuccess(Ljava/lang/Object;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)V"
+        }
+    .end annotation
+
+    .line 1
+    :try_start_0
+    iget-object v0, p0, Lio/reactivex/internal/operators/mixed/MaybeFlatMapPublisher$FlatMapPublisherSubscriber;->mapper:Llt/h;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Llt/h;->apply(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    const-string v0, "The mapper returned a null Publisher"
+
+    .line 8
+    .line 9
+    invoke-static {p1, v0}, Lio/reactivex/internal/functions/a;->d(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    check-cast p1, Ldx/b;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 14
+    .line 15
+    invoke-interface {p1, p0}, Ldx/b;->subscribe(Ldx/c;)V
+
+    .line 16
+    .line 17
+    .line 18
+    return-void
+
+    .line 19
+    :catchall_0
+    move-exception p1
+
+    .line 20
+    invoke-static {p1}, Lio/reactivex/exceptions/a;->b(Ljava/lang/Throwable;)V
+
+    .line 21
+    .line 22
+    .line 23
+    iget-object p0, p0, Lio/reactivex/internal/operators/mixed/MaybeFlatMapPublisher$FlatMapPublisherSubscriber;->downstream:Ldx/c;
+
+    .line 24
+    .line 25
+    invoke-interface {p0, p1}, Ldx/c;->onError(Ljava/lang/Throwable;)V
+
+    .line 26
+    .line 27
+    .line 28
+    return-void
+.end method
+
+.method public request(J)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lio/reactivex/internal/operators/mixed/MaybeFlatMapPublisher$FlatMapPublisherSubscriber;->requested:Ljava/util/concurrent/atomic/AtomicLong;
+
+    .line 2
+    .line 3
+    invoke-static {p0, v0, p1, p2}, Lio/reactivex/internal/subscriptions/SubscriptionHelper;->deferredRequest(Ljava/util/concurrent/atomic/AtomicReference;Ljava/util/concurrent/atomic/AtomicLong;J)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method

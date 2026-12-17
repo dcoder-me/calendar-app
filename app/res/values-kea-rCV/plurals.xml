@@ -1,0 +1,757 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="zero">1013184_In %s days</item>
+        <item quantity="one">1013183_In %s day</item>
+        <item quantity="two">1013186_In %s days</item>
+        <item quantity="few">1013185_In %s days</item>
+        <item quantity="many">1013187_In %s days</item>
+        <item quantity="other">1013182_In %s days</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="zero">1013178_%s days ago</item>
+        <item quantity="one">1013177_%s day ago</item>
+        <item quantity="two">1013180_%s days ago</item>
+        <item quantity="few">1013179_%s days ago</item>
+        <item quantity="many">1013181_%s days ago</item>
+        <item quantity="other">1013176_%s days ago</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="zero">936615_End after %d occurrences</item>
+        <item quantity="one">936613_End after %d occurrence</item>
+        <item quantity="two">936617_End after %d occurrences</item>
+        <item quantity="few">936616_End after %d occurrences</item>
+        <item quantity="many">936618_End after %d occurrences</item>
+        <item quantity="other">936614_End after %d occurrences</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="zero">1089399_After %s occurrences</item>
+        <item quantity="one">1089398_After %s occurrence</item>
+        <item quantity="two">1089401_After %s occurrences</item>
+        <item quantity="few">1089400_After %s occurrences</item>
+        <item quantity="many">1089402_After %s occurrences</item>
+        <item quantity="other">1089397_After %s occurrences</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="zero">1150657_No more than %1$s items can be selected at a time</item>
+        <item quantity="one">1150655_No more than %1$s item can be selected at a time</item>
+        <item quantity="two">1150659_No more than %1$s items can be selected at a time</item>
+        <item quantity="few">1150658_No more than %1$s items can be selected at a time</item>
+        <item quantity="many">1150660_No more than %1$s items can be selected at a time</item>
+        <item quantity="other">1150656_No more than %1$s items can be selected at a time</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="zero">1147906_%1$s selected</item>
+        <item quantity="one">1147905_%1$s selected</item>
+        <item quantity="two">1147908_%1$s selected</item>
+        <item quantity="few">1147907_%1$s selected</item>
+        <item quantity="many">1147909_%1$s selected</item>
+        <item quantity="other">1147904_%1$s selected</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="zero">872703_Delete %d messages</item>
+        <item quantity="one">142521_Delete %d message</item>
+        <item quantity="two">872706_Delete %d messages</item>
+        <item quantity="few">872704_Delete %d messages</item>
+        <item quantity="many">872705_Delete %d messages</item>
+        <item quantity="other">836651_Delete %d messages</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="zero">1021909_%d contacts selected</item>
+        <item quantity="one">1021907_%s contact selected</item>
+        <item quantity="two">1021911_%d contacts selected</item>
+        <item quantity="few">1021910_%d contacts selected</item>
+        <item quantity="many">1021912_%d contacts selected</item>
+        <item quantity="other">1021908_%d contacts selected</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="zero">874224_%1$s ‧ %2$d months</item>
+        <item quantity="one">224573_%1$s ‧ %2$d month</item>
+        <item quantity="two">874227_%1$s ‧ %2$d months</item>
+        <item quantity="few">874225_%1$s ‧ %2$d months</item>
+        <item quantity="many">874226_%1$s ‧ %2$d months</item>
+        <item quantity="other">837133_%1$s ‧ %2$d months</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="zero">874216_%1$s ‧ %2$d years</item>
+        <item quantity="one">224571_%1$s ‧ %2$d year</item>
+        <item quantity="two">874219_%1$s ‧ %2$d years</item>
+        <item quantity="few">874217_%1$s ‧ %2$d years</item>
+        <item quantity="many">874218_%1$s ‧ %2$d years</item>
+        <item quantity="other">837131_%1$s ‧ %2$d years</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="zero">1013196_%s anniversary</item>
+        <item quantity="one">1013195_%s anniversary</item>
+        <item quantity="two">1013198_%s anniversary</item>
+        <item quantity="few">1013197_%s anniversary</item>
+        <item quantity="many">1013199_%s anniversary</item>
+        <item quantity="other">1013194_%sth anniversary</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="zero">875368_%1$s ‧ %2$d years old</item>
+        <item quantity="one">831483_%1$s ‧ %2$d year old</item>
+        <item quantity="two">875371_%1$s ‧ %2$d years old</item>
+        <item quantity="few">875369_%1$s ‧ %2$d years old</item>
+        <item quantity="many">875370_%1$s ‧ %2$d years old</item>
+        <item quantity="other">837553_%1$s ‧ %2$d years old</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="zero">1013203_%1$s ‧ %2$d birthday</item>
+        <item quantity="one">1013201_%1$s ‧ %2$d birthday</item>
+        <item quantity="two">1013205_%1$s ‧ %2$d birthday</item>
+        <item quantity="few">1013204_%1$s ‧ %2$d birthday</item>
+        <item quantity="many">1013206_%1$s ‧ %2$d birthday</item>
+        <item quantity="other">1013202_%1$s ‧ %2$dth birthday</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="zero">1013165_%1$s ‧ %2$d anniversary</item>
+        <item quantity="one">1013163_%1$s ‧ %2$d anniversary</item>
+        <item quantity="two">1013167_%1$s ‧ %2$d anniversary</item>
+        <item quantity="few">1013166_%1$s ‧ %2$d anniversary</item>
+        <item quantity="many">1013168_%1$s ‧ %2$d anniversary</item>
+        <item quantity="other">1013164_%1$s ‧ %2$dth anniversary</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="zero">1035494_days ago</item>
+        <item quantity="one">1035493_day ago</item>
+        <item quantity="two">1035496_days ago</item>
+        <item quantity="few">1035495_days ago</item>
+        <item quantity="many">1035497_days ago</item>
+        <item quantity="other">1035492_days ago</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="zero">1013171_%s days</item>
+        <item quantity="one">1013170_%s day</item>
+        <item quantity="two">1013173_%s days</item>
+        <item quantity="few">1013172_%s days</item>
+        <item quantity="many">1013174_%s days</item>
+        <item quantity="other">1013169_%s days</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="zero">1057060_Page %1$d of %2$d</item>
+        <item quantity="one">1057058_Page %1$d of %2$d</item>
+        <item quantity="two">1057062_Page %1$d of %2$d</item>
+        <item quantity="few">1057061_Page %1$d of %2$d</item>
+        <item quantity="many">1057063_Page %1$d of %2$d</item>
+        <item quantity="other">1057059_Page %1$d of %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="zero">874220_%1$s ‧ In %2$d days</item>
+        <item quantity="one">224572_%1$s ‧ In %2$d day</item>
+        <item quantity="two">874223_%1$s ‧ In %2$d days</item>
+        <item quantity="few">874221_%1$s ‧ In %2$d days</item>
+        <item quantity="many">874222_%1$s ‧ In %2$d days</item>
+        <item quantity="other">837132_%1$s ‧ In %2$d days</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="zero">1034193_days</item>
+        <item quantity="one">1034191_day</item>
+        <item quantity="two">1034195_days</item>
+        <item quantity="few">1034194_days</item>
+        <item quantity="many">1034196_days</item>
+        <item quantity="other">1034192_days</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="zero">1160467_%d days</item>
+        <item quantity="one">1160465_%d day</item>
+        <item quantity="two">1160469_%d days</item>
+        <item quantity="few">1160468_%d days</item>
+        <item quantity="many">1160470_%d days</item>
+        <item quantity="other">1160466_%d days</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="zero">1074546_%d events will be permanently deleted.</item>
+        <item quantity="one">1074545_%d event will be permanently deleted.</item>
+        <item quantity="two">1074548_%d events will be permanently deleted.</item>
+        <item quantity="few">1074547_%d events will be permanently deleted.</item>
+        <item quantity="many">1074549_%d events will be permanently deleted.</item>
+        <item quantity="other">1074544_%d events will be permanently deleted.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="zero">1091411_Delete %1$s to-dos?</item>
+        <item quantity="one">1091410_Delete %1$s to-do?</item>
+        <item quantity="two">1091413_Delete %1$s to-dos?</item>
+        <item quantity="few">1091412_Delete %1$s to-dos?</item>
+        <item quantity="many">1091414_Delete %1$s to-dos?</item>
+        <item quantity="other">1091409_Delete %1$s to-dos?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="zero">1091403_%1$s to-dos will be permanently deleted.</item>
+        <item quantity="one">1091402_%1$s to-do will be permanently deleted.</item>
+        <item quantity="two">1091405_%1$s to-dos will be permanently deleted.</item>
+        <item quantity="few">1091404_%1$s to-dos will be permanently deleted.</item>
+        <item quantity="many">1091406_%1$s to-dos will be permanently deleted.</item>
+        <item quantity="other">1091401_%1$s to-dos will be permanently deleted.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="zero">872356_After %d occurrences</item>
+        <item quantity="one">122274_After %d occurrence</item>
+        <item quantity="two">872359_After %d occurrences</item>
+        <item quantity="few">872357_After %d occurrences</item>
+        <item quantity="many">872358_After %d occurrences</item>
+        <item quantity="other">836444_After %d occurrences</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="zero">872360_for %d times</item>
+        <item quantity="one">122275_for %d time</item>
+        <item quantity="two">872363_for %d times</item>
+        <item quantity="few">872361_for %d times</item>
+        <item quantity="many">872362_for %d times</item>
+        <item quantity="other">836445_for %d times</item>
+    </plurals>
+    <plurals name="events_widget_unit_events">
+        <item quantity="zero">877420_%s events</item>
+        <item quantity="one">869149_%s event</item>
+        <item quantity="two">877423_%s events</item>
+        <item quantity="few">877421_%s events</item>
+        <item quantity="many">877422_%s events</item>
+        <item quantity="other">869148_%s events</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="zero">874921_%d invited</item>
+        <item quantity="one">824521_%d invited</item>
+        <item quantity="two">874924_%d invited</item>
+        <item quantity="few">874922_%d invited</item>
+        <item quantity="many">874923_%d invited</item>
+        <item quantity="other">837427_%d invited</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="zero">1160460_%d hours</item>
+        <item quantity="one">1160458_%d hour</item>
+        <item quantity="two">1160462_%d hours</item>
+        <item quantity="few">1160461_%d hours</item>
+        <item quantity="many">1160463_%d hours</item>
+        <item quantity="other">1160459_%d hours</item>
+    </plurals>
+    <plurals name="image_size_not_supported_over_n_mb">
+        <item quantity="zero">1207872_Images over %d MB are not supported</item>
+        <item quantity="one">1207870_Images over %d MB are not supported</item>
+        <item quantity="two">1207874_Images over %d MB are not supported</item>
+        <item quantity="few">1207873_Images over %d MB are not supported</item>
+        <item quantity="many">1207875_Images over %d MB are not supported</item>
+        <item quantity="other">1207871_Images over %d MB are not supported</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="zero">836650_%d selected</item>
+        <item quantity="one">142497_%d selected</item>
+        <item quantity="two">872702_%d selected</item>
+        <item quantity="few">872700_%d selected</item>
+        <item quantity="many">872701_%d selected</item>
+        <item quantity="other">836649_%d selected</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">153178_%d selected</item>
+        <item quantity="two">873327_%d selected</item>
+        <item quantity="few">873326_%d selected</item>
+        <item quantity="other">836850_%d selected</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="zero">874925_%d people</item>
+        <item quantity="one">824522_%d person</item>
+        <item quantity="two">874928_%d people</item>
+        <item quantity="few">874926_%d people</item>
+        <item quantity="many">874927_%d people</item>
+        <item quantity="other">837428_%d people</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="zero">1160453_%d minutes</item>
+        <item quantity="one">1160452_%d minute</item>
+        <item quantity="two">1160455_%d minutes</item>
+        <item quantity="few">1160454_%d minutes</item>
+        <item quantity="many">1160456_%d minutes</item>
+        <item quantity="other">1160451_%d minutes</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="zero">1112986_%1$d to-dos</item>
+        <item quantity="one">1112985_%1$d to-do</item>
+        <item quantity="two">1112988_%1$d to-dos</item>
+        <item quantity="few">1112987_%1$d to-dos</item>
+        <item quantity="many">1112989_%1$d to-dos</item>
+        <item quantity="other">1112984_%1$d to-dos</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="zero">958638_No events in %d days</item>
+        <item quantity="one">958636_No events in %d day</item>
+        <item quantity="two">958640_No events in %d days</item>
+        <item quantity="few">958639_No events in %d days</item>
+        <item quantity="many">958641_No events in %d days</item>
+        <item quantity="other">958637_No events in %d days</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="zero">1145218_%d</item>
+        <item quantity="one">1145216_%d</item>
+        <item quantity="two">1145220_%d</item>
+        <item quantity="few">1145219_%d</item>
+        <item quantity="many">1145221_%d</item>
+        <item quantity="other">1145217_%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="zero">872364_%d occurrences</item>
+        <item quantity="one">122276_%d occurrence</item>
+        <item quantity="two">872367_%d occurrences</item>
+        <item quantity="few">872365_%d occurrences</item>
+        <item quantity="many">872366_%d occurrences</item>
+        <item quantity="other">836446_%d occurrences</item>
+    </plurals>
+    <plurals name="number_week_space">
+        <item quantity="zero">988039_第 %d 周</item>
+        <item quantity="one">988037_第 %d 周</item>
+        <item quantity="two">988041_第 %d 周</item>
+        <item quantity="few">988040_第 %d 周</item>
+        <item quantity="many">988042_第 %d 周</item>
+        <item quantity="other">988038_第 %d 周</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="zero">1013190_%s birthday</item>
+        <item quantity="one">1013188_%s birthday</item>
+        <item quantity="two">1013192_%s birthday</item>
+        <item quantity="few">1013191_%s birthday</item>
+        <item quantity="many">1013193_%s birthday</item>
+        <item quantity="other">1013189_%sth birthday</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="zero">958632_Showing %d days</item>
+        <item quantity="one">958630_Showing %d day</item>
+        <item quantity="two">958634_Showing %d days</item>
+        <item quantity="few">958633_Showing %d days</item>
+        <item quantity="many">958635_Showing %d days</item>
+        <item quantity="other">958631_Showing %d days</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="zero">1160446_%d d before at</item>
+        <item quantity="one">1160444_%d d before at</item>
+        <item quantity="two">1160448_%d d before at</item>
+        <item quantity="few">1160447_%d d before at</item>
+        <item quantity="many">1160449_%d d before at</item>
+        <item quantity="other">1160445_%d d before at</item>
+    </plurals>
+    <plurals name="recognized_event_count">
+        <item quantity="zero">1203284_%d events found</item>
+        <item quantity="one">1203282_%d event found</item>
+        <item quantity="two">1203286_%d events found</item>
+        <item quantity="few">1203285_%d events found</item>
+        <item quantity="many">1203287_%d events found</item>
+        <item quantity="other">1203283_%d events found</item>
+    </plurals>
+    <plurals name="recognized_todo_count">
+        <item quantity="zero">1203278_%d to-dos found</item>
+        <item quantity="one">1203277_%d to-do found</item>
+        <item quantity="two">1203280_%d to-dos found</item>
+        <item quantity="few">1203279_%d to-dos found</item>
+        <item quantity="many">1203281_%d to-dos found</item>
+        <item quantity="other">1203276_%d to-dos found</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="zero">1125812_%d new notifications</item>
+        <item quantity="one">1125811_%d new notification</item>
+        <item quantity="two">1125814_%d new notifications</item>
+        <item quantity="few">1125813_%d new notifications</item>
+        <item quantity="many">1125815_%d new notifications</item>
+        <item quantity="other">1125810_%d new notifications</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="zero">872336_Every %d days</item>
+        <item quantity="one">122269_Every day</item>
+        <item quantity="two">872339_Every %d days</item>
+        <item quantity="few">872337_Every %d days</item>
+        <item quantity="many">872338_Every %d days</item>
+        <item quantity="other">836439_Every %d days</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="zero">872328_Every %d months</item>
+        <item quantity="one">122267_Every month</item>
+        <item quantity="two">872331_Every %d months</item>
+        <item quantity="few">872329_Every %d months</item>
+        <item quantity="many">872330_Every %d months</item>
+        <item quantity="other">836437_Every %d months</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="zero">872332_Every %d weeks</item>
+        <item quantity="one">122268_Every week</item>
+        <item quantity="two">872335_Every %d weeks</item>
+        <item quantity="few">872333_Every %d weeks</item>
+        <item quantity="many">872334_Every %d weeks</item>
+        <item quantity="other">836438_Every %d weeks</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="zero">872324_Every %d years</item>
+        <item quantity="one">122266_Every year</item>
+        <item quantity="two">872327_Every %d years</item>
+        <item quantity="few">872325_Every %d years</item>
+        <item quantity="many">872326_Every %d years</item>
+        <item quantity="other">836436_Every %d years</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="zero">872352_Every %d days</item>
+        <item quantity="one">122273_Every day</item>
+        <item quantity="two">872355_Every %d days</item>
+        <item quantity="few">872353_Every %d days</item>
+        <item quantity="many">872354_Every %d days</item>
+        <item quantity="other">836443_Every %d days</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="zero">935805_Repeat every %d days</item>
+        <item quantity="one">935804_Repeat every day</item>
+        <item quantity="two">935807_Repeat every %d days</item>
+        <item quantity="few">935806_Repeat every %d days</item>
+        <item quantity="many">935808_Repeat every %d days</item>
+        <item quantity="other">935803_Repeat every %d days</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="zero">1090602_Every %s days</item>
+        <item quantity="one">1090600_Every %s day</item>
+        <item quantity="two">1090604_Every %s days</item>
+        <item quantity="few">1090603_Every %s days</item>
+        <item quantity="many">1090605_Every %s days</item>
+        <item quantity="other">1090601_Every %s days</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="zero">1089998_Every %2$s months on %1$s</item>
+        <item quantity="one">1089997_Every %2$s month on %1$s</item>
+        <item quantity="two">1090000_Every %2$s months on %1$s</item>
+        <item quantity="few">1089999_Every %2$s months on %1$s</item>
+        <item quantity="many">1090001_Every %2$s months on %1$s</item>
+        <item quantity="other">1089996_Every %2$s months on %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="zero">1089992_Every %2$s weeks on %1$s</item>
+        <item quantity="one">1089990_Every %2$s week on %1$s</item>
+        <item quantity="two">1089994_Every %2$s weeks on %1$s</item>
+        <item quantity="few">1089993_Every %2$s weeks on %1$s</item>
+        <item quantity="many">1089995_Every %2$s weeks on %1$s</item>
+        <item quantity="other">1089991_Every %2$s weeks on %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="zero">872344_Every %d months</item>
+        <item quantity="one">122271_Every month</item>
+        <item quantity="two">872347_Every %d months</item>
+        <item quantity="few">872345_Every %d months</item>
+        <item quantity="many">872346_Every %d months</item>
+        <item quantity="other">836441_Every %d months</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="zero">936628_Repeat every %2$d months on %1$s</item>
+        <item quantity="one">935791_Repeat every month on %1$s</item>
+        <item quantity="two">936630_Repeat every %2$d months on %1$s</item>
+        <item quantity="few">936629_Repeat every %2$d months on %1$s</item>
+        <item quantity="many">936631_Repeat every %2$d months on %1$s</item>
+        <item quantity="other">936626_Repeat every %2$d months on %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="zero">1090010_Every %2$s months on %1$s</item>
+        <item quantity="one">1090009_Every %2$s month on %1$s</item>
+        <item quantity="two">1090012_Every %2$s months on %1$s</item>
+        <item quantity="few">1090011_Every %2$s months on %1$s</item>
+        <item quantity="many">1090013_Every %2$s months on %1$s</item>
+        <item quantity="other">1090008_Every %2$s months on %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="zero">872348_Every %d weeks</item>
+        <item quantity="one">122272_Every week</item>
+        <item quantity="two">872351_Every %d weeks</item>
+        <item quantity="few">872349_Every %d weeks</item>
+        <item quantity="many">872350_Every %d weeks</item>
+        <item quantity="other">836442_Every %d weeks</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="zero">935799_Repeat every %2$d weeks on %1$s</item>
+        <item quantity="one">935797_Repeat every %1$s</item>
+        <item quantity="two">935801_Repeat every %2$d weeks on %1$s</item>
+        <item quantity="few">935800_Repeat every %2$d weeks on %1$s</item>
+        <item quantity="many">935802_Repeat every %2$d weeks on %1$s</item>
+        <item quantity="other">935798_Repeat every %2$d weeks on %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="zero">1090016_Every %2$s weeks on %1$s</item>
+        <item quantity="one">1090014_Every %2$s week on %1$s</item>
+        <item quantity="two">1090018_Every %2$s weeks on %1$s</item>
+        <item quantity="few">1090017_Every %2$s weeks on %1$s</item>
+        <item quantity="many">1090019_Every %2$s weeks on %1$s</item>
+        <item quantity="other">1090015_Every %2$s weeks on %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="zero">872340_Every %d years</item>
+        <item quantity="one">122270_Every year</item>
+        <item quantity="two">872343_Every %d years</item>
+        <item quantity="few">872341_Every %d years</item>
+        <item quantity="many">872342_Every %d years</item>
+        <item quantity="other">836440_Every %d years</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="zero">935787_Repeat every %d years</item>
+        <item quantity="one">935785_Repeat every year</item>
+        <item quantity="two">935789_Repeat every %d years</item>
+        <item quantity="few">935788_Repeat every %d years</item>
+        <item quantity="many">935790_Repeat every %d years</item>
+        <item quantity="other">935786_Repeat every %d years</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="zero">1090004_Every %s years</item>
+        <item quantity="one">1090002_Every %s year</item>
+        <item quantity="two">1090006_Every %s years</item>
+        <item quantity="few">1090005_Every %s years</item>
+        <item quantity="many">1090007_Every %s years</item>
+        <item quantity="other">1090003_Every %s years</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="zero">909901_You have %3$d other events between %1$s and %2$s.</item>
+        <item quantity="one">909900_You have %3$d other event between %1$s and %2$s.</item>
+        <item quantity="two">909903_You have %3$d other events between %1$s and %2$s.</item>
+        <item quantity="few">909902_You have %3$d other events between %1$s and %2$s.</item>
+        <item quantity="many">909904_You have %3$d other events between %1$s and %2$s.</item>
+        <item quantity="other">909899_You have %3$d other events between %1$s and %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="zero">909895_You have %5$d other events between %1$s %2$s and %3$s %4$s.</item>
+        <item quantity="one">909894_You have %5$d other event between %1$s %2$s and %3$s %4$s.</item>
+        <item quantity="two">909897_You have %5$d other events between %1$s %2$s and %3$s %4$s.</item>
+        <item quantity="few">909896_You have %5$d other events between %1$s %2$s and %3$s %4$s.</item>
+        <item quantity="many">909898_You have %5$d other events between %1$s %2$s and %3$s %4$s.</item>
+        <item quantity="other">909893_You have %5$d other events between %1$s %2$s and %3$s %4$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="zero">909908_%1$d other events during this period</item>
+        <item quantity="one">909906_%1$d other event during this period</item>
+        <item quantity="two">909910_%1$d other events during this period</item>
+        <item quantity="few">909909_%1$d other events during this period</item>
+        <item quantity="many">909911_%1$d other events during this period</item>
+        <item quantity="other">909907_%1$d other events during this period</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="zero">910164_%1$s • In %2$d days</item>
+        <item quantity="one">910162_%1$s • In %2$d day</item>
+        <item quantity="two">910166_%1$s • In %2$d days</item>
+        <item quantity="few">910165_%1$s • In %2$d days</item>
+        <item quantity="many">910167_%1$s • In %2$d days</item>
+        <item quantity="other">910163_%1$s • In %2$d days</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="zero">910158_%1$s • %2$d days ago</item>
+        <item quantity="one">910157_%1$s • %2$d day ago</item>
+        <item quantity="two">910160_%1$s • %2$d days ago</item>
+        <item quantity="few">910159_%1$s • %2$d days ago</item>
+        <item quantity="many">910161_%1$s • %2$d days ago</item>
+        <item quantity="other">910156_%1$s • %2$d days ago</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="zero">956297_You completed %d to-dos last week.</item>
+        <item quantity="one">956295_You completed %d to-dos last week.</item>
+        <item quantity="two">956299_You completed %d to-dos last week.</item>
+        <item quantity="few">956298_You completed %d to-dos last week.</item>
+        <item quantity="many">956300_You completed %d to-dos last week.</item>
+        <item quantity="other">956296_You completed %d to-dos last week.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="zero">956291_You have completed %d to-dos so far.</item>
+        <item quantity="one">956289_You have completed %d to-do so far.</item>
+        <item quantity="two">956293_You have completed %d to-dos so far.</item>
+        <item quantity="few">956292_You have completed %d to-dos so far.</item>
+        <item quantity="many">956294_You have completed %d to-dos so far.</item>
+        <item quantity="other">"956290_You've completed %d to-dos so far."</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="zero">874783_%d days before</item>
+        <item quantity="one">820843_1 day before</item>
+        <item quantity="two">874786_%d days before</item>
+        <item quantity="few">874784_%d days before</item>
+        <item quantity="many">874785_%d days before</item>
+        <item quantity="other">837376_%d days before</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="zero">874787_%d hours before</item>
+        <item quantity="one">820844_1 hour before</item>
+        <item quantity="two">874790_%d hours before</item>
+        <item quantity="few">874788_%d hours before</item>
+        <item quantity="many">874789_%d hours before</item>
+        <item quantity="other">837377_%d hours before</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="zero">874779_%d minutes before</item>
+        <item quantity="one">820839_1 minute before</item>
+        <item quantity="two">874782_%d minutes before</item>
+        <item quantity="few">874780_%d minutes before</item>
+        <item quantity="many">874781_%d minutes before</item>
+        <item quantity="other">837375_%d minutes before</item>
+    </plurals>
+    <plurals name="similar_agenda_num_tips">
+        <item quantity="zero">874791_%d duplicate events</item>
+        <item quantity="one">821270_%d duplicate event</item>
+        <item quantity="two">874794_%d duplicate events</item>
+        <item quantity="few">874792_%d duplicate events</item>
+        <item quantity="many">874793_%d duplicate events</item>
+        <item quantity="other">837381_%d duplicate events</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="zero">1080697_%1$d suggested events</item>
+        <item quantity="one">1080696_%1$d suggested event</item>
+        <item quantity="two">1080699_%1$d suggested events</item>
+        <item quantity="few">1080698_%1$d suggested events</item>
+        <item quantity="many">1080700_%1$d suggested events</item>
+        <item quantity="other">1080695_%1$d suggested events</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="zero">1084217_%1$d suggested events today</item>
+        <item quantity="one">1084216_%1$d suggested event today</item>
+        <item quantity="two">1084219_%1$d suggested events today</item>
+        <item quantity="few">1084218_%1$d suggested events today</item>
+        <item quantity="many">1084220_%1$d suggested events today</item>
+        <item quantity="other">1084215_%1$d suggested events today</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="zero">1100214_%1$d suggested to-dos</item>
+        <item quantity="one">1100213_%1$d suggested to-do</item>
+        <item quantity="two">1100216_%1$d suggested to-dos</item>
+        <item quantity="few">1100215_%1$d suggested to-dos</item>
+        <item quantity="many">1100217_%1$d suggested to-dos</item>
+        <item quantity="other">1100212_%1$d suggested to-dos</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="zero">1089715_%1$d suggested to-dos today</item>
+        <item quantity="one">1089714_%1$d suggested to-do today</item>
+        <item quantity="two">1089717_%1$d suggested to-dos today</item>
+        <item quantity="few">1089716_%1$d suggested to-dos today</item>
+        <item quantity="many">1089718_%1$d suggested to-dos today</item>
+        <item quantity="other">1089713_%1$d suggested to-dos today</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="zero">1074552_Delete %d events?</item>
+        <item quantity="one">1074551_Delete %d event?</item>
+        <item quantity="two">1074554_Delete %d events?</item>
+        <item quantity="few">1074553_Delete %d events?</item>
+        <item quantity="many">1074555_Delete %d events?</item>
+        <item quantity="other">1074550_Delete %d events?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="zero">1160404_%d reminders have been set up.</item>
+        <item quantity="one">1160402_%d reminder has been set up.</item>
+        <item quantity="two">1160406_%d reminders have been set up.</item>
+        <item quantity="few">1160405_%d reminders have been set up.</item>
+        <item quantity="many">1160407_%d reminders have been set up.</item>
+        <item quantity="other">1160403_%d reminders have been set up.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="zero">1034199_%1$s • %2$d anniversary</item>
+        <item quantity="one">1034198_%1$s • %2$d anniversary</item>
+        <item quantity="two">1034201_%1$s • %2$d anniversary</item>
+        <item quantity="few">1034200_%1$s • %2$d anniversary</item>
+        <item quantity="many">1034202_%1$s • %2$d anniversary</item>
+        <item quantity="other">1034197_%1$s • %2$d anniversary</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="zero">1034211_Until %2$d anniversary of %1$s</item>
+        <item quantity="one">1034209_Until %2$d anniversary of %1$s</item>
+        <item quantity="two">1034213_Until %2$d anniversary of %1$s</item>
+        <item quantity="few">1034212_Until %2$d anniversary of %1$s</item>
+        <item quantity="many">1034214_Until %2$d anniversary of %1$s</item>
+        <item quantity="other">1034210_Until %2$d anniversary of %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="zero">1175636_%1$s • %2$d-year anniversary</item>
+        <item quantity="one">1175634_%1$s • %2$d-year anniversary</item>
+        <item quantity="two">1175638_%1$s • %2$d-year anniversary</item>
+        <item quantity="few">1175637_%1$s • %2$d-year anniversary</item>
+        <item quantity="many">1175639_%1$s • %2$d-year anniversary</item>
+        <item quantity="other">1175635_%1$s • %2$d-year anniversary</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="zero">"1175642_%1$s • %2$d-year anniversary
+Days from now"</item>
+        <item quantity="one">"1175640_%1$s • %2$d-year anniversary
+Days from now"</item>
+        <item quantity="two">"1175644_%1$s • %2$d-year anniversary
+Days from now"</item>
+        <item quantity="few">"1175643_%1$s • %2$d-year anniversary
+Days from now"</item>
+        <item quantity="many">"1175645_%1$s • %2$d-year anniversary
+Days from now"</item>
+        <item quantity="other">"1175641_%1$s • %2$d-year anniversary
+Days from now"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="zero">"1130796_%1$s's birthday • In %2$d days"</item>
+        <item quantity="one">"1130794_%1$s's birthday • In %2$d day"</item>
+        <item quantity="two">"1130798_%1$s's birthday • In %2$d days"</item>
+        <item quantity="few">"1130797_%1$s's birthday • In %2$d days"</item>
+        <item quantity="many">"1130799_%1$s's birthday • In %2$d days"</item>
+        <item quantity="other">"1130795_%1$s's birthday • In %2$d days"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="zero">1034217_%1$s turns %2$d</item>
+        <item quantity="one">1034215_%1$s turns %2$d</item>
+        <item quantity="two">1034219_%1$s turns %2$d</item>
+        <item quantity="few">1034218_%1$s turns %2$d</item>
+        <item quantity="many">1034220_%1$s turns %2$d</item>
+        <item quantity="other">1034216_%1$s turns %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="zero">1175624_%1$s turns %2$d</item>
+        <item quantity="one">1175623_%1$s turns %2$d</item>
+        <item quantity="two">1175626_%1$s turns %2$d</item>
+        <item quantity="few">1175625_%1$s turns %2$d</item>
+        <item quantity="many">1175627_%1$s turns %2$d</item>
+        <item quantity="other">1175622_%1$s turns %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="zero">"1175630_%1$s turns %2$d
+Days from now"</item>
+        <item quantity="one">"1175628_%1$s turns %2$d
+Days from now"</item>
+        <item quantity="two">"1175632_%1$s turns %2$d
+Days from now"</item>
+        <item quantity="few">"1175631_%1$s turns %2$d
+Days from now"</item>
+        <item quantity="many">"1175633_%1$s turns %2$d
+Days from now"</item>
+        <item quantity="other">"1175629_%1$s turns %2$d
+Days from now"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="zero">1034205_%1$s turns %2$d</item>
+        <item quantity="one">1034203_%1$s turns %2$d</item>
+        <item quantity="two">1034207_%1$s turns %2$d</item>
+        <item quantity="few">1034206_%1$s turns %2$d</item>
+        <item quantity="many">1034208_%1$s turns %2$d</item>
+        <item quantity="other">1034204_%1$s turns %2$d</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="zero">1088898_%1$s to-dos will be permanently deleted from this device, the cloud, and other synced devices.</item>
+        <item quantity="one">1088896_%1$s to-do will be permanently deleted from this device, the cloud, and other synced devices.</item>
+        <item quantity="two">1088900_%1$s to-dos will be permanently deleted from this device, the cloud, and other synced devices.</item>
+        <item quantity="few">1088899_%1$s to-dos will be permanently deleted from this device, the cloud, and other synced devices.</item>
+        <item quantity="many">1088901_%1$s to-dos will be permanently deleted from this device, the cloud, and other synced devices.</item>
+        <item quantity="other">1088897_%1$s to-dos will be permanently deleted from this device, the cloud, and other synced devices.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="zero">1088892_Delete %1$s to-dos?</item>
+        <item quantity="one">1088891_Delete %1$s to-do?</item>
+        <item quantity="two">1088894_Delete %1$s to-dos?</item>
+        <item quantity="few">1088893_Delete %1$s to-dos?</item>
+        <item quantity="many">1088895_Delete %1$s to-dos?</item>
+        <item quantity="other">1088890_Delete %1$s to-dos?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="zero">1088885_%1$s</item>
+        <item quantity="one">1088884_%1$s</item>
+        <item quantity="two">1088887_%1$s</item>
+        <item quantity="few">1088886_%1$s</item>
+        <item quantity="many">1088888_%1$s</item>
+        <item quantity="other">1088883_%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="zero">1088835_%1$s</item>
+        <item quantity="one">1088833_%1$s</item>
+        <item quantity="two">1088837_%1$s</item>
+        <item quantity="few">1088836_%1$s</item>
+        <item quantity="many">1088838_%1$s</item>
+        <item quantity="other">1088834_%1$s</item>
+    </plurals>
+    <plurals name="total_week">
+        <item quantity="zero">1112299_%1$d weeks</item>
+        <item quantity="one">1112298_%1$d week</item>
+        <item quantity="two">1112301_%1$d weeks</item>
+        <item quantity="few">1112300_%1$d weeks</item>
+        <item quantity="many">1112302_%1$d weeks</item>
+        <item quantity="other">1112297_%1$d weeks</item>
+    </plurals>
+</resources>

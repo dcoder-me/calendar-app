@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:id="@id/root_view" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.picker.COUINumberPicker android:id="@id/week" android:layout_width="@dimen/dp_62" android:layout_height="match_parent" android:layout_marginEnd="@dimen/dp_16" android:paddingHorizontal="@dimen/dp_0" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_toEndOf="@id/week">
+        <com.coui.appcompat.picker.COUINumberPicker android:id="@id/start_node_picker" android:layout_width="@dimen/dp_76" android:layout_height="match_parent" android:layout_weight="1.0" android:paddingHorizontal="@dimen/dp_0" />
+        <View android:id="@id/view_divider" android:background="@color/coui_color_label_primary" android:layout_width="@dimen/dp_18" android:layout_height="@dimen/dp_1" android:layout_marginHorizontal="@dimen/dp_3" />
+        <com.coui.appcompat.picker.COUINumberPicker android:id="@id/end_node_picker" android:layout_width="@dimen/dp_76" android:layout_height="match_parent" android:layout_weight="1.0" android:paddingHorizontal="@dimen/dp_0" />
+    </LinearLayout>
+</RelativeLayout>

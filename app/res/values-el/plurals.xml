@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">Σε %s ημέρα</item>
+        <item quantity="other">Σε %s ημέρες</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s μέρα πριν</item>
+        <item quantity="other">%s ημέρες πριν</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">Λήξη μετά από %d περιστατικό</item>
+        <item quantity="other">Λήξη μετά από %d περιστατικά</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">Μετά το %s περιστατικό</item>
+        <item quantity="other">Μετά τα %s περιστατικά</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Μπορεί να επιλεγεί μόνο %1$s στοιχείο κάθε φορά</item>
+        <item quantity="other">Δεν μπορούν να επιλεγούν περισσότερα από %1$s στοιχεία κάθε φορά.</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">Επιλέχθηκαν %1$s</item>
+        <item quantity="other">%1$s επιλέχθηκε</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">Διαγραφή %d μηνύματος</item>
+        <item quantity="other">Διαγραφή %d μηνυμάτων</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">Επιλέχθηκε %s επαφή</item>
+        <item quantity="other">Επιλέχθηκαν %d επαφές</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d μήνας</item>
+        <item quantity="other">%1$s ‧ %2$d μήνες</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d έτος</item>
+        <item quantity="other">%1$s ‧ %2$d έτη</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s επέτειος</item>
+        <item quantity="other">%sη επέτειος</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d έτους</item>
+        <item quantity="other">%1$s ‧ %2$d ετών</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d γενέθλια</item>
+        <item quantity="other">%1$s ‧ %2$dα γενέθλια</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d επέτειος</item>
+        <item quantity="other">%1$s ‧ %2$dη επέτειος</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">μέρα πριν</item>
+        <item quantity="other">ημέρες πριν</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s ημέρα</item>
+        <item quantity="other">%s ημέρες</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Σελίδα %1$d από %2$d</item>
+        <item quantity="other">Σελίδα %1$d από %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ Μετά από %2$d ημέρα</item>
+        <item quantity="other">%1$s ‧ Μετά από %2$d ημέρες</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">ημέρα</item>
+        <item quantity="other">ημέρες</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d ημέρα</item>
+        <item quantity="other">%d ημέρες</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">Θα διαγραφεί μόνιμα %d συμβάν.</item>
+        <item quantity="other">Θα διαγραφούν μόνιμα %d συμβάντα.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">Να διαγραφεί %1$s εκκρεμότητα;</item>
+        <item quantity="other">Να διαγραφούν %1$s εκκρεμότητες;</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">Η εκκρεμότητα %1$s θα διαγραφεί μόνιμα.</item>
+        <item quantity="other">%1$s εκκρεμότητες θα διαγραφούν μόνιμα.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">Μετά από %d περιστατικό</item>
+        <item quantity="other">Μετά από %d περιστατικά</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">για %d φορά</item>
+        <item quantity="other">για %d φορές</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">Προσκλήθηκε %d</item>
+        <item quantity="other">Προσκλήθηκαν %d</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d ώρα</item>
+        <item quantity="other">%d ώρες</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">Επιλέχθηκε %d</item>
+        <item quantity="other">%d επιλέχθηκε</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d επιλέχθηκε</item>
+        <item quantity="other">%d επιλέχθηκε</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d άτομο</item>
+        <item quantity="other">%d άτομα</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d λεπτό</item>
+        <item quantity="other">%d λεπτά</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d νέα ειδοποίηση</item>
+        <item quantity="other">%d νέες ειδοποιήσεις</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d εκκρεμότητα</item>
+        <item quantity="other">%1$d εκκρεμότητες</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">Κανένα συμβάν σε %d ημέρα</item>
+        <item quantity="other">Κανένα συμβάν σε %d ημέρες</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d περιστατικό</item>
+        <item quantity="other">%d περιστατικά</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s γενέθλια</item>
+        <item quantity="other">%sα γενέθλια</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">Εμφάνιση %d ημέρας</item>
+        <item quantity="other">Εμφάνιση %d ημερών</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d η νωρίτερα στις</item>
+        <item quantity="other">%d η νωρίτερα στις</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d νέα γνωστοποίηση</item>
+        <item quantity="other">%d νέες γνωστοποιήσεις</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Κάθε ημέρα</item>
+        <item quantity="other">Κάθε %d ημέρες</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Κάθε μήνα</item>
+        <item quantity="other">Κάθε %d μήνες</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Κάθε εβδομάδα</item>
+        <item quantity="other">Κάθε %d εβδομάδες</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Ετησίως</item>
+        <item quantity="other">Κάθε %d έτη</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Κάθε ημέρα</item>
+        <item quantity="other">Κάθε %d ημέρες</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Επανάληψη κάθε μέρα</item>
+        <item quantity="other">Επανάληψη κάθε %d μέρες</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">Κάθε %s ημέρα</item>
+        <item quantity="other">Κάθε %s ημέρες</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">Κάθε %2$s μήνα στις %1$s</item>
+        <item quantity="other">Κάθε %2$s μήνες στις %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">Κάθε %2$s εβδομάδα στις %1$s</item>
+        <item quantity="other">Κάθε %2$s εβδομάδες στις %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Κάθε μήνα</item>
+        <item quantity="other">Κάθε %d μήνες</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Επανάληψη κάθε μήνα στις %1$s</item>
+        <item quantity="other">Επανάληψη κάθε %2$d μήνες την %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">Κάθε %2$s μήνα στις %1$s</item>
+        <item quantity="other">Κάθε %2$s μήνες στις %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Κάθε εβδομάδα</item>
+        <item quantity="other">Κάθε %d εβδομάδες</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Επανάληψη κάθε %1$s</item>
+        <item quantity="other">Επανάληψη κάθε %2$d εβδομάδες στις %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">Κάθε %2$s εβδομάδα στις %1$s</item>
+        <item quantity="other">Κάθε %2$s εβδομάδες στις %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Ετησίως</item>
+        <item quantity="other">Κάθε %d έτη</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Επανάληψη κάθε χρόνο</item>
+        <item quantity="other">Επανάληψη κάθε %d χρόνια</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">Κάθε %s έτος</item>
+        <item quantity="other">Κάθε %s έτη</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">Έχετε άλλο %3$d συμβάν μεταξύ %1$s και %2$s.</item>
+        <item quantity="other">Έχετε άλλα %3$d συμβάντα μεταξύ %1$s και %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">Έχετε άλλο %5$d συμβάν μεταξύ %1$s %2$s και %3$s %4$s.</item>
+        <item quantity="other">Έχετε άλλα %5$d συμβάντα μεταξύ %1$s %2$s και %3$s %4$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">Άλλο %1$d συμβάν κατά τη διάρκεια αυτής της περιόδου</item>
+        <item quantity="other">Άλλα %1$d συμβάντα κατά τη διάρκεια αυτής της περιόδου</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • Σε %2$d ημέρα</item>
+        <item quantity="other">%1$s • Σε %2$d ημέρες</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • %2$d ημέρα πριν</item>
+        <item quantity="other">%1$s • %2$d ημέρες πριν</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">Ολοκληρώσατε %d εκκρεμότητα την προηγούμενη εβδομάδα.</item>
+        <item quantity="other">Ολοκληρώσατε %d εκκρεμότητες την προηγούμενη εβδομάδα.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">Έχετε ολοκληρώσει %d εκκρεμότητα μέχρι στιγμής.</item>
+        <item quantity="other">Έχετε ολοκληρώσει %d εκκρεμότητες μέχρι στιγμής.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 μέρα πριν</item>
+        <item quantity="other">%d ημέρες πριν</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 ώρα πριν</item>
+        <item quantity="other">%d ώρες πριν</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 λεπτό πριν</item>
+        <item quantity="other">%d λεπτά πριν</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d προτεινόμενη εκδήλωση</item>
+        <item quantity="other">%1$d προτεινόμενες εκδηλώσεις</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d προτεινόμενο συμβάν σήμερα</item>
+        <item quantity="other">%1$d προτεινόμενα συμβάντα σήμερα</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d προτεινόμενη εκκρεμότητα</item>
+        <item quantity="other">%1$d προτεινόμενες εκκρεμότητες</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d προτεινόμενη εκκρεμότητα σήμερα</item>
+        <item quantity="other">%1$d συνιστώνται ως εκκρεμότητες που πρέπει να γίνουν σήμερα</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">Να διαγραφεί %d συμβάν;</item>
+        <item quantity="other">Να διαγραφούν %d συμβάντα;</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">Έχει ρυθμιστεί %d υπενθύμιση.</item>
+        <item quantity="other">Έχουν ρυθμιστεί %d υπενθυμίσεις.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d επέτειος</item>
+        <item quantity="other">%1$s • %2$d επέτειος</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">Μέχρι %2$d επέτειο για %1$s</item>
+        <item quantity="other">Μέχρι %2$d επέτειο για %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • επέτειος %2$d έτους</item>
+        <item quantity="other">%1$s • επέτειος %2$d ετών</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • επέτειος %2$d έτους
+Ημέρες από τώρα"</item>
+        <item quantity="other">"%1$s • επέτειος %2$d ετών
+Ημέρες από τώρα"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">Τα γενέθλια του χρήστη %1$s • Σε %2$d ημέρα</item>
+        <item quantity="other">Τα γενέθλια του χρήστη %1$s • Σε %2$d ημέρες</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">Ο/Η %1$s γίνεται %2$d</item>
+        <item quantity="other">Ο/Η %1$s γίνεται %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">Ο/Η %1$s γίνεται %2$d</item>
+        <item quantity="other">Ο/Η %1$s γίνεται %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"Ο/Η %1$s γίνεται %2$d
+Ημέρες από τώρα"</item>
+        <item quantity="other">"Ο/Η %1$s γίνεται %2$d
+Ημέρες από τώρα"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">Ο/Η %1$s γίνεται %2$d</item>
+        <item quantity="other">Ο/Η %1$s γίνεται %2$d</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">Θα διαγραφεί μόνιμα %1$s εκκρεμότητα από αυτήν τη συσκευή, το Cloud και άλλες συγχρονισμένες συσκευές.</item>
+        <item quantity="other">Θα διαγραφούν μόνιμα %1$s εκκρεμότητες από αυτήν τη συσκευή, το Cloud και άλλες συγχρονισμένες συσκευές.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">Να διαγραφεί %1$s εκκρεμότητα;</item>
+        <item quantity="other">Να διαγραφούν %1$s εκκρεμότητες;</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

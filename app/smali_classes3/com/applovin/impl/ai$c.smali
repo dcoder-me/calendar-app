@@ -1,0 +1,122 @@
+.class final Lcom/applovin/impl/ai$c;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/applovin/impl/cj;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/applovin/impl/ai;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x11
+    name = "c"
+.end annotation
+
+
+# instance fields
+.field private final a:I
+
+.field final synthetic b:Lcom/applovin/impl/ai;
+
+
+# direct methods
+.method public constructor <init>(Lcom/applovin/impl/ai;I)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/applovin/impl/ai$c;->b:Lcom/applovin/impl/ai;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    iput p2, p0, Lcom/applovin/impl/ai$c;->a:I
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public static synthetic a(Lcom/applovin/impl/ai$c;)I
+    .locals 0
+
+    .line 1
+    iget p0, p0, Lcom/applovin/impl/ai$c;->a:I
+
+    return p0
+.end method
+
+
+# virtual methods
+.method public a(J)I
+    .locals 1
+
+    .line 4
+    iget-object v0, p0, Lcom/applovin/impl/ai$c;->b:Lcom/applovin/impl/ai;
+
+    iget p0, p0, Lcom/applovin/impl/ai$c;->a:I
+
+    invoke-virtual {v0, p0, p1, p2}, Lcom/applovin/impl/ai;->a(IJ)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public a(Lcom/applovin/impl/f9;Lcom/applovin/impl/o5;I)I
+    .locals 1
+
+    .line 3
+    iget-object v0, p0, Lcom/applovin/impl/ai$c;->b:Lcom/applovin/impl/ai;
+
+    iget p0, p0, Lcom/applovin/impl/ai$c;->a:I
+
+    invoke-virtual {v0, p0, p1, p2, p3}, Lcom/applovin/impl/ai;->a(ILcom/applovin/impl/f9;Lcom/applovin/impl/o5;I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public a()V
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lcom/applovin/impl/ai$c;->b:Lcom/applovin/impl/ai;
+
+    iget p0, p0, Lcom/applovin/impl/ai$c;->a:I
+
+    invoke-virtual {v0, p0}, Lcom/applovin/impl/ai;->d(I)V
+
+    return-void
+.end method
+
+.method public d()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/applovin/impl/ai$c;->b:Lcom/applovin/impl/ai;
+
+    .line 2
+    .line 3
+    iget p0, p0, Lcom/applovin/impl/ai$c;->a:I
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p0}, Lcom/applovin/impl/ai;->a(I)Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p0
+
+    .line 9
+    return p0
+.end method

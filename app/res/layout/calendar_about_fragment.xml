@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root_view" android:background="@color/color_background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="com.android.calendar.oppo.preferences.CalendarAboutFragment" android:id="@id/about_calendar_fragment" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:gravity="center_horizontal" android:id="@id/ly_icp_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16" android:layout_marginBottom="@dimen/dp_32">
+        <TextView android:textColor="?couiColorHintNeutral" android:ellipsize="end" android:id="@id/filing_ipc_tv" android:background="@drawable/bg_icp_registration_view" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/icp_registration_number_content" android:maxLines="1" android:lineSpacingExtra="-2.0sp" android:paddingStart="@dimen/dp_8" android:paddingEnd="@dimen/dp_4" app:drawableEndCompat="@drawable/icon_icp_arrow" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/couiTextAppearanceDescription" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root_view" android:tag="layout/item_meeting_notes_0" android:background="@drawable/coui_preference_bg_selector" android:paddingTop="@dimen/dp_12" android:paddingBottom="@dimen/dp_13" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dp_16" android:paddingEnd="@dimen/dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/sp_16" android:textStyle="bold" android:textColor="@color/black_85" android:ellipsize="end" android:id="@id/title" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:ellipsize="end" android:id="@id/text" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" />
+    <TextView android:textSize="@dimen/sp_12" android:textColor="@color/coui_preference_secondary_text_color" android:ellipsize="end" android:id="@id/create_time" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:singleLine="true" />
+</LinearLayout>

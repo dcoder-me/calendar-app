@@ -1,0 +1,46 @@
+.class public final synthetic Ll4/o;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Lcom/android/calendar/oppo/alertsettings/ringtoneselect/a$b;
+
+
+# instance fields
+.field public final synthetic a:Lcom/android/calendar/oppo/alertsettings/ringtoneselect/b;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/android/calendar/oppo/alertsettings/ringtoneselect/b;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Ll4/o;->a:Lcom/android/calendar/oppo/alertsettings/ringtoneselect/b;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lcom/android/calendar/oppo/alertsettings/ringtoneselect/a;Ll4/h;I)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Ll4/o;->a:Lcom/android/calendar/oppo/alertsettings/ringtoneselect/b;
+
+    .line 2
+    .line 3
+    invoke-static {p0, p1, p2, p3}, Lcom/android/calendar/oppo/alertsettings/ringtoneselect/b;->i0(Lcom/android/calendar/oppo/alertsettings/ringtoneselect/b;Lcom/android/calendar/oppo/alertsettings/ringtoneselect/a;Ll4/h;I)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method

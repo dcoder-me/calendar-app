@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coloros.calendar.widget.CircleView android:tag="layout-night/item_calendar_detail_color_0" android:layout_width="@dimen/dp_35" android:layout_height="@dimen/dp_35"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:tint="?couiColorPrimary" android:height="50.0dp" android:width="100.0dp" android:autoMirrored="true" android:viewportWidth="328.0" android:viewportHeight="156.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$vector_recommend_bg__0" android:pathData="H312 C320.84,0 328,7.16 328,16V140C328,148.84 320.84,156 312,156H16C7.16,156 0,148.84 0,140V16Z" android:fillAlpha="0.1" />
+</vector>

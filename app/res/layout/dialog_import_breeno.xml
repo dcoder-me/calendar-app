@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxHeight="@dimen/privacy_text_max_height">
+        <TextView android:textSize="@dimen/sp_14" android:textColor="@color/calendar_home_title_text_color" android:id="@id/privacy_policy_text" android:paddingLeft="@dimen/dp_30" android:paddingRight="@dimen/dp_30" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="@dimen/privacy_text_line_space" />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/calendar_home_title_text_color" android:id="@id/privacy_link" android:paddingLeft="@dimen/dp_30" android:paddingRight="@dimen/dp_30" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_12" android:layout_marginBottom="@dimen/privacy_link_margin_bottom" android:alpha="0.55" />
+    </LinearLayout>
+</ScrollView>

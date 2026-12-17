@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/layout_monthview_subscription_card_0" android:background="@drawable/bg_shape_white_round_20" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dp_16" android:layout_marginEnd="@dimen/dp_16" android:forceDarkAllowed="false" style="@style/MonthEventBottomMarginStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coloros.calendar.widget.LongPressRoundLinearLayout android:id="@id/layout_card_view" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="wrap_content" app:InterceptLongClick="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:round="@dimen/coui_card_radius_os17" />
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/layout_card_view" layout="@layout/layout_monthview_card_recommend" />
+</androidx.constraintlayout.widget.ConstraintLayout>

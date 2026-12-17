@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/oplus_padding_start" android:paddingEnd="@dimen/oplus_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/coui_preference_category_divider_color" android:layout_width="match_parent" android:layout_height="@dimen/dp_0.67" android:layout_marginTop="@dimen/dp_14" />
+    <TextView android:textSize="@dimen/sp_12" android:textColor="@color/coui_preference_secondary_text_color" android:gravity="center_vertical" android:id="@id/summary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16" />
+</LinearLayout>

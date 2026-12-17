@@ -1,0 +1,444 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">Peste %s zi</item>
+        <item quantity="few">Peste %s zile</item>
+        <item quantity="other">Peste %s de zile</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">Acum %s zi</item>
+        <item quantity="few">Acum %s zile</item>
+        <item quantity="other">Acum %s zile</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">Încheiere după %d eveniment</item>
+        <item quantity="few">Încetare după %d repetări</item>
+        <item quantity="other">Încheiere după %d de evenimente</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">Repetare %s dată</item>
+        <item quantity="few">Repetare de %s ori</item>
+        <item quantity="other">Repetare de %s ori</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Nu pot fi selectate mai mult de %1$s element simultan</item>
+        <item quantity="few">Nu pot fi selectate mai mult de %1$s elemente simultan</item>
+        <item quantity="other">Nu pot fi selectate mai mult de %1$s de elemente simultan</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">%1$s selectat</item>
+        <item quantity="few">%1$s selectate</item>
+        <item quantity="other">%1$s selectate</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">Ștergeți %d mesaj</item>
+        <item quantity="few">Ștergeți %d mesaje</item>
+        <item quantity="other">Ștergeți %d mesaje</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">%s contact selectat</item>
+        <item quantity="few">%d contacte selectate</item>
+        <item quantity="other">%d contacte selectate</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d lună</item>
+        <item quantity="few">%1$s ‧ %2$d luni</item>
+        <item quantity="other">%1$s ‧ %2$d luni</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d an</item>
+        <item quantity="few">%1$s ‧ %2$d ani</item>
+        <item quantity="other">%1$s ‧ %2$d ani</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s aniversare</item>
+        <item quantity="few">%s aniversare</item>
+        <item quantity="other">%s aniversări</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ vârsta %2$d ani</item>
+        <item quantity="few">%1$s ‧ vârsta %2$d ani</item>
+        <item quantity="other">%1$s ‧ vârsta %2$d ani</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d zi de naștere</item>
+        <item quantity="few">%1$s ‧ %2$d zi onomastică</item>
+        <item quantity="other">%1$s ‧ %2$d zile de naștere</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d aniversare</item>
+        <item quantity="few">%1$s ‧ %2$d aniversare</item>
+        <item quantity="other">%1$s ‧ %2$d aniversări</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">Acum zi</item>
+        <item quantity="few">Acum zile</item>
+        <item quantity="other">Acum zile</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s zi</item>
+        <item quantity="few">%szile</item>
+        <item quantity="other">%s zile</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Pagina %1$d din %2$d</item>
+        <item quantity="few">Pagina %1$d din %2$d</item>
+        <item quantity="other">Pagina %1$d din %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ Peste %2$d zi</item>
+        <item quantity="few">%1$s ‧ Peste %2$d zile</item>
+        <item quantity="other">%1$s ‧ Peste %2$d zile</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">zi</item>
+        <item quantity="few">zile</item>
+        <item quantity="other">zile</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d zi</item>
+        <item quantity="few">%d zile</item>
+        <item quantity="other">%d de zile</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d eveniment va fi șters definitiv.</item>
+        <item quantity="few">%d evenimente vor fi șterse definitiv.</item>
+        <item quantity="other">%d de evenimente vor fi șterse definitiv.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">Ștergeți %1$s sarcină?</item>
+        <item quantity="few">Ștergeți %1$s sarcini?</item>
+        <item quantity="other">Ștergeți %1$s sarcini?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s sarcină va fi ștearsă definitiv.</item>
+        <item quantity="few">%1$s sarcini vor fi șterse definitiv.</item>
+        <item quantity="other">%1$s sarcini vor fi șterse definitiv.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">Repetare %d dată</item>
+        <item quantity="few">După %d repetări</item>
+        <item quantity="other">Repetare de %d ori</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d dată</item>
+        <item quantity="few">de %d ori</item>
+        <item quantity="other">de %d ori</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d invitat</item>
+        <item quantity="few">%d invitați</item>
+        <item quantity="other">%d invitați</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d oră</item>
+        <item quantity="few">%d ore</item>
+        <item quantity="other">%d de ore</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d selectată</item>
+        <item quantity="few">%d selectate</item>
+        <item quantity="other">%d selectat</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d selectat</item>
+        <item quantity="few">%d selectate</item>
+        <item quantity="other">%d selectat</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d persoană</item>
+        <item quantity="few">%d persoane</item>
+        <item quantity="other">%d persoane</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d minut</item>
+        <item quantity="few">%d minute</item>
+        <item quantity="other">%d de minute</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d notificare nouă</item>
+        <item quantity="few">%d notificări noi</item>
+        <item quantity="other">%d de notificări noi</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d sarcină</item>
+        <item quantity="few">%1$d sarcini</item>
+        <item quantity="other">%1$d de sarcini</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">Niciun eveniment peste %d zi</item>
+        <item quantity="few">Niciun eveniment peste %d zile</item>
+        <item quantity="other">Niciun eveniment peste %d de zile</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="few">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d dată</item>
+        <item quantity="few">%d repetări</item>
+        <item quantity="other">De %d ori</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s zi de naștere</item>
+        <item quantity="few">%s zi de naștere</item>
+        <item quantity="other">%s zile de naștere</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">Se afișează %d zi</item>
+        <item quantity="few">Se afișează %d zile</item>
+        <item quantity="other">Se afișează %d de zile</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">Cu %d zi înainte, la</item>
+        <item quantity="few">Cu %d zile înainte, la</item>
+        <item quantity="other">Cu %d de zile înainte, la</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d notificare nouă</item>
+        <item quantity="few">%d notificări noi</item>
+        <item quantity="other">%d notificări noi</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">În fiecare zi</item>
+        <item quantity="few">La fiecare %d zile</item>
+        <item quantity="other">La fiecare %d zile</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">În fiecare lună</item>
+        <item quantity="few">La fiecare %d luni</item>
+        <item quantity="other">La fiecare %d luni</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">În fiecare săptămână</item>
+        <item quantity="few">La fiecare %d săptămâni</item>
+        <item quantity="other">La fiecare %d săptămâni</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">În fiecare an</item>
+        <item quantity="few">La fiecare %d ani</item>
+        <item quantity="other">La fiecare %d ani</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">În fiecare zi</item>
+        <item quantity="few">La fiecare %d zile</item>
+        <item quantity="other">La fiecare %d zile</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Repetare zilnic</item>
+        <item quantity="few">Repetare la fiecare %d zile</item>
+        <item quantity="other">Repetare la fiecare %d de zile</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">La fiecare %s zi</item>
+        <item quantity="few">La fiecare %s zile</item>
+        <item quantity="other">La fiecare %s zile</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">O dată la %2$s lună, pe %1$s</item>
+        <item quantity="few">O dată la %2$s luni, pe %1$s</item>
+        <item quantity="other">O dată la %2$s luni, pe %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">O dată la %2$s săptămână, %1$s</item>
+        <item quantity="few">O dată la %2$s săptămâni, %1$s</item>
+        <item quantity="other">O dată la %2$s săptămâni, %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">În fiecare lună</item>
+        <item quantity="few">La fiecare %d luni</item>
+        <item quantity="other">La fiecare %d luni</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Repetare lunar, în %1$s</item>
+        <item quantity="few">Repetare la fiecare %2$d luni în %1$s</item>
+        <item quantity="other">Repetare la fiecare %2$d de luni, în %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">O dată la %2$s lună, pe %1$s</item>
+        <item quantity="few">O dată la %2$s luni, pe %1$s</item>
+        <item quantity="other">O dată la %2$s luni, pe %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">În fiecare săptămână</item>
+        <item quantity="few">La fiecare %d săptămâni</item>
+        <item quantity="other">La fiecare %d săptămâni</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Repetare la fiecare %1$s</item>
+        <item quantity="few">Repetare la fiecare %2$d săptămâni, %1$s</item>
+        <item quantity="other">Repetare la fiecare %2$d de săptămâni, pe %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">O dată la %2$s săptămână, %1$s</item>
+        <item quantity="few">O dată la %2$s săptămâni, %1$s</item>
+        <item quantity="other">O dată la %2$s săptămâni, %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">În fiecare an</item>
+        <item quantity="few">La fiecare %d ani</item>
+        <item quantity="other">La fiecare %d ani</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Repetare anuală</item>
+        <item quantity="few">Repetare la fiecare %d ani</item>
+        <item quantity="other">Repetare la fiecare %d de ani</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">O dată la %s an</item>
+        <item quantity="few">O dată la %s ani</item>
+        <item quantity="other">O dată la %s ani</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">Aveți încă %3$d eveniment între %1$s și %2$s.</item>
+        <item quantity="few">Aveți încă %3$d evenimente între %1$s și %2$s.</item>
+        <item quantity="other">Aveți încă %3$d de evenimente între %1$s și %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">Aveți încă %5$d eveniment între %1$s %2$s și %3$s %4$s.</item>
+        <item quantity="few">Aveți încă %5$d evenimente între %1$s %2$s și %3$s %4$s.</item>
+        <item quantity="other">Aveți încă %5$d de evenimente între %1$s %2$s și %3$s %4$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">Încă %1$d eveniment în această perioadă</item>
+        <item quantity="few">Încă %1$d evenimente în această perioadă</item>
+        <item quantity="other">Încă %1$d de evenimente în această perioadă</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • Peste %2$d zi</item>
+        <item quantity="few">%1$s • Peste %2$d zile</item>
+        <item quantity="other">%1$s • Peste %2$d de zile</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • Acum %2$d zi</item>
+        <item quantity="few">%1$s • Acum %2$d</item>
+        <item quantity="other">%1$s • Acum %2$d de zile</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">Ați terminat %d sarcini săptămâna trecută.</item>
+        <item quantity="few">Ați terminat %d sarcini săptămâna trecută.</item>
+        <item quantity="other">Ați terminat %d sarcini săptămâna trecută.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">Până acum ați terminat %d sarcină.</item>
+        <item quantity="few">Până acum ați terminat %d sarcini.</item>
+        <item quantity="other">Până acum ați terminat %d de sarcini.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">Acum 1 zi</item>
+        <item quantity="few">Acum %d zile</item>
+        <item quantity="other">Acum %d de zile</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">Acum 1 oră</item>
+        <item quantity="few">Acum %d ore</item>
+        <item quantity="other">Acum %d de ore</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">Acum 1 minut</item>
+        <item quantity="few">Acum %d minute</item>
+        <item quantity="other">Acum %d de minute</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d eveniment sugerat</item>
+        <item quantity="few">%1$d de evenimente sugerate</item>
+        <item quantity="other">%1$d de evenimente sugerate</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d eveniment sugerat pentru astăzi</item>
+        <item quantity="few">%1$d evenimente sugerate pentru astăzi</item>
+        <item quantity="other">%1$d evenimente sugerate pentru astăzi</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d sarcină sugerată</item>
+        <item quantity="few">%1$d sarcini sugerate</item>
+        <item quantity="other">%1$d sarcini sugerate</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d sarcină sugerată astăzi</item>
+        <item quantity="few">%1$d sarcini sugerate astăzi</item>
+        <item quantity="other">%1$d sarcini sugerate astăzi</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">Ștergeți %d eveniment?</item>
+        <item quantity="few">Ștergeți %d evenimente?</item>
+        <item quantity="other">Ștergeți %d de evenimente?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">A fost configurat %d memento.</item>
+        <item quantity="few">Au fost configurate %d mementouri.</item>
+        <item quantity="other">Au fost configurate %d de mementouri.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d aniversare</item>
+        <item quantity="few">%1$s • %2$d aniversare</item>
+        <item quantity="other">%1$s • %2$d aniversare</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">Până la %2$d aniversare a %1$s</item>
+        <item quantity="few">Până la %2$d aniversare a %1$s</item>
+        <item quantity="other">Până la %2$d aniversare a %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">Aniversarea %1$s • %2$d an</item>
+        <item quantity="few">Aniversarea %1$s • %2$d ani</item>
+        <item quantity="other">Aniversarea %1$s • %2$d de ani</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"Aniversarea %1$s • %2$d an
+Zi în viitor"</item>
+        <item quantity="few">"Aniversarea %1$s • %2$d ani
+Zile în viitor"</item>
+        <item quantity="other">"Aniversarea %1$s • %2$d de ani
+De zile în viitor"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">Ziua de naștere a lui %1$s • În %2$d zi</item>
+        <item quantity="few">Ziua de naștere a lui %1$s • În %2$d zile</item>
+        <item quantity="other">Ziua de naștere a lui %1$s • În %2$d de zile</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s împlinește %2$d</item>
+        <item quantity="few">%1$s împlinește %2$d</item>
+        <item quantity="other">%1$s împlinește %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s împlinește %2$d</item>
+        <item quantity="few">%1$s împlinește %2$d</item>
+        <item quantity="other">%1$s împlinește %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s împlinește %2$d
+Zi în viitor"</item>
+        <item quantity="few">"%1$s împlinește %2$d
+Zile în viitor"</item>
+        <item quantity="other">"%1$s împlinește %2$d
+De zile în viitor"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s împlinește %2$d</item>
+        <item quantity="few">%1$s împlinește %2$d</item>
+        <item quantity="other">%1$s împlinește %2$d</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s sarcină va fi ștearsă definitiv de pe acest dispozitiv, din cloud și de pe dispozitivele sincronizate.</item>
+        <item quantity="few">%1$s sarcini vor fi șterse definitiv de pe acest dispozitiv, din cloud și de pe dispozitivele sincronizate.</item>
+        <item quantity="other">%1$s de sarcini vor fi șterse definitiv de pe acest dispozitiv, din cloud și de pe dispozitivele sincronizate.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">Ștergeți %1$s sarcină?</item>
+        <item quantity="few">Ștergeți %1$s sarcini?</item>
+        <item quantity="other">Ștergeți %1$s de sarcini?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="few">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="few">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

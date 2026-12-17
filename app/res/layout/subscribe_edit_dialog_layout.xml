@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/color_transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/normal_bottom_sheet_toolbar" android:layout_width="match_parent" android:layout_height="50.0dp" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.coui.appcompat.edittext.COUIEditText android:textSize="@dimen/sp_14" android:id="@id/subscribe_edit_box" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_24" android:layout_marginBottom="@dimen/dp_10" android:minHeight="34.0dp" android:hint="@string/input_calendar_name" android:cursorVisible="true" android:maxLength="15" android:layout_marginStart="@dimen/dp_24" android:layout_marginEnd="@dimen/dp_24" app:quickDelete="true" style="?couiEditTextLineHintDisableStyle" />
+            <com.android.calendar.ui.widget.CalendarColorSelectView android:id="@id/subscribe_edit_select_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_35" android:layout_marginBottom="@dimen/dp_40" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

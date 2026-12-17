@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="horizontal" android:background="@drawable/calendar_list_item_background" android:layout_width="match_parent" android:layout_height="@dimen/importer_list_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/tv_cvs_file_name_text_size" android:textColor="@color/coui_preference_title_color" android:layout_gravity="start" android:id="@id/tv_cvs_file_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/tv_cvs_file_name_margin_top" android:singleLine="true" android:layout_marginStart="@dimen/tv_cvs_file_name_margin_left" />
+    <CheckBox android:layout_gravity="end|center" android:id="@id/cb_cvs_file" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/cv_cvs_file_margin_right" />
+</FrameLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/calendar_layout" android:tag="layout/item_calendar_name_0" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="horizontal" android:id="@id/ll_calendarName" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/list_view_item_height" android:paddingStart="@dimen/calendar_list_margin" android:paddingEnd="@dimen/calendar_list_margin">
+        <com.coloros.calendar.widget.CircleView android:id="@id/cv_color" android:layout_width="@dimen/dp_12" android:layout_height="@dimen/dp_12" android:layout_centerVertical="true" />
+        <CheckedTextView android:textSize="@dimen/sp_16" android:textColor="@color/coui_preference_title_color" android:gravity="center_vertical" android:id="@id/check_box" android:layout_width="match_parent" android:layout_height="wrap_content" android:checkMark="?android:listChoiceIndicatorSingle" android:minHeight="@dimen/dp_52" android:layout_marginStart="@dimen/dp_15" android:layout_toEndOf="@id/cv_color" android:forceDarkAllowed="false" />
+        <View android:id="@id/line_divider" android:background="?couiColorDivider" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_3" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/dp_15" android:layout_toEndOf="@id/cv_color" />
+    </RelativeLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

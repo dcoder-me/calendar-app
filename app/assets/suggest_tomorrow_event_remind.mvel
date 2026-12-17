@@ -1,0 +1,226 @@
+import android.content.ContentResolver;
+import android.content.Context;
+import android.database.Cursor;
+import android.provider.CalendarContract;
+import android.net.Uri;
+import android.content.ContentUris;
+import com.oplus.metis.v2.common.Vocabulary;
+import com.oplus.metis.v2.fact.FactManager;
+
+import com.oplus.metis.modules.datacollector.alarmprofile.snapshot.GetAlarmProfileWithDuration;
+import com.oplus.metis.modules.datacollector.alarmprofile.snapshot.entity.UserAlarmData;
+import com.oplus.metis.modules.datacollector.base.common.Response;
+
+import java.util.Calendar;
+import java.util.Date;
+import java.util.List;
+import java.text.SimpleDateFormat;
+
+// 是否需要展示明日早间日程提醒
+def showTomorrowCard() {
+
+   //获取用户的起床时间
+   System.out.println("CalendarTomorrow showTomorrowCard userWakeupTime:" + userWakeupTime);
+   Calendar calendar = userWakeupTime.asCalendar();
+   System.out.println("CalendarTomorrow showTomorrowCard userWakeupTime calendar:" + calendar.getTimeInMillis());
+   Calendar currentCalendar = Calendar.getInstance();
+   calendar.set(Calendar.YEAR, currentCalendar.get(Calendar.YEAR));
+   calendar.set(Calendar.MONTH, currentCalendar.get(Calendar.MONTH));
+   calendar.set(Calendar.DATE, currentCalendar.get(Calendar.DATE));
+   System.out.println("CalendarTomorrow showTomorrowCard userWakeupTime update calendar:" + calendar.getTimeInMillis());
+
+   //当前触发脚本的时间（指的是睡前两小时）
+   Date date = new Date();
+
+   //判断脚本触发时间点是在凌晨前还是凌晨后
+   SimpleDateFormat df = new SimpleDateFormat("HH");
+   String str = df.format(date);
+   int hour = Integer.parseInt(str);
+   System.out.println("CalendarTomorrow showTomorrowCard str:" + str);
+   System.out.println("CalendarTomorrow showTomorrowCard hour:" + hour);
+   //判断是否查今天的日程数据（如果脚本触发时间在凌晨前， 查第二天的日程数据，反之查今天的日程数据）
+   boolean isQueryToday = true;
+   if (hour >= 12 && hour <= 24) {
+     System.out.println("CalendarTomorrow showTomorrowCard need add day");
+     //凌晨前
+	 isQueryToday = false;
+	 calendar.add(Calendar.DAY_OF_MONTH, 1);
+	 System.out.println("CalendarTomorrow showTomorrowCard userWakeupTime add day time:" + calendar.getTimeInMillis());
+   } else {
+     //凌晨后
+	 System.out.println("CalendarTomorrow showTomorrowCard not need add day");
+	 isQueryToday = true;
+   }
+   long wakeupRealTime = calendar.getTimeInMillis();
+   System.out.println("CalendarTomorrow showTomorrowCard wakeupRealTime:" + wakeupRealTime);
+
+   long eventTime = getFirstEventStartTime(date, isQueryToday);
+   //需要同时满足两个条件：1、第一个日程的时间早于用户起床时间；2、第一个日程的时间在前一个小时之内没有闹钟
+   return rule1(eventTime, wakeupRealTime) && rule2(eventTime);
+}
+
+//获取早上4点 - 12点之间第一个日程的开始时间
+def getFirstEventStartTime(time, isQueryToday) {
+   long eventTime = -1L;
+   String eventUri = "content://com.coloros.calendar/instances/whenbyday";
+   ContentResolver cr = appContext.getContentResolver();
+   String[] projection = new String[]{"begin", "end", "endMinute"};
+
+   Calendar calendar = Calendar.getInstance();
+   if (isQueryToday) {
+     calendar.setTime(time);
+   } else {
+     time.setTime(time.getTime() + 86400000L);
+     calendar.setTime(time);
+   }
+
+   //获取julianDay
+   long julianDay = getJulianDay(isQueryToday);
+   System.out.println("CalendarTomorrow getJulianDay 22222 === value:" + julianDay);
+
+   //构建Uri
+   builder = Uri.parse("content://com.coloros.calendar/instances/whenbyday").buildUpon();
+   ContentUris.appendId(builder, julianDay);
+   ContentUris.appendId(builder, julianDay);
+
+
+   calendar.set(Calendar.HOUR_OF_DAY, 4);
+   calendar.set(Calendar.MINUTE, 0);
+   calendar.set(Calendar.SECOND, 0);
+   calendar.set(Calendar.MILLISECOND, 0);
+
+   long start = calendar.getTimeInMillis();
+   calendar.add(Calendar.HOUR_OF_DAY, 8);
+   long end = calendar.getTimeInMillis();
+   System.out.println("CalendarTomorrow" + "startTime:" + start + ",endTime:" + end);
+   String selection = "(visible == 1) AND (endMinute != 1440) AND (begin >= " + start + ") AND (" + "begin" + " <= " + end + ")";
+
+   //Local查询
+   Cursor cur = cr.query(builder.build(), projection, selection, (String[])null, "begin ASC");
+   if (cur != null) {
+     System.out.println("CalendarTomorrow getFirstEventStartTime cursorCount" + cur.getCount());
+     if (cur.moveToFirst()) {
+       eventTime = cur.getLong(0);
+     }
+   }
+   System.out.println("CalendarTomorrow getFirstEventStartTime" + eventTime);
+
+   //Android查询
+   long androidEventTime = -1L;
+   androidBuilder = Uri.parse("content://com.android.calendar/instances/whenbyday").buildUpon();
+   ContentUris.appendId(androidBuilder, julianDay);
+   ContentUris.appendId(androidBuilder, julianDay);
+   Cursor androidCur = cr.query(androidBuilder.build(), projection, selection, (String[])null, "begin ASC");
+   if (androidCur != null) {
+      System.out.println("CalendarTomorrow getFirstEventStartTime cursorCount android:" + androidCur.getCount());
+      if (androidCur.moveToFirst()) {
+        androidEventTime = androidCur.getLong(0);
+      }
+   }
+
+   if (eventTime == -1L) {
+     System.out.println("CalendarTomorrow eventTime is -1L,return androidEventTime:" + androidEventTime);
+     return androidEventTime;
+   }
+
+   if (androidEventTime == -1L) {
+      System.out.println("CalendarTomorrow androidEventTime is -1L,return eventTime:" + eventTime);
+      return eventTime;
+   }
+
+   if (eventTime != -1L && androidEventTime != -1L) {
+      long resultEventTime = Math.min(eventTime, androidEventTime);
+      System.out.println("CalendarTomorrow resultEventTime:" + resultEventTime);
+      return resultEventTime;
+   } else {
+     return -1L;
+   }
+   return eventTime;
+}
+
+//获取时间段内是否存在闹钟
+def hasAlarmClock(startTime, eventTime) {
+    //查询这个时间段内是否存在闹钟
+    GetAlarmProfileWithDuration alarmProfile = new GetAlarmProfileWithDuration(startTime, eventTime);
+    response = alarmProfile.execute();
+    if (response.getCode() == Response.SUCCESS) {
+       alarms = response.getBody();
+       if (alarms == null || alarms.size == 0) {
+	     System.out.println("CalendarTomorrow hasAlarmClock === response success and alarms is null");
+         //没有闹钟
+         return false;
+       }
+       System.out.println("CalendarTomorrow hasAlarmClock === response success and alarms is not null");
+       foreach(alarm : alarms) {
+         System.out.println("Alarm Id=" + alarm.alarmId + ", enable=" + alarm.isAlarmEnable);
+         if(alarm.isAlarmEnable) {
+            return true;
+         }
+       }
+       System.out.println("CalendarTomorrow hasAlarmClock === response success and alarms is not null but all closed");
+       return false;
+    } else {
+	  System.out.println("CalendarTomorrow hasAlarmClock === response error");
+      return false;
+    }
+}
+
+//获取Julian Day
+def getJulianDay(isQueryToday) {
+    System.out.println("CalendarTomorrow isQueryToday === value:" + isQueryToday);
+	Calendar calendar = Calendar.getInstance();
+	System.out.println("CalendarTomorrow isQueryToday === value1111:" + calendar);
+	if(!isQueryToday) {
+	   calendar.add(Calendar.DAY_OF_MONTH,1);
+	}
+	System.out.println("CalendarTomorrow isQueryToday === value2222:" + calendar);
+    int yearA = calendar.get(Calendar.YEAR);
+    int monthA = calendar.get(Calendar.MONTH) + 1;
+    int dayA = calendar.get(Calendar.DAY_OF_MONTH);
+    System.out.println("CalendarTomorrow isQueryToday === yearA:" + yearA + ",monthA:" + monthA + ",dayA:" + dayA);
+    int valueA = (14-monthA) /12;
+    int valueY = yearA + 4800 - valueA;
+    int valueM = monthA + 12 * valueA -3;
+    System.out.println("CalendarTomorrow isQueryToday === valueA:" + valueA + ",valueY:" + valueY + ",valueM:" + valueM);
+
+    int aValue1 = (153 * valueM + 2)/5;
+    int bValue1 = valueY/4;
+    int cValue1 = valueY/100;
+    int dValue1 = valueY/400;
+    System.out.println("CalendarTomorrow getJulianDay === value:" + aValue1 + "," + bValue1 + "," + cValue1 + "," + dValue1);
+
+    float jdn = dayA + aValue1 + 365 * valueY + bValue1 - cValue1 + dValue1 - 32045;
+    System.out.println("CalendarTomorrow getJulianDay === value:" + jdn);
+    return (long)jdn;
+}
+
+//规则1：第一个日程的时间早于用户起床时间
+def rule1(eventTime, wakeupTime) {
+    if (eventTime == -1L) {
+	   System.out.println("CalendarTomorrow rule1 === eventTime is -1L");
+       return false;
+    } else {
+	   System.out.println("CalendarTomorrow rule1 === value:" + (eventTime < wakeupTime) + "," + eventTime + "," + wakeupTime);
+       return eventTime < wakeupTime;
+    }
+}
+
+//规则2：第一个日程的时间在前一个小时之内没有闹钟
+def rule2(eventTime) {
+    if (eventTime == -1L) {
+       return false;
+    } else {
+       long startTime = eventTime - 3600000L;
+	   System.out.println("CalendarTomorrow rule2 === startTime:" + startTime);
+	   System.out.println("CalendarTomorrow rule2 === value:" + (!hasAlarmClock(startTime, eventTime)));
+       return !hasAlarmClock(startTime, eventTime);
+    }
+}
+
+// 生成唯一URI
+def getUri() {
+	return Vocabulary.BASE + "MVEL_14121001_suggest_tomorrow_event_remind";
+}
+
+// 把mvel脚本执行结果（boolean）保存到Jena事实库中用于后续推理
+FactManager.getInstance().getMainFactClient().getDataWithStampDao.updateValue(getUri(), showTomorrowCard(), System.currentTimeMillis()).fire();

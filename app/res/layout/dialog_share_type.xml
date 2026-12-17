@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.scrollview.COUIScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/sp_16" android:textColor="@color/coui_dialog_button_text_color_center" android:gravity="center" android:id="@id/share_image" android:background="@drawable/calendar_group_list_selector_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_52" android:text="@string/share_type_image" android:fontFamily="sans-serif-medium" android:paddingStart="@dimen/dp_24" android:paddingEnd="@dimen/dp_24" />
+        <View android:id="@id/dialog_line_top" style="@style/EventEndRepetStyle" />
+        <TextView android:textSize="@dimen/sp_16" android:textColor="@color/coui_dialog_button_text_color_center" android:gravity="center" android:id="@id/share_text" android:background="@drawable/calendar_group_list_selector_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_52" android:text="@string/share_type_text" android:fontFamily="sans-serif-medium" android:paddingStart="@dimen/dp_24" android:paddingEnd="@dimen/dp_24" />
+        <View android:id="@id/dialog_line_bottom" style="@style/EventEndRepetStyle" />
+        <TextView android:textSize="@dimen/sp_16" android:textColor="@color/coui_dialog_button_text_color_center" android:gravity="center" android:id="@id/share_vcs" android:background="@drawable/calendar_group_list_selector_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_52" android:text="@string/share_type_vcs" android:fontFamily="sans-serif-medium" android:paddingStart="@dimen/dp_24" android:paddingEnd="@dimen/dp_24" />
+    </LinearLayout>
+</com.coui.appcompat.scrollview.COUIScrollView>

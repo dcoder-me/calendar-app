@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white_2" />
+            <corners android:radius="@dimen/dp_force_alert_14" />
+        </shape>
+    </item>
+    <item android:bottom="@dimen/dp_force_alert_2">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white_3" />
+            <corners android:radius="@dimen/dp_force_alert_14" />
+        </shape>
+    </item>
+    <item android:bottom="@dimen/dp_force_alert_3">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white_5" />
+            <corners android:radius="@dimen/dp_force_alert_14" />
+        </shape>
+    </item>
+    <item android:bottom="@dimen/dp_force_alert_4">
+        <shape android:shape="rectangle">
+            <stroke android:width="@dimen/dp_top_window_stroke" android:color="@color/black_10" />
+            <solid android:color="@color/bg_night_top_window" />
+            <corners android:radius="@dimen/dp_force_alert_14" />
+        </shape>
+    </item>
+</layer-list>

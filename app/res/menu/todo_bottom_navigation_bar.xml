@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/bottom_menu_priority_selector" android:id="@id/info_action_priority" android:visible="true" android:title="@string/todo_bottom_menu_priority" />
+    <item android:icon="@drawable/bottom_menu_reminder_selector" android:id="@id/info_action_reminder" android:visible="true" android:title="@string/todo_bottom_menu_reminder" />
+    <item android:icon="@drawable/bottom_menu_delete_selector" android:id="@id/info_action_delete" android:visible="true" android:title="@string/todo_bottom_menu_delete" />
+    <item android:icon="@drawable/bottom_menu_share_selector" android:id="@id/info_action_share" android:visible="false" android:title="@string/todo_bottom_menu_share" />
+</menu>

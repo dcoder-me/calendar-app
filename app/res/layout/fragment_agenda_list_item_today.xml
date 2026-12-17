@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/empty_content" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.4">
+        <com.oplus.anim.EffectiveAnimationView android:id="@id/no_event_img" android:layout_width="@dimen/empty_iv_w_os17" android:layout_height="@dimen/empty_iv_h_os17" android:forceDarkAllowed="false" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.coui.appcompat.textview.COUITextView android:textSize="@dimen/sp_14" android:textColor="@color/coui_color_label_primary" android:ellipsize="end" android:gravity="center" android:id="@id/tv_no_event" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/no_event_yet" android:maxLines="1" android:textDirection="locale" android:layout_marginStart="@dimen/dp_64" android:layout_marginEnd="@dimen/dp_64" android:textFontWeight="400" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/no_event_img" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

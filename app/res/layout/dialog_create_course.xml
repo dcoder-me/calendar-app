@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:tag="layout/dialog_create_course_0" android:background="@null" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/toolbar_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_12" android:layout_alignParentTop="true">
+        <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Widget.COUI.Toolbar.Panel" />
+        <com.coui.appcompat.button.COUIButton android:ellipsize="none" android:gravity="center" android:layout_gravity="start|center" android:id="@id/btn_close" android:layout_width="wrap_content" android:layout_height="@dimen/dp_40" android:minWidth="@dimen/dp_60" android:minHeight="0.0dp" android:text="@string/cancel" android:contentDescription="@string/cancel" android:layout_marginStart="@dimen/dimen_16" app:drawableMaterialEffect="true" style="@style/Widget.COUI.Button.Small.ButtonNew.Secondary" />
+    </FrameLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_opt" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_18" android:layout_marginBottom="@dimen/dp_24" android:layout_below="@id/toolbar_container">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_take" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.coui.appcompat.imageview.COUIRoundImageView android:id="@id/iv_camera" android:layout_width="@dimen/dp_60" android:layout_height="@dimen/dp_56" android:src="@drawable/icon_take_photo" app:couiBorderRadius="@dimen/dp_12" app:couiRoundImageViewOutCircleColor="@color/create_course_dialog_img_bg" app:couiType="round" />
+            <TextView android:textSize="@dimen/sp_12" android:textColor="@color/color_course_type_info" android:id="@id/tv_camera" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_5" android:text="@string/scan_import" android:fontFamily="sans-serif" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_gallery" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.coui.appcompat.imageview.COUIRoundImageView android:id="@id/iv_photos" android:layout_width="@dimen/dp_60" android:layout_height="@dimen/dp_56" android:src="@drawable/icon_gallery" app:couiBorderRadius="@dimen/dp_12" app:couiRoundImageViewOutCircleColor="@color/create_course_dialog_img_bg" app:couiType="round" />
+            <TextView android:textSize="@dimen/sp_12" android:textColor="@color/color_course_type_info" android:id="@id/tv_photos" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_5" android:text="@string/photo_import" android:fontFamily="sans-serif" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_create" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.coui.appcompat.imageview.COUIRoundImageView android:id="@id/iv_manual" android:layout_width="@dimen/dp_60" android:layout_height="@dimen/dp_56" android:src="@drawable/icon_manual" app:couiBorderRadius="@dimen/dp_12" app:couiRoundImageViewOutCircleColor="@color/create_course_dialog_img_bg" app:couiType="round" />
+            <TextView android:textSize="@dimen/sp_12" android:textColor="@color/color_course_type_info" android:id="@id/tv_manual" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_5" android:text="@string/manual_create" android:fontFamily="sans-serif" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

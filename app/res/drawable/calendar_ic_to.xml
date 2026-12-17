@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="6.0dp" android:width="29.0dp" android:viewportWidth="29.0" android:viewportHeight="6.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/calendar_ic_to_bg" android:pathData="M20.648,0H23.477L27.77,4.293L28.236,4.759L27.519,6H27.063H0.406V4H24.648L20.648,0Z" android:fillType="evenOdd" />
+</vector>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/root_view" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent" android:splitMotionEvents="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.COUIRecyclerView android:id="@id/timezone_list_view" android:paddingTop="@dimen/dp_10" android:paddingBottom="@dimen/dp_40" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" android:contentDescription="@null" />
+    <com.google.android.material.appbar.COUIDividerAppBarLayout android:id="@id/appBarLayout" android:background="@color/color_background" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp" app:layout_behavior="@string/appbar_scale_with_search_coui_behavior">
+        <View android:id="@id/v_space" android:layout_width="match_parent" android:layout_height="@dimen/dp_32" />
+        <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar" android:layout_width="match_parent" app:supportTitleTextAppearance="@style/textAppearanceSecondTitle" style="@style/LargeToolbarTheme" />
+        <com.coui.appcompat.searchview.COUISearchBar android:layout_gravity="center_horizontal" android:id="@id/globalSearchView" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:paddingStart="@dimen/dp_16" android:paddingEnd="@dimen/dp_12" app:searchHint="@string/search_city_for_setting" />
+    </com.google.android.material.appbar.COUIDividerAppBarLayout>
+    <com.coui.appcompat.touchsearchview.COUITouchSearchView android:layout_gravity="end" android:id="@id/touch_search_bar" android:layout_width="@dimen/dp_22" android:layout_height="wrap_content" android:contentDescription="@null" android:layout_marginEnd="@dimen/dp_4" app:couiUnionEnable="true" />
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/miss_match" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.oplus.anim.EffectiveAnimationView android:id="@id/view_empty" android:layout_width="@dimen/empty_iv_w_os17" android:layout_height="@dimen/empty_iv_h_os17" />
+        <TextView android:textSize="@dimen/sp_16" android:textColor="@color/color_time_picker_week_text" android:gravity="center" android:id="@id/tv_empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/no_country" android:contentDescription="@null" />
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

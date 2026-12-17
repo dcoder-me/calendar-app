@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:forceDarkAllowed="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:paddingStart="@dimen/dp_16" android:paddingEnd="@dimen/dp_12" android:layout_marginStart="@dimen/dp_16">
+            <TextView android:id="@id/event_line_tag_view" android:background="@drawable/bg_event_line" android:layout_width="@dimen/dp_3" android:layout_height="match_parent" android:layout_marginTop="@dimen/dp_16" android:layout_marginBottom="@dimen/dp_16" android:minHeight="@dimen/dp_16" />
+        </RelativeLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_54" android:paddingVertical="@dimen/dp_12">
+            <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginEnd="@dimen/dp_12" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/timeline" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <TextView android:textSize="@dimen/sp_16" android:textColor="@color/color_D9000000" android:ellipsize="end" android:id="@id/event_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="sans-serif-medium" android:textDirection="locale" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_location" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_2" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/title">
+                    <TextView android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:drawableRightCompat="@drawable/event_location" />
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="@color/black_55" android:ellipsize="end" android:id="@id/locationTv" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" style="@style/AlignmentStartStyle" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/sp_14" android:textColor="@color/black_55" android:ellipsize="end" android:id="@id/tv_double_tz" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:fontFamily="sans-serif-regular" style="@style/AlignmentStartStyle" />
+            </LinearLayout>
+            <LinearLayout android:gravity="end|center" android:orientation="vertical" android:id="@id/timeline" android:layout_width="wrap_content" android:layout_height="match_parent" android:paddingEnd="@dimen/dp_16" android:layout_marginEnd="@dimen/dp_16" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.0">
+                <TextView android:textSize="@dimen/sp_14" android:textColor="@color/black_100" android:id="@id/event_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" android:fontFeatureSettings="tnum" style="@style/AlignmentStartStyle" />
+                <TextView android:textSize="@dimen/sp_14" android:textColor="@color/black_55" android:id="@id/end_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:fontFamily="sans-serif-medium" android:fontFeatureSettings="tnum" style="@style/AlignmentStartStyle" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+    <ImageView android:gravity="bottom" android:id="@id/item_divider" android:background="?couiColorDivider" android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/coui_list_divider_height" android:layout_marginStart="@dimen/dp_32" android:layout_marginEnd="@dimen/dp_32" />
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

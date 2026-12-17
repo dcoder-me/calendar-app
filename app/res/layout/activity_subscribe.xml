@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/root_view" android:tag="layout/activity_subscribe_0" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/content_view" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.recyclerview.widget.COUIRecyclerView android:id="@id/recycler_view" android:tag="binding_1" android:paddingTop="@dimen/dp_16" android:paddingBottom="@dimen/coui_list_to_ex_bottom_padding" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="-6.0dp" android:nestedScrollingEnabled="false" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:tag="binding_2" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="@dimen/dp_24">
+        <ImageView android:layout_gravity="center" android:visibility="gone" android:layout_width="@dimen/dp_50" android:layout_height="@dimen/dp_50" android:src="@drawable/ic_no_calendar_permission" android:contentDescription="@null" />
+        <com.oplus.anim.EffectiveAnimationView android:id="@id/img" android:visibility="visible" android:layout_width="@dimen/empty_iv_w" android:layout_height="@dimen/empty_iv_h" android:layout_centerInParent="true" android:forceDarkAllowed="false" />
+        <TextView android:textSize="@dimen/sp_16" android:textColor="@color/coui_color_label_tertiary" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_16" android:text="@string/open_subscribe_and_sync_title" android:fontFamily="sans-serif-medium" />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/coui_color_label_tertiary" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_8" android:text="@string/subscribe_description_v2" />
+        <Button android:enabled="true" android:textSize="@dimen/sp_16" android:textColor="?couiColorPrimary" android:layout_gravity="center|bottom" android:tag="binding_3" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_6" android:text="@string/perm_setting" android:fontFamily="sans-serif-medium" android:stateListAnimator="@null" android:paddingHorizontal="@dimen/dp_12" android:paddingVertical="@dimen/dp_4" style="?buttonStyleSmall" />
+    </LinearLayout>
+    <com.google.android.material.appbar.COUIAppBarLayout android:id="@id/appBarLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp" app:layout_behavior="@string/second_activity_behavior">
+        <View android:id="@id/v_space" android:layout_width="match_parent" android:layout_height="@dimen/dp_32" />
+        <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar" android:tag="binding_4" android:layout_width="match_parent" app:supportTitleTextAppearance="@style/textAppearanceSecondTitle" style="@style/LargeToolbarTheme" />
+        <com.android.calendar.customviews.ProgressDivider android:id="@id/divider_line" android:layout_width="match_parent" android:layout_height="@dimen/divider_background_height" android:alpha="0.0" android:paddingStart="@dimen/common_margin" android:paddingEnd="@dimen/common_margin" />
+    </com.google.android.material.appbar.COUIAppBarLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

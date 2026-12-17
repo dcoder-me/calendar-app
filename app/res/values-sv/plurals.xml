@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">Om %s dag</item>
+        <item quantity="other">Om %s dagar</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s dag sedan</item>
+        <item quantity="other">%s dagar sedan</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">Sluta efter %d tillfälle</item>
+        <item quantity="other">Sluta efter %d tillfällen</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">Efter %s förekomst</item>
+        <item quantity="other">Efter %s förekomster</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">Du kan endast välja %1$s objekt i taget</item>
+        <item quantity="other">Du kan endast välja %1$s objekt i taget</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">%1$s valda</item>
+        <item quantity="other">%1$s valda</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">Radera %d meddelande</item>
+        <item quantity="other">Radera %d meddelanden</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">%s kontakter valda</item>
+        <item quantity="other">%d kontakter valda</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d månad</item>
+        <item quantity="other">%1$s ‧ %2$d månader</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d år</item>
+        <item quantity="other">%1$s ‧ %2$d år</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s årsdagen</item>
+        <item quantity="other">%s årsdagen</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d år gammal</item>
+        <item quantity="other">%1$s ‧ %2$d år gammal</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d födelsedagen</item>
+        <item quantity="other">%1$s ‧ %2$d födelsedagen</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d årsdagen</item>
+        <item quantity="other">%1$s ‧ %2$d årsdagen</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">dag sedan</item>
+        <item quantity="other">dagar sedan</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s dag</item>
+        <item quantity="other">%s dagar</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Sida %1$d av %2$d</item>
+        <item quantity="other">Sida %1$d av %2$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ om %2$d dag</item>
+        <item quantity="other">%1$s ‧ om %2$d dagar</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">dag</item>
+        <item quantity="other">dagar</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d dag</item>
+        <item quantity="other">%d dagar</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d händelse kommer att raderas permanent.</item>
+        <item quantity="other">%d händelser kommer att raderas permanent.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">Vill du radera %1$s uppgift?</item>
+        <item quantity="other">Vill du radera %1$s uppgifter?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s uppgift kommer att raderas permanent.</item>
+        <item quantity="other">%1$s uppgifter kommer att raderas permanent.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">Efter %d förekomst</item>
+        <item quantity="other">Efter %d förekomster</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d gång</item>
+        <item quantity="other">%d gånger</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d inbjuden</item>
+        <item quantity="other">%d inbjudna</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d timme</item>
+        <item quantity="other">%d timmar</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d har valts</item>
+        <item quantity="other">%d valda</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d valda</item>
+        <item quantity="other">%d valda</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d person</item>
+        <item quantity="other">%d personer</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d minut</item>
+        <item quantity="other">%d minuter</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ny avisering</item>
+        <item quantity="other">%d nya aviseringar</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d uppgift</item>
+        <item quantity="other">%1$d uppgifter</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">Inga händelser på %d dag</item>
+        <item quantity="other">Inga händelser på %d dagar</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d förekomst</item>
+        <item quantity="other">%d förekomster</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s födelsedagen</item>
+        <item quantity="other">%s födelsedagen</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">Visar %d dag</item>
+        <item quantity="other">Visar %d dagar</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d d före kl.</item>
+        <item quantity="other">%d d före kl.</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d ny notis</item>
+        <item quantity="other">%d nya notiser</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Varje dag</item>
+        <item quantity="other">Var %d dag</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Varje månad</item>
+        <item quantity="other">Var %d månad</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Varje vecka</item>
+        <item quantity="other">Var %d vecka</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Varje år</item>
+        <item quantity="other">Var %d år</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Varje dag</item>
+        <item quantity="other">Var %d dag</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">Upprepa varje dag</item>
+        <item quantity="other">Upprepa var %d dag</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">Var %s dag</item>
+        <item quantity="other">Var %s dag</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">Var %2$s månad på %1$s</item>
+        <item quantity="other">Var %2$s månad på %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">Var %2$s vecka på %1$s</item>
+        <item quantity="other">Var %2$s vecka på %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Varje månad</item>
+        <item quantity="other">Var %d månad</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">Upprepa varje månad på %1$s</item>
+        <item quantity="other">Upprepa var %2$d månad på %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">Var %2$s månad på %1$s</item>
+        <item quantity="other">Var %2$s månad på %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Varje vecka</item>
+        <item quantity="other">Var %d vecka</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">Upprepa varje %1$s</item>
+        <item quantity="other">Upprepa var %2$d vecka på %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">Var %2$s vecka på %1$s</item>
+        <item quantity="other">Var %2$s vecka på %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Varje år</item>
+        <item quantity="other">Var %d år</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">Upprepa varje år</item>
+        <item quantity="other">Upprepa var %d år</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">Var %s år</item>
+        <item quantity="other">Var %s år</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">Du har %3$d annan händelse mellan %1$s och %2$s.</item>
+        <item quantity="other">Du har %3$d andra händelser mellan %1$s och %2$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">Du har %5$d annan händelse mellan %1$s %2$s och %3$s %4$s.</item>
+        <item quantity="other">Du har %5$d andra händelser mellan %1$s %2$s och %3$s %4$s.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">%1$d annan händelse under den här perioden</item>
+        <item quantity="other">%1$d andra händelser under den här perioden</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • Om %2$d dag</item>
+        <item quantity="other">%1$s • Om %2$d dagar</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • %2$d dag sedan</item>
+        <item quantity="other">%1$s • %2$d dagar sedan</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">Du slutförde %d uppgift förra veckan.</item>
+        <item quantity="other">Du slutförde %d uppgifter förra veckan.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">Du har hittills slutfört %d uppgifter.</item>
+        <item quantity="other">Du har hittills slutfört %d uppgifter.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 dag före</item>
+        <item quantity="other">%d dagar före</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 timme före</item>
+        <item quantity="other">%d timmar före</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 minut före</item>
+        <item quantity="other">%d minuter före</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d föreslagen händelse</item>
+        <item quantity="other">%1$d föreslagna händelser</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">%1$d föreslagen händelse i dag</item>
+        <item quantity="other">%1$d föreslagna händelser i dag</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d föreslagen uppgift att göra</item>
+        <item quantity="other">%1$d föreslagna uppgifter att göra</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">%1$d föreslagen uppgift att göra idag</item>
+        <item quantity="other">%1$d föreslagna uppgifter att göra idag</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">Vill du radera %d händelse?</item>
+        <item quantity="other">Vill du radera %d händelser?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">%d påminnelse har angetts.</item>
+        <item quantity="other">%d påminnelser har angetts.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d årsdagen</item>
+        <item quantity="other">%1$s • %2$d årsdagen</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">Till %2$d årsdagen av %1$s</item>
+        <item quantity="other">Till %2$d årsdagen av %1$s</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d-årsdag</item>
+        <item quantity="other">%1$s • %2$d-årsdag</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d-årsdag
+Dagar från nu"</item>
+        <item quantity="other">"%1$s • %2$d-årsdag
+Dagar från nu"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">%1$ss födelsedag • Om %2$d dag</item>
+        <item quantity="other">%1$ss födelsedag • Om %2$d dagar</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s blir %2$d</item>
+        <item quantity="other">%1$s blir %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s blir %2$d</item>
+        <item quantity="other">%1$s blir %2$d</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s blir %2$d
+Dagar från nu"</item>
+        <item quantity="other">"%1$s blir %2$d
+Dagar från nu"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s blir %2$d</item>
+        <item quantity="other">%1$s blir %2$d</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">%1$s uppgift raderas permanent från enheten, molnet och andra synkroniserade enheter.</item>
+        <item quantity="other">%1$s uppgifter raderas permanent från enheten, molnet och andra synkroniserade enheter.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">Vill du radera %1$s uppgift?</item>
+        <item quantity="other">Vill du radera %1$s uppgifter?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

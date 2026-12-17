@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.cardview.COUICardView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/dp_16" app:cardBackgroundColor="?couiColorSurfaceTop" app:cardCornerRadius="@dimen/coui_round_corner_m" app:cardElevation="@dimen/dp_8">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/dp_44">
+            <TextView android:textSize="@dimen/dp_14" android:textColor="@color/coui_color_label_primary" android:ellipsize="end" android:gravity="center" android:id="@id/btn_copy" android:layout_width="@dimen/dp_56" android:layout_height="@dimen/dp_44" android:text="@string/copy" android:maxLines="2" android:fontFamily="sans-serif-medium" android:paddingHorizontal="@dimen/dp_4" android:textFontWeight="500" />
+            <TextView android:textSize="@dimen/dp_14" android:textColor="@color/coui_color_label_primary" android:ellipsize="end" android:gravity="center" android:id="@id/btn_delete" android:layout_width="@dimen/dp_56" android:layout_height="@dimen/dp_44" android:text="@string/delete" android:maxLines="2" android:fontFamily="sans-serif-medium" android:paddingHorizontal="@dimen/dp_4" android:textFontWeight="500" />
+        </LinearLayout>
+    </com.coui.appcompat.cardview.COUICardView>
+</FrameLayout>

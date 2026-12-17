@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/coui_color_press_background" />
+    <corners android:topLeftRadius="@dimen/coui_card_radius_os17" android:topRightRadius="@dimen/coui_card_radius_os17" />
+</shape>

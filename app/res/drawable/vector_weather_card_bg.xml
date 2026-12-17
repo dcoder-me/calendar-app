@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="125.0dp" android:width="328.0dp" android:viewportWidth="328.0" android:viewportHeight="125.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/weather_card_bg" android:pathData="M16,0L312,0A16,16 0,0 1,328 16L328,109A16,16 0,0 1,312 125L16,125A16,16 0,0 1,0 109L0,16A16,16 0,0 1,16 0z" />
+    <path android:fillColor="@color/weather_card_view" android:pathData="M20,16L30,16A4,4 0,0 1,34 20L34,30A4,4 0,0 1,30 34L20,34A4,4 0,0 1,16 30L16,20A4,4 0,0 1,20 16z" android:fillAlpha="0.12" />
+    <path android:fillColor="@color/weather_card_view" android:pathData="M20,47L68,47A4,4 0,0 1,72 51L72,85A4,4 0,0 1,68 89L20,89A4,4 0,0 1,16 85L16,51A4,4 0,0 1,20 47z" android:fillAlpha="0.12" />
+    <path android:fillColor="@color/weather_card_view" android:pathData="M295,47L309,47A4,4 0,0 1,313 51L313,65A4,4 0,0 1,309 69L295,69A4,4 0,0 1,291 65L291,51A4,4 0,0 1,295 47z" android:fillAlpha="0.12" />
+    <path android:fillColor="@color/weather_card_view" android:pathData="M46,19L148,19A4,4 0,0 1,152 23L152,27A4,4 0,0 1,148 31L46,31A4,4 0,0 1,42 27L42,23A4,4 0,0 1,46 19z" android:fillAlpha="0.06" />
+    <path android:fillColor="@color/weather_card_view" android:pathData="M265,75L309,75A4,4 0,0 1,313 79L313,85A4,4 0,0 1,309 89L265,89A4,4 0,0 1,261 85L261,79A4,4 0,0 1,265 75z" android:fillAlpha="0.06" />
+    <path android:fillColor="@color/weather_card_view" android:pathData="M20,93L308,93A4,4 0,0 1,312 97L312,105A4,4 0,0 1,308 109L20,109A4,4 0,0 1,16 105L16,97A4,4 0,0 1,20 93z" android:fillAlpha="0.06" />
+</vector>

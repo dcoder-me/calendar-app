@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">Obriši %d poruku</item>
+        <item quantity="other">Obriši %d poruke</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">Nakon %d odigravanja</item>
+        <item quantity="other">Nakon %d odigravanja</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">Nakon %d odigravanja</item>
+        <item quantity="other">Nakon %d odigravanja</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d izabrana</item>
+        <item quantity="other">%d izabrano</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d odigravanje</item>
+        <item quantity="other">%d odigravanja</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">Svakog dana</item>
+        <item quantity="other">Svaka %d dana</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">Svakog meseca</item>
+        <item quantity="other">Svaka %d meseca</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">Svake nedelje</item>
+        <item quantity="other">Svake %d nedelje</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">Svake godine</item>
+        <item quantity="other">Svake %d godine</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">Svakog dana</item>
+        <item quantity="other">Svaka %d dana</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">Svakog meseca</item>
+        <item quantity="other">Svaka %d meseca</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">Svake nedelje</item>
+        <item quantity="other">Svake %d nedelje</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">Svake godine</item>
+        <item quantity="other">Svake %d godine</item>
+    </plurals>
+</resources>

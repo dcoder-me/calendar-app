@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/cancel" android:title="@string/cancel" app:showAsAction="always" />
+    <item android:icon="@drawable/menu_ic_search" android:id="@id/searchView_single_icon" android:visible="false" android:title="@string/search_title" app:actionViewClass="com.coui.appcompat.searchview.COUISearchViewAnimate" app:showAsAction="always|collapseActionView" />
+    <item android:id="@id/save" android:title="@string/title_back_finish" app:showAsAction="always" />
+</menu>

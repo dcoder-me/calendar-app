@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/activity_holiday_empty_0" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/v_space" android:layout_width="match_parent" android:layout_height="@dimen/dp_32" app:layout_constraintTop_toTopOf="parent" />
+    <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar" android:layout_width="match_parent" app:layout_constraintTop_toBottomOf="@id/v_space" app:supportTitleTextAppearance="@style/textAppearanceSecondTitle" style="@style/LargeToolbarTheme" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/empty_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/support_preference_category_layout_title_margin_start" android:paddingEnd="@dimen/support_preference_category_layout_title_margin_start" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/toolbar" app:layout_constraintVertical_bias="0.4">
+        <com.oplus.anim.EffectiveAnimationView android:layout_gravity="center" android:id="@id/img" android:visibility="visible" android:layout_width="@dimen/empty_iv_w" android:layout_height="@dimen/empty_iv_h" android:forceDarkAllowed="false" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/sp_16" android:textColor="@color/black_40" android:id="@id/tv_empty_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/un_subscribe_holiday" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/sp_12" android:textColor="@color/black_40" android:id="@id/tv_empty_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/un_subscribe_holiday_card_desc" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/sp_16" android:textColor="?couiColorPrimary" android:id="@id/tv_subscribe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/subscribe" android:paddingHorizontal="12.0dp" android:paddingVertical="@dimen/dp_4" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

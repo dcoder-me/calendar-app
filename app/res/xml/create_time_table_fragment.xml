@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:oplus="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIInputPreference android:selectable="false" android:key="time_table_name_preference" android:imeOptions="actionDone" oplus:couiEnableError="true" oplus:couiInputMaxCount="50" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="table_setting_preference" oplus:isPreferenceVisible="true">
+        <com.coui.appcompat.preference.COUIMenuPreference android:title="@string/term_begins_time" android:key="key_term_begins_time_preference" />
+        <com.coui.appcompat.preference.COUIMenuPreference android:title="@string/current_number_of_weeks" android:key="key_current_number_of_weeks_preference" />
+        <com.coui.appcompat.preference.COUIMenuPreference android:title="@string/weeks_of_this_semester" android:key="key_weeks_of_this_semester_preference" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/course_schedule_setting" android:key="key_course_schedule_setting_preference" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="table_setting2_preference" oplus:isPreferenceVisible="true">
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/show_weekend_title" android:key="key_show_weekend" android:summary="@string/show_events_of_weekend" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/show_events_of_not_this_week" android:key="key_show_all_week_course" android:summary="@string/show_all_weeks_class" android:defaultValue="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.android.calendar.card.schooltimetable.BottomSpacerPreference android:layout="@layout/layout_bottom_preference" android:selectable="false" android:key="key_bottom_spacer_preference" />
+</androidx.preference.PreferenceScreen>

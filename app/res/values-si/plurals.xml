@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="_day_after_number">
+        <item quantity="one">%s දිනයකින්</item>
+        <item quantity="other">දින %s කින්</item>
+    </plurals>
+    <plurals name="_day_befor_number">
+        <item quantity="one">%s දිනකට පෙර</item>
+        <item quantity="other">දින %sකට පෙර</item>
+    </plurals>
+    <plurals name="_events_ends_num">
+        <item quantity="one">%d සිදුවීමකින් පසු අවසන් කරන්න</item>
+        <item quantity="other">සිදුවීම් %d කින් පසු අවසන් කරන්න</item>
+    </plurals>
+    <plurals name="_events_ends_num_todo">
+        <item quantity="one">%s සිදුවීමකින් පසු</item>
+        <item quantity="other">සිදුවීම් %s කින් පසු</item>
+    </plurals>
+    <plurals name="_max_select_nums">
+        <item quantity="one">වරකට %1$s අයිතමයකට වඩා තෝරා ගත නොහැකිවනු ඇත</item>
+        <item quantity="other">වරකට අයිතම %1$s කට වඩා තෝරා ගත නොහැකි වනු ඇත</item>
+    </plurals>
+    <plurals name="_select_nums">
+        <item quantity="one">%1$s තෝරන ලදී</item>
+        <item quantity="other">%1$s තෝරන ලදී</item>
+    </plurals>
+    <plurals name="alert_delete_msg">
+        <item quantity="one">%d පණිවුඩයක් මකන්න</item>
+        <item quantity="other">පණිවුඩ %d ක් මකන්න</item>
+    </plurals>
+    <plurals name="already_select_contact_num">
+        <item quantity="one">%s සබඳතාවක් තෝරා ගන්නා ලදී</item>
+        <item quantity="other">සබඳතා %d ක් තෝරා ගන්නා ලදී</item>
+    </plurals>
+    <plurals name="anniversary_date_months">
+        <item quantity="one">%1$s ‧ %2$d මාසයක්</item>
+        <item quantity="other">%1$s ‧ මාස %2$d</item>
+    </plurals>
+    <plurals name="anniversary_date_years">
+        <item quantity="one">%1$s ‧ %2$d වර්ෂය</item>
+        <item quantity="other">%1$s ‧ වර්ෂ %2$d</item>
+    </plurals>
+    <plurals name="anniversary_year_number">
+        <item quantity="one">%s සංවත්සරය</item>
+        <item quantity="other">%s සංවත්සරය</item>
+    </plurals>
+    <plurals name="birthday_date_years">
+        <item quantity="one">%1$s ‧ %2$d අවුරුද්දක් වයස</item>
+        <item quantity="other">%1$s ‧ අවුරුදු %2$d ක් වයස</item>
+    </plurals>
+    <plurals name="birthday_date_years2">
+        <item quantity="one">%1$s ‧ %2$d උපන්දිනය</item>
+        <item quantity="other">%1$s ‧ %2$d උපන්දිනය</item>
+    </plurals>
+    <plurals name="birthday_date_years_year">
+        <item quantity="one">%1$s ‧ %2$d සංවත්සරය</item>
+        <item quantity="other">%1$s ‧ %2$d සංවත්සරය</item>
+    </plurals>
+    <plurals name="card_day_befor">
+        <item quantity="one">දිනකට පෙර</item>
+        <item quantity="other">දින ගණනට පෙර</item>
+    </plurals>
+    <plurals name="card_day_number">
+        <item quantity="one">%s දිනයක්</item>
+        <item quantity="other">දින %s</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">පිටුව %2$d න් %1$d</item>
+        <item quantity="other">පිටුව %2$d න් %1$d</item>
+    </plurals>
+    <plurals name="countdown_date_days">
+        <item quantity="one">%1$s ‧ %2$d දිනයකින්</item>
+        <item quantity="other">%1$s ‧ දින %2$d කින්</item>
+    </plurals>
+    <plurals name="day">
+        <item quantity="one">දිනය</item>
+        <item quantity="other">දින</item>
+    </plurals>
+    <plurals name="day_number">
+        <item quantity="one">%d දිනක්</item>
+        <item quantity="other">දින %d ක්</item>
+    </plurals>
+    <plurals name="delete_multiple_agenda_msg">
+        <item quantity="one">%d අවස්ථාවක් ස්ථිරවම මැකෙනු ඇත.</item>
+        <item quantity="other">අවස්ථා %d ක් ස්ථිරවම මැකෙනු ඇත.</item>
+    </plurals>
+    <plurals name="delete_multiple_todos">
+        <item quantity="one">%1$s කළයුතු-දෙයක් මකන්න ද?</item>
+        <item quantity="other">කළයුතු-දේවල් %1$s ක් මකන්න ද?</item>
+    </plurals>
+    <plurals name="delete_multiple_todos_forever">
+        <item quantity="one">%1$s කළයුතු-දේ ස්ථිරවම මකා දැමෙනු ඇත.</item>
+        <item quantity="other">කළයුතු-දේ %1$s ස්ථිරවම මකා දැමෙනු ඇත.</item>
+    </plurals>
+    <plurals name="end_repeat_number">
+        <item quantity="one">%d සිදුවීමකින් පසු</item>
+        <item quantity="other">සිදුවීම් %d කින් පසු</item>
+    </plurals>
+    <plurals name="end_repeat_number_hint">
+        <item quantity="one">%d වාරයක් සඳහා</item>
+        <item quantity="other">වාර %d ක් සඳහා</item>
+    </plurals>
+    <plurals name="has_invited_attendees_nums">
+        <item quantity="one">%d ආරාධනා කළේය</item>
+        <item quantity="other">%d ආරාධනා කළේය</item>
+    </plurals>
+    <plurals name="hour_number">
+        <item quantity="one">%d පැයක්</item>
+        <item quantity="other">පැය %d</item>
+    </plurals>
+    <plurals name="item_selected">
+        <item quantity="one">%d තෝරන ලදී</item>
+        <item quantity="other">%d තෝරන ලදී</item>
+    </plurals>
+    <plurals name="member_selected">
+        <item quantity="one">%d තෝරන ලදී</item>
+        <item quantity="other">%d තෝරන ලදී</item>
+    </plurals>
+    <plurals name="members_nums">
+        <item quantity="one">%d අයෙක්</item>
+        <item quantity="other">%d දෙනෙක්</item>
+    </plurals>
+    <plurals name="min_number">
+        <item quantity="one">%d මිනිත්තුවක්</item>
+        <item quantity="other">මිනිත්තු %d ක්</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">නව දැනුම්දීම් %dක්</item>
+        <item quantity="other">නව දැනුම්දීම් %dක්</item>
+    </plurals>
+    <plurals name="n_todo">
+        <item quantity="one">%1$d කළයුතු දෙයක්</item>
+        <item quantity="other">කළයුතු දේවල් %1$d ක්</item>
+    </plurals>
+    <plurals name="no_event_within_seven_days">
+        <item quantity="one">%d දිනක් තුළ අවස්ථා නොමැත</item>
+        <item quantity="other">දින %d ක් තුළ අවස්ථා නොමැත</item>
+    </plurals>
+    <plurals name="number_devices">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="number_of_time">
+        <item quantity="one">%d සිදුවීමක්</item>
+        <item quantity="other">සිදුවීම්%d ක්</item>
+    </plurals>
+    <plurals name="one_full_year_of_life_number">
+        <item quantity="one">%s වන උපන්දිනය</item>
+        <item quantity="other">%s වන උපන්දිනය</item>
+    </plurals>
+    <plurals name="only_show_event_within_seven_days">
+        <item quantity="one">%d දිනයක් පෙන්වයි</item>
+        <item quantity="other">දින %d ක් පෙන්වයි</item>
+    </plurals>
+    <plurals name="picker_begin_day_tip">
+        <item quantity="one">%d දිනකට පෙර</item>
+        <item quantity="other">%d දිනකට පෙර</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d නව දැනුම්දීමක්</item>
+        <item quantity="other">නව දැනුම්දීම් %d ක්</item>
+    </plurals>
+    <plurals name="repeat_end_hint_day">
+        <item quantity="one">සෑම දිනකම</item>
+        <item quantity="other">සෑම දින %d කම</item>
+    </plurals>
+    <plurals name="repeat_end_hint_month">
+        <item quantity="one">සෑම මාසයකම</item>
+        <item quantity="other">සෑම මාස %d කම</item>
+    </plurals>
+    <plurals name="repeat_end_hint_week">
+        <item quantity="one">සෑම සතියකම</item>
+        <item quantity="other">සෑම සති %d කම</item>
+    </plurals>
+    <plurals name="repeat_end_hint_year">
+        <item quantity="one">සෑම වසරකම</item>
+        <item quantity="other">සෑම වසර %d කම</item>
+    </plurals>
+    <plurals name="repeat_hint_day">
+        <item quantity="one">සෑම දිනකම</item>
+        <item quantity="other">සෑම දින %d කම</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_">
+        <item quantity="one">සෑම දිනකම නැවත කරන්න</item>
+        <item quantity="other">සෑම දින %d කින්ම නැවත කරන්න</item>
+    </plurals>
+    <plurals name="repeat_hint_day_num_todo_">
+        <item quantity="one">සෑම %s දිනකම</item>
+        <item quantity="other">සෑම දින %s දී ම</item>
+    </plurals>
+    <plurals name="repeat_hint_every_month_num_">
+        <item quantity="one">සෑම %2$s මාසයකම %1$s</item>
+        <item quantity="other">සෑම මාස %2$s කම %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_every_week_num_">
+        <item quantity="one">සෑම %2$s සතියකම %1$s</item>
+        <item quantity="other">සෑම සති %2$s ක ම %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_month">
+        <item quantity="one">සෑම මාසයකම</item>
+        <item quantity="other">සෑම මාස %d කම</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_">
+        <item quantity="one">සෑම මාසයකම %1$s නැවත කරන්න</item>
+        <item quantity="other">සෑම මාස %2$d කම %1$s නැවත කරන්න</item>
+    </plurals>
+    <plurals name="repeat_hint_month_num_todo_">
+        <item quantity="one">සෑම %2$s මාසයකම %1$s</item>
+        <item quantity="other">සෑම මාස %2$s කම %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_week">
+        <item quantity="one">සෑම සතියකම</item>
+        <item quantity="other">සෑම සති %d කම</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_">
+        <item quantity="one">සෑම %1$s නැවත කරන්න</item>
+        <item quantity="other">සෑම සති %2$d ම %1$s නැවත කරන්න</item>
+    </plurals>
+    <plurals name="repeat_hint_week_num_todo_">
+        <item quantity="one">සෑම %2$s සතියකම %1$s</item>
+        <item quantity="other">සෑම සති %2$s කම %1$s</item>
+    </plurals>
+    <plurals name="repeat_hint_year">
+        <item quantity="one">සෑම වසරකම</item>
+        <item quantity="other">සෑම වසර %d කම</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_">
+        <item quantity="one">සෑම වසරකම නැවත කරන්න</item>
+        <item quantity="other">සෑම වසර %d කම නැවත කරන්න</item>
+    </plurals>
+    <plurals name="repeat_hint_year_num_todo_">
+        <item quantity="one">සෑම %s වසරකම</item>
+        <item quantity="other">සෑම වසර %s කම</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des">
+        <item quantity="one">ඔබට %1$s සහ %2$s අතර වෙනත් %3$d අවස්ථාවක් ඇත.</item>
+        <item quantity="other">ඔබට %1$s සහ %2$s අතර වෙනත් අවස්ථා %3$d ක් ඇත.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_des_cross">
+        <item quantity="one">ඔබට %1$s %2$s සහ %3$s %4$s අතර වෙනත් %5$d අවස්ථාවක් ඇත.</item>
+        <item quantity="other">ඔබට %1$s %2$s සහ %3$s %4$s අතර වෙනත් අවස්ථා %5$d ක් ඇත.</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_tip">
+        <item quantity="one">මෙම කාල සීමාව තුළ %1$d වෙනත් අවස්ථාවක්</item>
+        <item quantity="other">මෙම කාල සීමාව තුළ වෙනත් අවස්ථා %1$d ක්</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time">
+        <item quantity="one">%1$s • %2$d දිනයකින්</item>
+        <item quantity="other">%1$s • දින %2$d කින්</item>
+    </plurals>
+    <plurals name="repeat_time_reminder_title_time_front">
+        <item quantity="one">%1$s • %2$d දිනකට පෙර</item>
+        <item quantity="other">%1$s • දින %2$d කට පෙර</item>
+    </plurals>
+    <plurals name="scene_lastweek">
+        <item quantity="one">ඔබ පසුගිය සතියේ කළයුතු-දේවල් %d ක් සම්පූර්ණ කළේය.</item>
+        <item quantity="other">ඔබ පසුගිය සතියේ කළයුතු-දේවල් %d ක් සම්පූර්ණ කළේය.</item>
+    </plurals>
+    <plurals name="scene_milestone">
+        <item quantity="one">ඔබ මෙතෙක් %d කළයුතු දෙයක් සම්පූර්ණ කර ඇත.</item>
+        <item quantity="other">ඔබ මේ වන විට කළ යුතු දේවල් %d ක් සම්පූර්ණ කර ඇත.</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_days">
+        <item quantity="one">1 දිනකට පෙර</item>
+        <item quantity="other">දින %d කට පෙර</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_hours">
+        <item quantity="one">1 පැයකට පෙර</item>
+        <item quantity="other">පැය %d කට පෙර</item>
+    </plurals>
+    <plurals name="service_event_begin_tips_mins">
+        <item quantity="one">1 මිනිත්තුවකට පෙර</item>
+        <item quantity="other">මිනිත්තු %d කට පෙර</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count">
+        <item quantity="one">%1$d යෝජිත අවස්ථාවක්</item>
+        <item quantity="other">යෝජිත අවස්ථා %1$d ක්</item>
+    </plurals>
+    <plurals name="suggest_event_tip_count_today">
+        <item quantity="one">අද %1$d යෝජිත අවස්ථාවක්</item>
+        <item quantity="other">අද යෝජිත අවස්ථා %1$d ක්</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_all">
+        <item quantity="one">%1$d යෝජිත කළයුතු-දෙයක්</item>
+        <item quantity="other">යෝජිත කළයුතු-දේවල් %1$d ක්</item>
+    </plurals>
+    <plurals name="suggest_task_tip_count_today">
+        <item quantity="one">අද %1$d යෝජිත කළයුතු-දෙයක්</item>
+        <item quantity="other">අද යෝජිත කළයුතු-දේවල් %1$d ක්</item>
+    </plurals>
+    <plurals name="sure_delete_multiple_agenda">
+        <item quantity="one">%d අවස්ථාවක් මකන්න ද?</item>
+        <item quantity="other">අවස්ථා %d ක් මකන්න ද?</item>
+    </plurals>
+    <plurals name="tip_have_set_reminders_num">
+        <item quantity="one">%d සිහිපත් කිරීමක් සකසා ඇත.</item>
+        <item quantity="other">සිහිපත් කිරීම් %d ක් සකසා ඇත.</item>
+    </plurals>
+    <plurals name="title_anniversary">
+        <item quantity="one">%1$s • %2$d සංවත්සරය</item>
+        <item quantity="other">%1$s • %2$d සංවත්සරය</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary">
+        <item quantity="one">%1$s %2$d සංවත්සරය තෙක්</item>
+        <item quantity="other">%1$s %2$d සංවත්සරය තෙක්</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_1">
+        <item quantity="one">%1$s • %2$d-වසරක සංවත්සරය</item>
+        <item quantity="other">%1$s • %2$d-වසරක සංවත්සරය</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_anniversary_2">
+        <item quantity="one">"%1$s • %2$d-වසරක සංවත්සරය
+මෙතැන් සිට දින"</item>
+        <item quantity="other">"%1$s • %2$d-වසරක සංවත්සරය
+මෙතැන් සිට දින"</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_birthday">
+        <item quantity="one">%1$sගේ උපන්දිනය • %2$d දිනකින්</item>
+        <item quantity="other">%1$sගේ උපන්දිනය • දින %2$d කින්</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old">
+        <item quantity="one">%1$s ට %2$d වේ</item>
+        <item quantity="other">%1$s ට %2$d වේ</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_1">
+        <item quantity="one">%1$s ට %2$d වේ</item>
+        <item quantity="other">%1$s ට %2$d වේ</item>
+    </plurals>
+    <plurals name="title_distance_still_some_left_year_old_2">
+        <item quantity="one">"%1$s ට %2$d වේ
+මෙතැන් සිට දින"</item>
+        <item quantity="other">"%1$s ට %2$d වේ
+මෙතැන් සිට දින"</item>
+    </plurals>
+    <plurals name="title_year_old">
+        <item quantity="one">%1$s ට %2$d වේ</item>
+        <item quantity="other">%1$s ට %2$d වේ</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_content">
+        <item quantity="one">මෙම උපාංගය, වලාකුළ සහ වෙනත් සමමුහුර්ත කළ උපාංගවලින් %1$s කළයුතු දෙයක් ස්ථිරවම මැකෙනු ඇත.</item>
+        <item quantity="other">මෙම උපාංගය, වලාකුළ සහ වෙනත් සමමුහුර්ත කළ උපාංගවලින් කළයුතු දේවල් %1$s ක් ස්ථිරවම මැකෙනු ඇත.</item>
+    </plurals>
+    <plurals name="todo_delete_dialog_title">
+        <item quantity="one">%1$s කළයුතු-දෙයක් මකන්න ද?</item>
+        <item quantity="other">කළයුතු-දේවල් %1$s ක් මකන්න ද?</item>
+    </plurals>
+    <plurals name="todo_tab_item_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+    <plurals name="todo_tab_sub_title">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s</item>
+    </plurals>
+</resources>

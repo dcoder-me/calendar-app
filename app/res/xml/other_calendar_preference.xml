@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.calendar.oppo.alertsettings.ringtoneselect.OppoRadioPreferencesGroup android:key="radio_preference_other_calendar" />
+</androidx.preference.PreferenceScreen>

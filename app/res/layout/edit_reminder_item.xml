@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/layout_reminder" style="@style/double_line_list_container"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/reminder_label" android:text="@string/reminder_label_text" style="@style/double_line_list_one_text" />
+    <TextView android:textSize="@dimen/sp_12" android:textColor="@color/coui_preference_secondary_text_color" android:id="@id/reminder_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" />
+</LinearLayout>
